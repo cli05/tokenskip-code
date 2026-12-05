@@ -1,0 +1,436 @@
+{
+  "cases_run": 1761,
+  "composition_by_stage": {
+    "all_train_refs": {
+      "count": 122,
+      "difficulty_groups": {
+        "hard_or_competition": 1,
+        "interview_or_medium": 31,
+        "introductory_or_easy": 32,
+        "other_numeric": 23,
+        "rating_1600_plus": 4,
+        "rating_800_to_1599": 25,
+        "unknown": 6
+      },
+      "max_formatted_tokens": 8176,
+      "median_formatted_tokens": 3196.0,
+      "platform": {
+        "aizu": 1,
+        "atcoder": 17,
+        "codechef": 30,
+        "codeforces": 43,
+        "geeksforgeeks": 20,
+        "hackerearth": 10,
+        "hackerrank": 1
+      },
+      "raw_difficulty": {
+        "0": 17,
+        "1": 2,
+        "1000": 5,
+        "1100": 6,
+        "1200": 3,
+        "1300": 1,
+        "1400": 3,
+        "1700": 1,
+        "1800": 1,
+        "1900": 1,
+        "2": 3,
+        "2000": 1,
+        "3": 1,
+        "800": 5,
+        "900": 2,
+        "EASY": 32,
+        "MEDIUM": 10,
+        "UNKNOWN_DIFFICULTY": 6,
+        "VERY_HARD": 1,
+        "interview": 21
+      }
+    },
+    "dev": {
+      "count": 14,
+      "difficulty_groups": {
+        "interview_or_medium": 2,
+        "introductory_or_easy": 3,
+        "other_numeric": 5,
+        "rating_800_to_1599": 4
+      },
+      "max_formatted_tokens": 7600,
+      "median_formatted_tokens": 3556.5,
+      "platform": {
+        "atcoder": 3,
+        "codechef": 5,
+        "codeforces": 5,
+        "hackerearth": 1
+      },
+      "raw_difficulty": {
+        "0": 3,
+        "1": 1,
+        "1000": 1,
+        "1100": 3,
+        "2": 1,
+        "EASY": 3,
+        "MEDIUM": 1,
+        "interview": 1
+      }
+    },
+    "fits_8192": {
+      "count": 726,
+      "difficulty_groups": {
+        "hard_or_competition": 1,
+        "interview_or_medium": 45,
+        "introductory_or_easy": 622,
+        "other_numeric": 23,
+        "rating_1600_plus": 4,
+        "rating_800_to_1599": 25,
+        "unknown": 6
+      },
+      "max_formatted_tokens": 8187,
+      "median_formatted_tokens": 1930.5,
+      "platform": {
+        "aizu": 1,
+        "atcoder": 368,
+        "codechef": 30,
+        "codeforces": 149,
+        "geeksforgeeks": 20,
+        "hackerearth": 10,
+        "hackerrank": 14,
+        "kattis": 125,
+        "leetcode": 9
+      },
+      "raw_difficulty": {
+        "0": 17,
+        "1": 2,
+        "1000": 5,
+        "1100": 6,
+        "1200": 3,
+        "1300": 1,
+        "1400": 3,
+        "1700": 1,
+        "1800": 1,
+        "1900": 1,
+        "2": 3,
+        "2000": 1,
+        "3": 1,
+        "800": 5,
+        "900": 2,
+        "EASY": 32,
+        "MEDIUM": 10,
+        "UNKNOWN_DIFFICULTY": 6,
+        "VERY_HARD": 1,
+        "interview": 35,
+        "introductory": 590
+      }
+    },
+    "original_audit": {
+      "count": 200,
+      "difficulty_groups": {
+        "hard_or_competition": 52,
+        "interview_or_medium": 21,
+        "rating_1600_plus": 120,
+        "unknown": 7
+      },
+      "max_formatted_tokens": null,
+      "median_formatted_tokens": null,
+      "platform": {
+        "aizu": 4,
+        "codechef": 13,
+        "codeforces": 159,
+        "codewars": 10,
+        "hackerearth": 4,
+        "kattis": 10
+      },
+      "raw_difficulty": {
+        "2400": 16,
+        "2500": 16,
+        "2600": 7,
+        "2700": 19,
+        "2800": 7,
+        "2900": 11,
+        "3000": 7,
+        "3100": 5,
+        "3200": 11,
+        "3300": 6,
+        "3400": 7,
+        "3500": 8,
+        "HARD": 2,
+        "MEDIUM_HARD": 1,
+        "UNKNOWN_DIFFICULTY": 7,
+        "VERY_HARD": 50,
+        "interview": 20
+      }
+    },
+    "passed": {
+      "count": 75,
+      "difficulty_groups": {
+        "hard_or_competition": 1,
+        "interview_or_medium": 12,
+        "introductory_or_easy": 15,
+        "other_numeric": 23,
+        "rating_1600_plus": 2,
+        "rating_800_to_1599": 21,
+        "unknown": 1
+      },
+      "max_formatted_tokens": 8176,
+      "median_formatted_tokens": 3305,
+      "platform": {
+        "atcoder": 17,
+        "codechef": 19,
+        "codeforces": 35,
+        "hackerearth": 3,
+        "hackerrank": 1
+      },
+      "raw_difficulty": {
+        "0": 17,
+        "1": 2,
+        "1000": 5,
+        "1100": 6,
+        "1200": 1,
+        "1300": 1,
+        "1400": 2,
+        "1700": 1,
+        "1900": 1,
+        "2": 3,
+        "3": 1,
+        "800": 4,
+        "900": 2,
+        "EASY": 15,
+        "MEDIUM": 3,
+        "UNKNOWN_DIFFICULTY": 1,
+        "VERY_HARD": 1,
+        "interview": 9
+      }
+    },
+    "pilot_scan": {
+      "count": 1226,
+      "difficulty_groups": {
+        "hard_or_competition": 57,
+        "interview_or_medium": 156,
+        "introductory_or_easy": 821,
+        "other_numeric": 30,
+        "rating_1600_plus": 113,
+        "rating_800_to_1599": 37,
+        "unknown": 12
+      },
+      "max_formatted_tokens": 121527,
+      "median_formatted_tokens": 5380,
+      "platform": {
+        "aizu": 5,
+        "atcoder": 390,
+        "codechef": 66,
+        "codeforces": 486,
+        "geeksforgeeks": 26,
+        "hackerearth": 16,
+        "hackerrank": 18,
+        "kattis": 209,
+        "leetcode": 10
+      },
+      "raw_difficulty": {
+        "0": 23,
+        "1": 2,
+        "1000": 8,
+        "1100": 6,
+        "1200": 4,
+        "1300": 3,
+        "1400": 6,
+        "1500": 1,
+        "1600": 1,
+        "1700": 4,
+        "1800": 3,
+        "1900": 2,
+        "2": 4,
+        "2000": 5,
+        "2100": 4,
+        "2200": 5,
+        "2300": 4,
+        "2400": 14,
+        "2500": 9,
+        "2600": 10,
+        "2700": 11,
+        "2800": 4,
+        "2900": 6,
+        "3": 1,
+        "3000": 8,
+        "3100": 4,
+        "3200": 2,
+        "3300": 5,
+        "3400": 5,
+        "3500": 7,
+        "800": 7,
+        "900": 2,
+        "EASY": 45,
+        "HARD": 3,
+        "MEDIUM": 20,
+        "MEDIUM_HARD": 2,
+        "UNKNOWN_DIFFICULTY": 12,
+        "VERY_HARD": 54,
+        "interview": 134,
+        "introductory": 776
+      }
+    },
+    "train": {
+      "count": 61,
+      "difficulty_groups": {
+        "hard_or_competition": 1,
+        "interview_or_medium": 10,
+        "introductory_or_easy": 12,
+        "other_numeric": 18,
+        "rating_1600_plus": 2,
+        "rating_800_to_1599": 17,
+        "unknown": 1
+      },
+      "max_formatted_tokens": 8176,
+      "median_formatted_tokens": 3305,
+      "platform": {
+        "atcoder": 14,
+        "codechef": 14,
+        "codeforces": 30,
+        "hackerearth": 2,
+        "hackerrank": 1
+      },
+      "raw_difficulty": {
+        "0": 14,
+        "1": 1,
+        "1000": 4,
+        "1100": 3,
+        "1200": 1,
+        "1300": 1,
+        "1400": 2,
+        "1700": 1,
+        "1900": 1,
+        "2": 2,
+        "3": 1,
+        "800": 4,
+        "900": 2,
+        "EASY": 12,
+        "MEDIUM": 2,
+        "UNKNOWN_DIFFICULTY": 1,
+        "VERY_HARD": 1,
+        "interview": 8
+      }
+    }
+  },
+  "container_image": "python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+  "dataset": "nvidia/Nemotron-SFT-Competitive-Programming-v2",
+  "dataset_revision": "778afc98a9e027e10b3cd78020c120e93e142ef2",
+  "include_apps": true,
+  "kept_codeforces_incomplete_suites": 1,
+  "kept_source_case_counts": {
+    "max": 202,
+    "median": 3,
+    "min": 1,
+    "total": 1725
+  },
+  "kept_test_sources": {
+    "code_contests": 45,
+    "open-r1/codeforces": 3,
+    "taco": 27
+  },
+  "scan_by_window_strategy": {
+    "boundary": {
+      "count": 842,
+      "difficulty_groups": {
+        "interview_or_medium": 66,
+        "introductory_or_easy": 776
+      },
+      "max_formatted_tokens": 110225,
+      "median_formatted_tokens": 3043.0,
+      "platform": {
+        "atcoder": 369,
+        "codeforces": 239,
+        "hackerrank": 15,
+        "kattis": 209,
+        "leetcode": 10
+      },
+      "raw_difficulty": {
+        "interview": 66,
+        "introductory": 776
+      }
+    },
+    "distributed": {
+      "count": 384,
+      "difficulty_groups": {
+        "hard_or_competition": 57,
+        "interview_or_medium": 90,
+        "introductory_or_easy": 45,
+        "other_numeric": 30,
+        "rating_1600_plus": 113,
+        "rating_800_to_1599": 37,
+        "unknown": 12
+      },
+      "max_formatted_tokens": 121527,
+      "median_formatted_tokens": 21941,
+      "platform": {
+        "aizu": 5,
+        "atcoder": 21,
+        "codechef": 66,
+        "codeforces": 247,
+        "geeksforgeeks": 26,
+        "hackerearth": 16,
+        "hackerrank": 3
+      },
+      "raw_difficulty": {
+        "0": 23,
+        "1": 2,
+        "1000": 8,
+        "1100": 6,
+        "1200": 4,
+        "1300": 3,
+        "1400": 6,
+        "1500": 1,
+        "1600": 1,
+        "1700": 4,
+        "1800": 3,
+        "1900": 2,
+        "2": 4,
+        "2000": 5,
+        "2100": 4,
+        "2200": 5,
+        "2300": 4,
+        "2400": 14,
+        "2500": 9,
+        "2600": 10,
+        "2700": 11,
+        "2800": 4,
+        "2900": 6,
+        "3": 1,
+        "3000": 8,
+        "3100": 4,
+        "3200": 2,
+        "3300": 5,
+        "3400": 5,
+        "3500": 7,
+        "800": 7,
+        "900": 2,
+        "EASY": 45,
+        "HARD": 3,
+        "MEDIUM": 20,
+        "MEDIUM_HARD": 2,
+        "UNKNOWN_DIFFICULTY": 12,
+        "VERY_HARD": 54,
+        "interview": 68
+      }
+    }
+  },
+  "scan_stages": {
+    "fits": 726,
+    "parse_or_syntax_failed": 1,
+    "too_long": 499
+  },
+  "short_candidate_outcomes": {
+    "excluded_provenance": 604,
+    "no_supported_tests": 16,
+    "output_mismatch": 29,
+    "passed_source_tests": 75,
+    "runtime_error": 2
+  },
+  "source_revisions": {
+    "apps": "21e74ddf8de1a21436da12e3e653065c5213e9d1",
+    "code_contests": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+    "open-r1/codeforces": "fbe3f6e903ee854eec2e69e9d96d0306cde59baf",
+    "taco": "d593ed0a2becbbc952230bb89be09189bf1056dc"
+  },
+  "split_seed": 577,
+  "token_limit": 8192,
+  "tokenizer": "Qwen/Qwen2.5-Coder-3B-Instruct",
+  "tokenizer_revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5"
+}

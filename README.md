@@ -30,3 +30,18 @@ The raw traces, tokenizer, recovered source tests, and checkpoints are ignored b
 3. Pilot keep/drop annotation, then fine-tune the programming compressor.
 4. Train full-reasoning, generic-pruned, adapted-pruned, and code-only generator variants.
 5. Run the matched trace-source comparison and measure pass@1, generated tokens, and latency on held-out benchmarks.
+
+## Reproduce the 8,192-token pilot
+
+[Read the pilot results and difficulty breakdown](reports/nemotron-pilot.md).
+
+Set up the environment and obtain `.audit/nemotron-200.jsonl` and the Docker image using the commands above. Then run:
+
+```sh
+TOKENIZERS_PARALLELISM=false python scripts/select_nemotron_pilot.py --seed 577
+python scripts/build_nemotron_pilot.py --seed 577 --include-apps
+```
+
+The selector scans distributed windows and two windows at the Python shard boundary. The boundary windows deliberately increase short-trace yield. The selector renders the pinned Qwen chat template with the full problem, 100% retention instruction, reasoning tags, code fence, and final code. Only examples at or below 8,192 tokens advance.
+
+The build requires training-only provenance references. It selects a statement-matched upstream suite and requires every supported case in that suite to pass. It uses the same execution isolation, timeout, and stdin/stdout rules as the audit. The build saves train and development JSONL, plus a per-candidate verification manifest, under `data/nemotron-pilot/`. Each training row includes `messages` for SFT and separate `question`, `reasoning`, and `code` fields for pruning. The difficulty labels are retained as published and grouped into broad descriptive bins for comparison.
