@@ -45,3 +45,33 @@ python scripts/build_nemotron_pilot.py --seed 577 --include-apps
 The selector scans distributed windows and two windows at the Python shard boundary. The boundary windows deliberately increase short-trace yield. The selector renders the pinned Qwen chat template with the full problem, 100% retention instruction, reasoning tags, code fence, and final code. Only examples at or below 8,192 tokens advance.
 
 The build requires training-only provenance references. It selects a statement-matched upstream suite and requires every supported case in that suite to pass. It uses the same execution isolation, timeout, and stdin/stdout rules as the audit. The build saves train and development JSONL, plus a per-candidate verification manifest, under `data/nemotron-pilot/`. Each training row includes `messages` for SFT and separate `question`, `reasoning`, and `code` fields for pruning. The difficulty labels are retained as published and grouped into broad descriptive bins for comparison.
+
+## Run the frozen LLMLingua-2 training pilot on Apple Silicon
+
+[Read the dev results for the completed pilot](reports/llmlingua2-qwen-pilot.md).
+
+Use Python 3.12 and install `requirements-training-pilot.txt` in a separate environment. Prepare the pilot data and source-test cache as above. Download the official checkpoints to these local paths:
+
+| Checkpoint | Hugging Face revision | Local path |
+| --- | --- | --- |
+| `Qwen/Qwen2.5-Coder-3B-Instruct` | `488639f1ff808d1d3d0ba301aef8c11461451ec5` | `.audit/models/qwen-original` |
+| `microsoft/llmlingua-2-bert-base-multilingual-cased-meetingbank` | `5f0c82792b7ea14c6484e015b6a072009496b7f2` | `.audit/models/llmlingua2` |
+
+```sh
+hf download Qwen/Qwen2.5-Coder-3B-Instruct --revision 488639f1ff808d1d3d0ba301aef8c11461451ec5 \
+  --include '*.json' '*.safetensors' merges.txt --local-dir .audit/models/qwen-original
+hf download microsoft/llmlingua-2-bert-base-multilingual-cased-meetingbank \
+  --revision 5f0c82792b7ea14c6484e015b6a072009496b7f2 --include '*.json' '*.safetensors' vocab.txt \
+  --local-dir .audit/models/llmlingua2
+python -m mlx_lm convert --hf-path .audit/models/qwen-original \
+  --mlx-path .audit/models/qwen-mlx-4bit --quantize --q-bits 4 --q-group-size 64
+python scripts/prepare_pruning_pilot.py --compressor .audit/models/llmlingua2 \
+  --out runs/llmlingua2-qwen-pilot/sft
+python -m mlx_lm lora --config configs/llmlingua2-qwen-pilot.yaml
+python scripts/evaluate_pruning_pilot.py --retentions 60 \
+  --out runs/llmlingua2-qwen-pilot/base
+python scripts/evaluate_pruning_pilot.py --retentions 60 100 \
+  --adapter runs/llmlingua2-qwen-pilot/adapters --out runs/llmlingua2-qwen-pilot/tuned
+```
+
+The pruning script ranks whitespace-delimited spans using class-1 scores from the released compressor, averages scores across overlaps and BERT subtokens, then restores the selected spans in source order. Retention budgets use the Qwen tokenizer. Each source training problem contributes one target. The two models in the 60% evaluation share the same 4-bit base and prompt. Pass@1 counts one greedy program per development problem. A pass requires all supported cases from the same source suite used to verify that problem during data preparation.

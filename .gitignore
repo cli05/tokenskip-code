@@ -2,6 +2,7 @@
 .env
 .env.*
 .venv/
+.pilot-env/
 __pycache__/
 *.py[cod]
 .audit/
