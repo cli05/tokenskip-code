@@ -1,0 +1,28 @@
+# One complete pass over the 61 pilot training problems.
+model: .audit/models/qwen-mlx-4bit
+data: runs/full-reasoning-qwen-pilot/sft
+adapter_path: runs/full-reasoning-qwen-pilot/adapters
+train: true
+fine_tune_type: lora
+optimizer: adamw
+optimizer_config:
+  adamw:
+    weight_decay: 0.01
+seed: 577
+num_layers: 16
+lora_parameters:
+  rank: 16
+  scale: 2.0
+  dropout: 0.05
+  keys: [self_attn.q_proj, self_attn.v_proj]
+batch_size: 1
+grad_accumulation_steps: 1
+iters: 61
+learning_rate: 0.0001
+max_seq_length: 8192
+mask_prompt: true
+grad_checkpoint: true
+steps_per_report: 5
+steps_per_eval: 61
+val_batches: 2
+save_every: 20

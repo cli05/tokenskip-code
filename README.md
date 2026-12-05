@@ -75,3 +75,18 @@ python scripts/evaluate_pruning_pilot.py --retentions 60 100 \
 ```
 
 The pruning script ranks whitespace-delimited spans using class-1 scores from the released compressor, averages scores across overlaps and BERT subtokens, then restores the selected spans in source order. Retention budgets use the Qwen tokenizer. Each source training problem contributes one target. The two models in the 60% evaluation share the same 4-bit base and prompt. Pass@1 counts one greedy program per development problem. A pass requires all supported cases from the same source suite used to verify that problem during data preparation.
+
+## Run the matched full-reasoning control
+
+[Read the matched dev comparison](reports/full-reasoning-qwen-pilot.md).
+
+Use the same pilot dataset, 4-bit Qwen base, and Apple Silicon environment as above.
+
+```sh
+python scripts/prepare_full_reasoning_pilot.py
+python -m mlx_lm lora --config configs/full-reasoning-qwen-pilot.yaml
+python scripts/evaluate_pruning_pilot.py --retentions 100 60 \
+  --adapter runs/full-reasoning-qwen-pilot/adapters --out runs/full-reasoning-qwen-pilot/eval
+```
+
+The full-reasoning condition uses each original 100%-retention training chat once. Both fine-tunes start from the same base and use identical optimizer, adapter, context, seed, and update-count settings. Full-reasoning targets expose the model to more tokens. Both evaluations use the existing dev split, source test suites, and 2,048-new-token cap. The primary comparison uses the shared 100% prompt, with 60% as a prompt sensitivity check.
