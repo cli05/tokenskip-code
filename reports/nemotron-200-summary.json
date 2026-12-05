@@ -1,0 +1,103 @@
+{
+  "apps_requested": false,
+  "container_image": "python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+  "dataset": "nvidia/Nemotron-SFT-Competitive-Programming-v2",
+  "dataset_revision": "778afc98a9e027e10b3cd78020c120e93e142ef2",
+  "distinct_problem_ids": 195,
+  "distinct_question_hashes": 195,
+  "execution_requested": true,
+  "outcomes": {
+    "no_supported_tests": 48,
+    "output_mismatch": 46,
+    "pass_sampled_tests": 93,
+    "runtime_error": 8,
+    "timeout": 5
+  },
+  "parse_status": {
+    "parsed": 200
+  },
+  "passing_by_triplet_budget": {
+    "16384": 6,
+    "2048": 2,
+    "4096": 2,
+    "8192": 3
+  },
+  "platform_counts": {
+    "aizu": 4,
+    "codechef": 13,
+    "codeforces": 159,
+    "codewars": 10,
+    "hackerearth": 4,
+    "kattis": 10
+  },
+  "rows_with_any_nontrain_reference": 22,
+  "rows_with_eligible_tests": 152,
+  "rows_with_matched_sources": 200,
+  "sample_size": 200,
+  "scored_source_counts": {
+    "code_contests": 1,
+    "open-r1/codeforces": 83,
+    "taco": 68
+  },
+  "source_errors": {},
+  "source_reference_checks": {
+    "apps": {
+      "source_unavailable": 20
+    },
+    "code_contests": {
+      "eligible": 40,
+      "no_eligible_tests": 1
+    },
+    "open-r1/codeforces": {
+      "custom_checker_excluded": 30,
+      "eligible": 88,
+      "statement_mismatch": 3,
+      "unsupported_io": 8
+    },
+    "taco": {
+      "eligible": 69,
+      "no_eligible_tests": 1,
+      "unsupported_io": 10
+    }
+  },
+  "source_revisions": {
+    "apps": "21e74ddf8de1a21436da12e3e653065c5213e9d1",
+    "code_contests": "802411c3010cb00d1b05bad57ca77365a3c699d6",
+    "open-r1/codeforces": "fbe3f6e903ee854eec2e69e9d96d0306cde59baf",
+    "taco": "d593ed0a2becbbc952230bb89be09189bf1056dc"
+  },
+  "syntax_ok": 200,
+  "tokenizer_revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+  "tokens": {
+    "code_tokens": {
+      "max": 4485,
+      "median": 843.0,
+      "min": 96,
+      "over_16384": 0,
+      "over_2048": 20,
+      "over_4096": 1,
+      "over_8192": 0,
+      "p90": 2019
+    },
+    "plain_triplet_tokens": {
+      "max": 116149,
+      "median": 54579.0,
+      "min": 895,
+      "over_16384": 181,
+      "over_2048": 197,
+      "over_4096": 195,
+      "over_8192": 191,
+      "p90": 101359
+    },
+    "reasoning_tokens": {
+      "max": 113907,
+      "median": 52176.5,
+      "min": 481,
+      "over_16384": 179,
+      "over_2048": 197,
+      "over_4096": 195,
+      "over_8192": 190,
+      "p90": 100541
+    }
+  }
+}
