@@ -6,6 +6,58 @@ CS 577 project by Caleb Li and Advait Bhowmik. We test whether adapting LLMLingu
 
 [Start with the CS 577 handoff](HANDOFF.md) for current results, a Scholar runbook, and the remaining experiments. [Read the completed 200-record audit](reports/nemotron-200.md).
 
+## LiveCodeBench evaluator
+
+The evaluator scores one saved Python response per question with the official LiveCodeBench code-generation grader. [The smoke manifest](configs/livecodebench-smoke.json) pins three problems from the release-v6 increment, including stdin and function-call tasks. This slice verifies the evaluator. The final benchmark slice and training-overlap check are separate from this smoke test. [Smoke-test results](reports/livecodebench-smoke-results.json)
+
+### Stage the pinned smoke inputs
+
+Run the following from the repository root. It stages the official grader and the selected dataset rows under the ignored `runs/` directory. Use the tokenizer from the Qwen pilot checkpoint.
+
+```bash
+stage="$PWD/runs/livecodebench-smoke"
+mkdir -p "$stage/scripts" "$stage/configs" "$stage/upstream" "$stage/logs"
+cp scripts/{evaluate_livecodebench,smoke_livecodebench,pilot_completion,nemotron_records}.py "$stage/scripts/"
+cp scripts/scholar_livecodebench_smoke.sbatch requirements-livecodebench.txt "$stage/"
+cp configs/livecodebench-smoke.json "$stage/configs/"
+cp .audit/models/qwen-mlx-4bit/tokenizer.json "$stage/"
+python3 - "$stage" <<'PY'
+import json
+from pathlib import Path
+import subprocess
+import sys
+from urllib.request import urlopen
+
+stage = Path(sys.argv[1])
+manifest = json.loads((stage / "configs/livecodebench-smoke.json").read_text())
+grader = f"https://codeload.github.com/LiveCodeBench/LiveCodeBench/tar.gz/{manifest['grader_commit']}"
+with urlopen(grader, timeout=60) as source:
+    subprocess.run(["tar", "-xz", "--strip-components=1", "-C", str(stage / "upstream")],
+                   input=source.read(), check=True)
+dataset = (f"https://huggingface.co/datasets/{manifest['dataset']}/resolve/"
+           f"{manifest['dataset_revision']}/{manifest['shard']}")
+with urlopen(dataset, timeout=120) as source, (stage / "test6.jsonl").open("wb") as output:
+    for line in source:
+        if str(json.loads(line)["question_id"]) in manifest["problems"]:
+            output.write(line)
+PY
+```
+
+Transfer the staged directory to Scholar. From that directory, run `sbatch scholar_livecodebench_smoke.sbatch`. The job uses the CPU partition and writes `results/<job-id>/smoke-results.json`. It checks a correct stdin solution, an incorrect stdin solution that stops cleanly, and a correct function-call solution whose response reaches the cap after the code block. [Scholar job documentation](https://docs.rcac.purdue.edu/userguides/scholar/run_jobs/)
+
+### Score saved generations
+
+In a Python 3.12 environment, install `requirements-livecodebench.txt` and point `PYTHONPATH` at the pinned upstream checkout. Supply either token IDs and `--tokenizer`, or raw `text` and `generated_tokens`, along with `question_id`, `finish_reason` (`stop` or `length`), and `cap` for each JSONL row. The input must contain exactly one response for every pinned ID. A response without valid code remains in the pass@1 denominator. Use the official starter signatures for function-call tasks when prompting the generator.
+
+```bash
+PYTHONPATH=/path/to/pinned/LiveCodeBench python scripts/evaluate_livecodebench.py \
+  --manifest configs/livecodebench-smoke.json --dataset /path/to/test6.jsonl \
+  --generations /path/to/generations.jsonl --tokenizer /path/to/tokenizer.json \
+  --output runs/livecodebench-summary.json
+```
+
+Use an isolated CPU environment for model-generated submissions. The grader runs the first complete Python block, or syntax-valid bare Python, against the released public and private tests. Clean completion requires an uncapped stop with syntax-valid final code. It is measured separately from execution correctness. The output includes both metrics, cap hits, token counts, and per-problem scores.
+
 ## Reproduce the 200-record Nemotron audit
 
 Requires Python 3.10+ and Docker for the execution stage. Run from the repository root.
