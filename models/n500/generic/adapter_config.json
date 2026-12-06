@@ -1,0 +1,43 @@
+{
+    "adapter_path": "/scratch/scholar/bhowmik1/tokenskip-n500/adapters/generic",
+    "batch_size": 1,
+    "clear_cache_threshold": 0,
+    "config": "/scratch/scholar/bhowmik1/tokenskip-n500/config/generic.yaml",
+    "data": "/scratch/scholar/bhowmik1/tokenskip-n500/sft/generic",
+    "fine_tune_type": "lora",
+    "grad_accumulation_steps": 1,
+    "grad_checkpoint": true,
+    "iters": 500,
+    "learning_rate": 0.0001,
+    "lora_parameters": {
+        "rank": 16,
+        "scale": 2.0,
+        "dropout": 0.05,
+        "keys": [
+            "self_attn.q_proj",
+            "self_attn.v_proj"
+        ]
+    },
+    "lr_schedule": null,
+    "mask_prompt": true,
+    "max_seq_length": 8192,
+    "model": "/scratch/scholar/bhowmik1/tokenskip-debug/qwen-mlx-4bit",
+    "num_layers": 16,
+    "optimizer": "adamw",
+    "optimizer_config": {
+        "adamw": {
+            "weight_decay": 0.01
+        }
+    },
+    "project_name": null,
+    "report_to": null,
+    "resume_adapter_file": null,
+    "save_every": 100,
+    "seed": 577,
+    "steps_per_eval": 500,
+    "steps_per_report": 25,
+    "test": false,
+    "test_batches": 500,
+    "train": true,
+    "val_batches": 2
+}
