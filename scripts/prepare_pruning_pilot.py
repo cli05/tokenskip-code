@@ -14,6 +14,7 @@ import torch
 from transformers import AutoModelForTokenClassification, AutoTokenizer
 
 from build_nemotron_pilot import read_jsonl
+from pilot_inference_prompt import no_tags_training_messages
 from select_nemotron_pilot import chat_messages, load_chat_format, formatted_tokens, write_jsonl
 
 CHECKPOINT = "microsoft/llmlingua-2-bert-base-multilingual-cased-meetingbank"
@@ -122,6 +123,8 @@ def main():
     parser.add_argument("--compressor", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--seed", type=int, default=577)
+    parser.add_argument("--legacy-tagged", action="store_true",
+                        help="Reproduce the original tagged training targets")
     args = parser.parse_args()
     train, dev = (read_jsonl(args.data / f"{split}.jsonl") for split in ("train", "dev"))
     if {r["question_id"] for r in train} & {r["question_id"] for r in dev}:
@@ -133,9 +136,10 @@ def main():
     out, stats = [], []
     for i, (row, retention) in enumerate(zip(train, ratios, strict=True), 1):
         reasoning, original, retained = prune(row["reasoning"], scorer, tokenizer, retention)
-        if "<|im_" in reasoning or "</reasoning>" in reasoning:
+        if "<|im_" in reasoning or "<reasoning>" in reasoning or "</reasoning>" in reasoning:
             raise ValueError(f"Training trace contains reserved tags: {row['question_id']}")
-        messages = messages_at(row, reasoning, retention)
+        messages = (messages_at(row, reasoning, retention) if args.legacy_tagged else
+                    no_tags_training_messages(row["question"], reasoning, row["code"], retention))
         length = formatted_tokens(tokenizer, template, messages)
         if length > 8192:
             raise ValueError(f"Pruned row exceeds context: {row['question_id']}")
@@ -150,10 +154,19 @@ def main():
 
     args.out.mkdir(parents=True, exist_ok=True)
     write_jsonl(args.out / "train.jsonl", out)
-    write_jsonl(args.out / "valid.jsonl", [{"messages": row["messages"]} for row in dev])
+    valid = []
+    for row in dev:
+        messages = row["messages"] if args.legacy_tagged else no_tags_training_messages(
+            row["question"], row["reasoning"], row["code"], 100
+        )
+        if formatted_tokens(tokenizer, template, messages) > 8192:
+            raise ValueError(f"Validation row exceeds context: {row['question_id']}")
+        valid.append({"messages": messages})
+    write_jsonl(args.out / "valid.jsonl", valid)
     write_jsonl(args.out / "pruning-manifest.jsonl", stats)
     summary = {
         "checkpoint": CHECKPOINT, "revision": REVISION, "device": scorer.device, "seed": args.seed,
+        "prompt_style": "legacy_tagged" if args.legacy_tagged else "no_tags",
         "train": len(train), "dev": len(dev), "counts": dict(Counter(ratios)),
         "max_formatted_train_tokens": max(x["formatted_tokens"] for x in stats),
         "train_formatted_tokens": sum(x["formatted_tokens"] for x in stats),

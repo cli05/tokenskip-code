@@ -67,7 +67,7 @@ hf download microsoft/llmlingua-2-bert-base-multilingual-cased-meetingbank \
   --local-dir .audit/models/llmlingua2
 python -m mlx_lm convert --hf-path .audit/models/qwen-original \
   --mlx-path .audit/models/qwen-mlx-4bit --quantize --q-bits 4 --q-group-size 64
-python scripts/prepare_pruning_pilot.py --compressor .audit/models/llmlingua2 \
+python scripts/prepare_pruning_pilot.py --legacy-tagged --compressor .audit/models/llmlingua2 \
   --out runs/llmlingua2-qwen-pilot/sft
 python -m mlx_lm lora --config configs/llmlingua2-qwen-pilot.yaml
 python scripts/evaluate_pruning_pilot.py --legacy-tagged-prompt --retentions 60 \
@@ -85,7 +85,7 @@ The pruning script ranks whitespace-delimited spans using class-1 scores from th
 Use the same pilot dataset, 4-bit Qwen base, and Apple Silicon environment as above.
 
 ```sh
-python scripts/prepare_full_reasoning_pilot.py
+python scripts/prepare_full_reasoning_pilot.py --legacy-tagged
 python -m mlx_lm lora --config configs/full-reasoning-qwen-pilot.yaml
 python scripts/evaluate_pruning_pilot.py --legacy-tagged-prompt --retentions 100 60 \
   --adapter runs/full-reasoning-qwen-pilot/adapters --out runs/full-reasoning-qwen-pilot/eval
@@ -95,6 +95,6 @@ The full-reasoning condition uses each original 100%-retention training chat onc
 
 ## Current pilot inference prompt
 
-[Read the completion diagnostic](reports/repetition-diagnostic.md). New dev evaluations and Scholar prompt exports default to the same prompt: `Solve this programming problem in Python. Reasoning retention: N%. Briefly explain the algorithm, then give one final Python code block and stop.` The prompt omits `<reasoning>` tags. `N` can be 40, 60, 80, or 100; it is still explicit in the input. The existing generator training targets and adapters have not changed. Use `--legacy-tagged-prompt` with `evaluate_pruning_pilot.py` or `--legacy-tagged` with `export_pilot_prompts.py` to reproduce the earlier tagged runs. Save new evaluations to a fresh output directory rather than resuming an older prompt style.
+[Read the completion diagnostic](reports/repetition-diagnostic.md). New dev evaluations and Scholar prompt exports default to the same prompt: `Solve this programming problem in Python. Reasoning retention: N%. Briefly explain the algorithm, then give one final Python code block and stop.` The prompt omits `<reasoning>` tags. `N` can be 40, 60, 80, or 100; it is still explicit in the input. New full-reasoning and pruned-reasoning SFT exports use this same input prompt and an untagged reasoning-then-code target by default. Previously trained adapters remain unchanged; the code-only target remains code-only. Use `--legacy-tagged` with the two reasoning SFT preparation scripts to reproduce their older targets. Use `--legacy-tagged-prompt` with `evaluate_pruning_pilot.py` or `--legacy-tagged` with `export_pilot_prompts.py` to reproduce the earlier tagged runs. Save new evaluations to a fresh output directory rather than resuming an older prompt style.
 
-For Scholar generation, run `python scripts/export_pilot_prompts.py --retentions 60 100 --out dev-prompts.json`, then pass that file to `generate_pilot_dev.py`. The standard generation cap is 4,096 for local and Scholar evaluation. `generate_pilot_dev.py` also defaults to 4,096. Older 2,048-token comparisons require an explicit cap argument. The evaluator now reports natural, syntax-valid completions and repeated reasoning alongside pass@1 and cap hits. These prompt changes improve structural completion on the 14-problem dev pilot; final LiveCodeBench pass@1 and whether the model actually follows the requested retention are still unmeasured.
+For Scholar generation, run `python scripts/export_pilot_prompts.py --retentions 60 100 --out dev-prompts.json`, then pass that file to `generate_pilot_dev.py`. The standard generation cap is 4,096 for local and Scholar evaluation. `generate_pilot_dev.py` also defaults to 4,096. Older 2,048-token comparisons require an explicit cap argument. The evaluator now reports natural, syntax-valid completions and repeated reasoning alongside pass@1 and cap hits. The 14-problem completion diagnostic measured the new inference prompt with the older tagged-trained adapters. The newly aligned SFT format has not yet been trained or evaluated; final LiveCodeBench pass@1 and whether the model follows the requested retention are still unmeasured. Full-reasoning targets may still exceed the 4,096-token generation cap, so cap hits remain a measured outcome.

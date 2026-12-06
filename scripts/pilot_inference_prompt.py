@@ -14,3 +14,16 @@ def no_tags_messages(question, retention):
             + question
         ),
     }]
+
+
+def no_tags_training_messages(question, reasoning, code, retention):
+    """Match the default generation prompt with an untagged reasoning/code target."""
+    if not reasoning.strip() or not code.strip():
+        raise ValueError("Training examples require reasoning and final code")
+    return [
+        *no_tags_messages(question, retention),
+        {
+            "role": "assistant",
+            "content": f"{reasoning.strip()}\n\n```python\n{code.rstrip()}\n```",
+        },
+    ]
