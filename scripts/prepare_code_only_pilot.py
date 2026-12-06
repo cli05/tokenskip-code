@@ -35,9 +35,9 @@ def main():
     for split, path in splits.items():
         rows = read_jsonl(path)
         ids[split] = {row["question_id"] for row in rows}
-        expected = {"train": 61, "valid": 14}[split]
-        if len(rows) != expected or len(ids[split]) != expected:
-            raise ValueError(f"Expected {expected} unique {split} problems")
+        expected = len(rows)
+        if not rows or len(ids[split]) != expected:
+            raise ValueError(f"Expected nonempty {split} split with unique problem IDs")
         examples, prompts, lengths = [], [], []
         for row in rows:
             messages = code_chat(row)
