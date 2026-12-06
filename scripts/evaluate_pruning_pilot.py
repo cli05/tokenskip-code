@@ -12,6 +12,7 @@ from audit_nemotron import same_problem, source_tests, syntax_passes
 from build_nemotron_pilot import all_tests, read_jsonl
 from hf_sources import load_sources
 from nemotron_records import PYTHON_BLOCK
+from pilot_decode import greedy_batch
 from prepare_pruning_pilot import messages_at
 
 CODE_OPEN = re.compile(r"(?im)^```(?:python|py)[ \t]*\r?\n")
@@ -54,34 +55,7 @@ def matches_suite(row, source_rows):
     return cases
 
 
-def greedy_batch(model, tokenizer, prompts, limits, batch_size):
-    from mlx_lm.generate import BatchGenerator
-    from mlx_lm.sample_utils import make_sampler
-
-    generator = BatchGenerator(
-        model, sampler=make_sampler(temp=0),
-        stop_tokens=[[token] for token in tokenizer.eos_token_ids],
-        completion_batch_size=batch_size, prefill_batch_size=min(batch_size, 4),
-        prefill_step_size=512,
-    )
-    ids = generator.insert(prompts, max_tokens=limits)
-    tokens, results = {uid: [] for uid in ids}, {}
-    try:
-        while responses := generator.next_generated():
-            for response in responses:
-                uid = response.uid
-                if response.finish_reason != "stop":
-                    tokens[uid].append(response.token)
-                if response.finish_reason:
-                    results[uid] = (tokenizer.decode(tokens[uid]), response.finish_reason, len(tokens[uid]))
-    finally:
-        generator.close()
-    return [results[uid] for uid in ids]
-
-
 def run(args):
-    from mlx_lm import load
-
     rows = read_jsonl(args.dev)
     dev_refs = {tuple(row["verification"][key] for key in ("source", "split", "index")) for row in rows}
     sources, errors = load_sources(dev_refs, args.cache)
@@ -89,8 +63,13 @@ def run(args):
         raise ValueError(f"Missing pinned dev test suites: {errors}")
     tests = [matches_suite(row, sources) for row in rows]
 
-    model, tokenizer = load(str(args.model), adapter_path=str(args.adapter) if args.adapter else None)
-    model.eval()
+    if args.generations:
+        from transformers import AutoTokenizer
+        tokenizer = AutoTokenizer.from_pretrained(args.model, local_files_only=True)
+    else:
+        from mlx_lm import load
+        model, tokenizer = load(str(args.model), adapter_path=str(args.adapter) if args.adapter else None)
+        model.eval()
     args.out.mkdir(parents=True, exist_ok=True)
 
     def count(text):
@@ -108,19 +87,33 @@ def run(args):
         else:
             path.write_text("")
         todo = list(zip(rows, tests, strict=True))[len(records):]
-        prompts = [
-            tokenizer.apply_chat_template(messages_at(row, "", retention)[:1],
-                                          tokenize=True, add_generation_prompt=True, return_dict=False)
-            for row, _ in todo
-        ]
-        limits = [min(args.max_new_tokens, 8192 - len(ids)) for ids in prompts]
         started = time.perf_counter()
-        generations = greedy_batch(model, tokenizer, prompts, limits, args.batch_size) if prompts else []
+        if args.generations:
+            saved = read_jsonl(args.generations / f"generations-{retention}.jsonl")
+            if [r["question_id"] for r in saved] != [row["question_id"] for row in rows]:
+                raise ValueError(f"Generated problems differ from the dev split for retention {retention}")
+            for item in saved:
+                if (item["cap"], item["retention"], item["batch_size"]) != (
+                    args.max_new_tokens, retention, args.batch_size
+                ):
+                    raise ValueError(f"Unexpected saved decode settings for {item['question_id']}")
+                if item["finish_reason"] not in {"length", "stop"} or len(item["token_ids"]) > args.max_new_tokens:
+                    raise ValueError(f"Invalid completion in saved generations for {item['question_id']}")
+            generations = [(r["token_ids"], r["finish_reason"]) for r in saved[len(records):]]
+        else:
+            prompts = [
+                tokenizer.apply_chat_template(messages_at(row, "", retention)[:1],
+                                              tokenize=True, add_generation_prompt=True, return_dict=False)
+                for row, _ in todo
+            ]
+            limits = [min(args.max_new_tokens, 8192 - len(ids)) for ids in prompts]
+            generations = greedy_batch(model, tokenizer, prompts, limits, args.batch_size) if prompts else []
         seconds = time.perf_counter() - started
-        if prompts:
-            print(f"{retention}% decoded {len(prompts)} completions in {seconds:.1f}s", flush=True)
+        if generations:
+            print(f"{retention}% loaded or decoded {len(generations)} completions in {seconds:.1f}s", flush=True)
         with path.open("a", encoding="utf-8") as stream:
-            for (row, cases), (text, finish_reason, generated) in zip(todo, generations, strict=True):
+            for (row, cases), (tokens, finish_reason) in zip(todo, generations, strict=True):
+                text, generated = tokenizer.decode(tokens), len(tokens)
                 reasoning, code, kind = parse_completion(text)
                 outcome, cases_run = "missing_final_code", 0
                 if finish_reason == "length":
@@ -174,6 +167,7 @@ def main():
     parser.add_argument("--retentions", type=int, nargs="+", default=[60, 100])
     parser.add_argument("--max-new-tokens", type=int, default=2048)
     parser.add_argument("--batch-size", type=int, default=8)
+    parser.add_argument("--generations", type=Path, help="Score saved generation token IDs instead of running MLX inference")
     parser.add_argument("--resume", action="store_true")
     run(parser.parse_args())
 

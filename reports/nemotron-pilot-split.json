@@ -1,0 +1,837 @@
+{
+  "train": {
+    "sha256": "3ef040ba97c3e730b04c7881042784acb676e66df6b79bb7769b17cfb07e8c46",
+    "problems": [
+      {
+        "question_id": "77659120f28d67c6469e2f8f8baebdc1",
+        "platform": "codechef",
+        "difficulty": "VERY_HARD",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 25434,
+          "eligible_case_count": 1
+        }
+      },
+      {
+        "question_id": "4a8c22a5c58d949f1561d9753b34f260",
+        "platform": "codeforces",
+        "difficulty": "interview",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 15138,
+          "eligible_case_count": 87
+        }
+      },
+      {
+        "question_id": "fd52e18df463da29e06dab4545f6477b",
+        "platform": "codeforces",
+        "difficulty": "interview",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 1039,
+          "eligible_case_count": 93
+        }
+      },
+      {
+        "question_id": "51e4c03a229fc9f7f8e7620087aec94a",
+        "platform": "codeforces",
+        "difficulty": "interview",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 4480,
+          "eligible_case_count": 22
+        }
+      },
+      {
+        "question_id": "b66f185700bb3c9169f6d3841cb4e55a",
+        "platform": "codeforces",
+        "difficulty": "interview",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 24507,
+          "eligible_case_count": 101
+        }
+      },
+      {
+        "question_id": "0587f0a8f86ecdfd21a6bc71311be403",
+        "platform": "hackerearth",
+        "difficulty": "MEDIUM",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 8973,
+          "eligible_case_count": 1
+        }
+      },
+      {
+        "question_id": "395d9e29937098ad9b4571f7edc75a38",
+        "platform": "codeforces",
+        "difficulty": "interview",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 14719,
+          "eligible_case_count": 76
+        }
+      },
+      {
+        "question_id": "98a0623581c7434b9c7b74e6602d9e38",
+        "platform": "hackerearth",
+        "difficulty": "MEDIUM",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 9078,
+          "eligible_case_count": 1
+        }
+      },
+      {
+        "question_id": "48b2ef9e986c5d8ae10a9aaad4ca8501",
+        "platform": "codeforces",
+        "difficulty": "interview",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 15390,
+          "eligible_case_count": 101
+        }
+      },
+      {
+        "question_id": "97b4376712d61ecd2237f36da5089b2b",
+        "platform": "codeforces",
+        "difficulty": "interview",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 20048,
+          "eligible_case_count": 51
+        }
+      },
+      {
+        "question_id": "25531fb8ffdb9af276aaab0c12a2ef44",
+        "platform": "codechef",
+        "difficulty": "interview",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 23610,
+          "eligible_case_count": 101
+        }
+      },
+      {
+        "question_id": "157c796aeda11445c8e0a3a8c122e731",
+        "platform": "codeforces",
+        "difficulty": "EASY",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 9069,
+          "eligible_case_count": 202
+        }
+      },
+      {
+        "question_id": "c5bbe5597ef60d4298cf56d291b0c7bf",
+        "platform": "codeforces",
+        "difficulty": "EASY",
+        "source": {
+          "source": "open-r1/codeforces",
+          "split": "train",
+          "index": 7465,
+          "eligible_case_count": 99
+        }
+      },
+      {
+        "question_id": "7a5fe29aed51e31553d2c0b296ed35fe",
+        "platform": "codechef",
+        "difficulty": "EASY",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 8816,
+          "eligible_case_count": 2
+        }
+      },
+      {
+        "question_id": "897656c04ce2285175cd2978f30e5b39",
+        "platform": "codeforces",
+        "difficulty": "EASY",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 8818,
+          "eligible_case_count": 2
+        }
+      },
+      {
+        "question_id": "01ab604e72be521a18c068a3526e0add",
+        "platform": "codeforces",
+        "difficulty": "EASY",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 8925,
+          "eligible_case_count": 2
+        }
+      },
+      {
+        "question_id": "358be8ccec237b8cc5fffebfd1a3c1c1",
+        "platform": "codechef",
+        "difficulty": "EASY",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 8901,
+          "eligible_case_count": 1
+        }
+      },
+      {
+        "question_id": "3edb180d083148b784327bf05a40cd38",
+        "platform": "codechef",
+        "difficulty": "EASY",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 9042,
+          "eligible_case_count": 1
+        }
+      },
+      {
+        "question_id": "8d6ff57570e23d7bc3dccb8b2659b276",
+        "platform": "codechef",
+        "difficulty": "EASY",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 8865,
+          "eligible_case_count": 1
+        }
+      },
+      {
+        "question_id": "b29cc43407ae24970bcff797e0bb4032",
+        "platform": "codechef",
+        "difficulty": "EASY",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 9103,
+          "eligible_case_count": 1
+        }
+      },
+      {
+        "question_id": "2f21d800e4663c8c1cf0fa538f695944",
+        "platform": "codechef",
+        "difficulty": "EASY",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 8930,
+          "eligible_case_count": 1
+        }
+      },
+      {
+        "question_id": "f429d6512a8133501ed96b14cc6f8c73",
+        "platform": "codechef",
+        "difficulty": "EASY",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 8972,
+          "eligible_case_count": 1
+        }
+      },
+      {
+        "question_id": "757c87fab6deab32bde46e2f1eedd5d2",
+        "platform": "hackerrank",
+        "difficulty": "EASY",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 8994,
+          "eligible_case_count": 1
+        }
+      },
+      {
+        "question_id": "44a60b67aeacce2842bc2bbbefbfeb61",
+        "platform": "atcoder",
+        "difficulty": "0",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1541,
+          "eligible_case_count": 2
+        }
+      },
+      {
+        "question_id": "f965d972e61ed966f3003da43495cb43",
+        "platform": "codechef",
+        "difficulty": "1",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1776,
+          "eligible_case_count": 1
+        }
+      },
+      {
+        "question_id": "2b87de0578c3debf279673996735ce0d",
+        "platform": "codechef",
+        "difficulty": "3",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1567,
+          "eligible_case_count": 1
+        }
+      },
+      {
+        "question_id": "8f4736247ef1003a8e3b2d126526eb53",
+        "platform": "atcoder",
+        "difficulty": "0",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1542,
+          "eligible_case_count": 2
+        }
+      },
+      {
+        "question_id": "ef5250012471d9d1e618acef45e47a59",
+        "platform": "atcoder",
+        "difficulty": "0",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1749,
+          "eligible_case_count": 4
+        }
+      },
+      {
+        "question_id": "a6ddaa553dfc181b7c8bcca5fa045f41",
+        "platform": "atcoder",
+        "difficulty": "0",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1649,
+          "eligible_case_count": 4
+        }
+      },
+      {
+        "question_id": "babec5a1332ae9e16248c2a52b830442",
+        "platform": "codechef",
+        "difficulty": "2",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1986,
+          "eligible_case_count": 1
+        }
+      },
+      {
+        "question_id": "e9a2480c9eb1e910bc39d65902cf21d8",
+        "platform": "atcoder",
+        "difficulty": "0",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1748,
+          "eligible_case_count": 3
+        }
+      },
+      {
+        "question_id": "4c2f8c2fa4035167506f0a136dc6bd32",
+        "platform": "atcoder",
+        "difficulty": "0",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1648,
+          "eligible_case_count": 3
+        }
+      },
+      {
+        "question_id": "47dd1ef6dfe95e9993105dcc86282aea",
+        "platform": "atcoder",
+        "difficulty": "0",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1650,
+          "eligible_case_count": 3
+        }
+      },
+      {
+        "question_id": "34256d1487748bd9c7b87bd0c6db756c",
+        "platform": "atcoder",
+        "difficulty": "0",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1957,
+          "eligible_case_count": 3
+        }
+      },
+      {
+        "question_id": "d0b7e1327a774d58229948cc9fb9dbbf",
+        "platform": "atcoder",
+        "difficulty": "0",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1956,
+          "eligible_case_count": 3
+        }
+      },
+      {
+        "question_id": "110242b759efbf28ee7efa56bbc03af4",
+        "platform": "codechef",
+        "difficulty": "2",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1778,
+          "eligible_case_count": 1
+        }
+      },
+      {
+        "question_id": "c6f1823cf932357f48fd9638faca5fe4",
+        "platform": "atcoder",
+        "difficulty": "0",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1959,
+          "eligible_case_count": 3
+        }
+      },
+      {
+        "question_id": "5c6cbc38a47aa5e2735f0785130fe71c",
+        "platform": "atcoder",
+        "difficulty": "0",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1540,
+          "eligible_case_count": 4
+        }
+      },
+      {
+        "question_id": "3ef5c2cd7c8e762c4a4fbd4bc56d5f19",
+        "platform": "atcoder",
+        "difficulty": "0",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1545,
+          "eligible_case_count": 4
+        }
+      },
+      {
+        "question_id": "0074ebb85c8155d2fd20813226a5172d",
+        "platform": "atcoder",
+        "difficulty": "0",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1442,
+          "eligible_case_count": 2
+        }
+      },
+      {
+        "question_id": "aa226a7898919688e28bce898d677b0b",
+        "platform": "atcoder",
+        "difficulty": "0",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1440,
+          "eligible_case_count": 3
+        }
+      },
+      {
+        "question_id": "c64232165231b3b2884426f26ea6d6e6",
+        "platform": "codeforces",
+        "difficulty": "1700",
+        "source": {
+          "source": "open-r1/codeforces",
+          "split": "train",
+          "index": 8079,
+          "eligible_case_count": 1
+        }
+      },
+      {
+        "question_id": "9f24d01a68d720e2f8054484855fa446",
+        "platform": "codeforces",
+        "difficulty": "1900",
+        "source": {
+          "source": "open-r1/codeforces",
+          "split": "train",
+          "index": 8072,
+          "eligible_case_count": 2
+        }
+      },
+      {
+        "question_id": "34d130df5beef099c9f29e8496561632",
+        "platform": "codeforces",
+        "difficulty": "800",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1904,
+          "eligible_case_count": 39
+        }
+      },
+      {
+        "question_id": "890f1baab2c82a2dbaa55eff3be702ea",
+        "platform": "codeforces",
+        "difficulty": "900",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1468,
+          "eligible_case_count": 57
+        }
+      },
+      {
+        "question_id": "35777fba8a538418a230849f052a2827",
+        "platform": "codeforces",
+        "difficulty": "800",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1490,
+          "eligible_case_count": 3
+        }
+      },
+      {
+        "question_id": "51436a21541bdc2a7522a7ad1b5dc304",
+        "platform": "codeforces",
+        "difficulty": "1200",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1586,
+          "eligible_case_count": 8
+        }
+      },
+      {
+        "question_id": "aaf74ecb1ca17b0d6364fa63bd950f0c",
+        "platform": "codeforces",
+        "difficulty": "800",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1589,
+          "eligible_case_count": 7
+        }
+      },
+      {
+        "question_id": "3c22ce7c8aeec331b5404f83929a31c7",
+        "platform": "codeforces",
+        "difficulty": "900",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1697,
+          "eligible_case_count": 11
+        }
+      },
+      {
+        "question_id": "f0af2ce0dbc5a716fb47f04eb617f836",
+        "platform": "codeforces",
+        "difficulty": "1100",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1678,
+          "eligible_case_count": 10
+        }
+      },
+      {
+        "question_id": "19d4a0fdc4b9c536b171050f4a407a0f",
+        "platform": "codeforces",
+        "difficulty": "1000",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1896,
+          "eligible_case_count": 1
+        }
+      },
+      {
+        "question_id": "ac21e69eb5221f96990d7b7fc2fff489",
+        "platform": "codeforces",
+        "difficulty": "1300",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1573,
+          "eligible_case_count": 35
+        }
+      },
+      {
+        "question_id": "edd961333ba659db75e728737f752d1b",
+        "platform": "codeforces",
+        "difficulty": "1000",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1688,
+          "eligible_case_count": 4
+        }
+      },
+      {
+        "question_id": "1d99832b3220eb9d2ffbe7dcce6eb149",
+        "platform": "codeforces",
+        "difficulty": "1100",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1594,
+          "eligible_case_count": 10
+        }
+      },
+      {
+        "question_id": "bb96493d1175e9271b3bfa599805d2f6",
+        "platform": "codeforces",
+        "difficulty": "1400",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1921,
+          "eligible_case_count": 26
+        }
+      },
+      {
+        "question_id": "6be640b609ded4a11ee68f7a19a01fd1",
+        "platform": "codeforces",
+        "difficulty": "1000",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1826,
+          "eligible_case_count": 23
+        }
+      },
+      {
+        "question_id": "6573d40c74c3847ec395192c76047047",
+        "platform": "codeforces",
+        "difficulty": "1000",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1632,
+          "eligible_case_count": 109
+        }
+      },
+      {
+        "question_id": "c08bdc93fc257619f6cb609e02f15cd7",
+        "platform": "codeforces",
+        "difficulty": "1100",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1944,
+          "eligible_case_count": 48
+        }
+      },
+      {
+        "question_id": "4355d2208081c6a7064c15aa05f4a435",
+        "platform": "codeforces",
+        "difficulty": "1400",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1385,
+          "eligible_case_count": 1
+        }
+      },
+      {
+        "question_id": "21f4e353baad01a748f73a6d1dc11b4a",
+        "platform": "codeforces",
+        "difficulty": "800",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1698,
+          "eligible_case_count": 1
+        }
+      },
+      {
+        "question_id": "834ca8c8cc447c2b43a83002b89e20cb",
+        "platform": "codechef",
+        "difficulty": "UNKNOWN_DIFFICULTY",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 5525,
+          "eligible_case_count": 1
+        }
+      }
+    ]
+  },
+  "dev": {
+    "sha256": "65c2e3a2ce8864125c6886d30b636503662a261c460754c3598d26980026bceb",
+    "problems": [
+      {
+        "question_id": "cfcd54790f9e6b456b9c88e252ab3f7c",
+        "platform": "codechef",
+        "difficulty": "interview",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 20685,
+          "eligible_case_count": 101
+        }
+      },
+      {
+        "question_id": "b6d5b8ea8e02220dc72ffa2a8bb45639",
+        "platform": "hackerearth",
+        "difficulty": "MEDIUM",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 6110,
+          "eligible_case_count": 1
+        }
+      },
+      {
+        "question_id": "5556e9038c91b7eb616556b245663363",
+        "platform": "codechef",
+        "difficulty": "EASY",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 9010,
+          "eligible_case_count": 1
+        }
+      },
+      {
+        "question_id": "9980de90f8d2e8777c3c54a810be427c",
+        "platform": "codeforces",
+        "difficulty": "EASY",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 8787,
+          "eligible_case_count": 134
+        }
+      },
+      {
+        "question_id": "c50e85e84df108c00a18058d3e97ac07",
+        "platform": "codechef",
+        "difficulty": "EASY",
+        "source": {
+          "source": "taco",
+          "split": "train",
+          "index": 8943,
+          "eligible_case_count": 1
+        }
+      },
+      {
+        "question_id": "7361a5ce1c179c6f7e87c168c3bc9e22",
+        "platform": "atcoder",
+        "difficulty": "0",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1434,
+          "eligible_case_count": 3
+        }
+      },
+      {
+        "question_id": "62f1fabac5a102b47466a10efee15b77",
+        "platform": "atcoder",
+        "difficulty": "0",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1543,
+          "eligible_case_count": 3
+        }
+      },
+      {
+        "question_id": "01d6adb15ad2c9746745a9fdf97f5bfc",
+        "platform": "codechef",
+        "difficulty": "2",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1882,
+          "eligible_case_count": 1
+        }
+      },
+      {
+        "question_id": "18b9e6b382926b4bc31d2913aca82e8f",
+        "platform": "atcoder",
+        "difficulty": "0",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1854,
+          "eligible_case_count": 4
+        }
+      },
+      {
+        "question_id": "cf745aaa0df9fbdcbda19481dbd45b3f",
+        "platform": "codechef",
+        "difficulty": "1",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1467,
+          "eligible_case_count": 1
+        }
+      },
+      {
+        "question_id": "ca67359c13a2453760ff3d8a909a161e",
+        "platform": "codeforces",
+        "difficulty": "1000",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1475,
+          "eligible_case_count": 9
+        }
+      },
+      {
+        "question_id": "75383f12130b46cf761c755cb0711c63",
+        "platform": "codeforces",
+        "difficulty": "1100",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1989,
+          "eligible_case_count": 65
+        }
+      },
+      {
+        "question_id": "ba5ae4331b31080cbce2618e10155a04",
+        "platform": "codeforces",
+        "difficulty": "1100",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1685,
+          "eligible_case_count": 1
+        }
+      },
+      {
+        "question_id": "417346cdd3a55fe985b422dc057a3e54",
+        "platform": "codeforces",
+        "difficulty": "1100",
+        "source": {
+          "source": "code_contests",
+          "split": "train",
+          "index": 1938,
+          "eligible_case_count": 7
+        }
+      }
+    ]
+  }
+}

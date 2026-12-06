@@ -1,0 +1,1832 @@
+{
+  "full_reasoning": {
+    "100": {
+      "2048": {
+        "capped_with_extractable_syntax_valid_python": 2,
+        "capped_with_repeated_reasoning": 10,
+        "capped_with_repeated_response": 12,
+        "complete_syntax_valid_programs_scored": 1,
+        "length_stops": 13,
+        "mean_output_tokens": 1914.5714285714287,
+        "mean_reasoning_tokens": 1647.5,
+        "median_reasoning_tokens": 2044.0,
+        "n": 14,
+        "outcomes": {
+          "length_limit": 13,
+          "runtime_error": 1
+        },
+        "pass_at_1": 0.0,
+        "passed": 0,
+        "retention_percent": 100
+      },
+      "4096": {
+        "capped_with_extractable_syntax_valid_python": 2,
+        "capped_with_repeated_reasoning": 10,
+        "capped_with_repeated_response": 12,
+        "complete_syntax_valid_programs_scored": 1,
+        "length_stops": 13,
+        "mean_output_tokens": 3816.285714285714,
+        "mean_reasoning_tokens": 3246.3571428571427,
+        "median_reasoning_tokens": 4092.0,
+        "n": 14,
+        "outcomes": {
+          "length_limit": 13,
+          "runtime_error": 1
+        },
+        "pass_at_1": 0.0,
+        "passed": 0,
+        "retention_percent": 100
+      },
+      "paired": {
+        "both_capped_continued_repetition_from_prefix": 12,
+        "both_capped_extends_old_prefix": 13,
+        "both_capped_repeated_added_text": 12,
+        "old_capped": 13,
+        "old_capped_now_passed": 0,
+        "old_capped_now_reached_execution": 0,
+        "old_capped_repeated_added_text": 12,
+        "still_capped": 13
+      },
+      "per_problem": [
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": true,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 2,
+            "max_repeated_response_span": 67,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 657
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": true,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 2,
+            "max_repeated_response_span": 24,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 657
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 42,
+          "platform": "codechef",
+          "question_id": "cfcd54790f9e6b456b9c88e252ab3f7c",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 117,
+            "max_repeated_response_span": 117,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 57,
+            "max_repeated_response_span": 57,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 60,
+          "platform": "hackerearth",
+          "question_id": "b6d5b8ea8e02220dc72ffa2a8bb45639",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": true,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 1,
+            "max_repeated_response_span": 49,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 125
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": true,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 1,
+            "max_repeated_response_span": 22,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 125
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 27,
+          "platform": "codechef",
+          "question_id": "5556e9038c91b7eb616556b245663363",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 294,
+            "max_repeated_response_span": 294,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 137,
+            "max_repeated_response_span": 137,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 156,
+          "platform": "codeforces",
+          "question_id": "9980de90f8d2e8777c3c54a810be427c",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 93,
+            "max_repeated_response_span": 93,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 45,
+            "max_repeated_response_span": 45,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 49,
+          "platform": "codechef",
+          "question_id": "c50e85e84df108c00a18058d3e97ac07",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 82,
+            "max_repeated_response_span": 82,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 40,
+            "max_repeated_response_span": 40,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 43,
+          "platform": "atcoder",
+          "question_id": "7361a5ce1c179c6f7e87c168c3bc9e22",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 8,
+            "max_repeated_response_span": 8,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 3747
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 4,
+            "max_repeated_response_span": 4,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 1843
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 5,
+          "platform": "atcoder",
+          "question_id": "62f1fabac5a102b47466a10efee15b77",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 62,
+            "max_repeated_response_span": 62,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 28,
+            "max_repeated_response_span": 28,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 34,
+          "platform": "codechef",
+          "question_id": "01d6adb15ad2c9746745a9fdf97f5bfc",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 101,
+            "max_repeated_response_span": 101,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 45,
+            "max_repeated_response_span": 45,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 56,
+          "platform": "atcoder",
+          "question_id": "18b9e6b382926b4bc31d2913aca82e8f",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 104,
+            "max_repeated_response_span": 104,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 51,
+            "max_repeated_response_span": 51,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 54,
+          "platform": "codechef",
+          "question_id": "cf745aaa0df9fbdcbda19481dbd45b3f",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 1,
+            "max_repeated_response_span": 1,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 1,
+            "max_repeated_response_span": 1,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 1,
+          "platform": "codeforces",
+          "question_id": "ca67359c13a2453760ff3d8a909a161e",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 45,
+            "max_repeated_response_span": 45,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 22,
+            "max_repeated_response_span": 22,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 24,
+          "platform": "codeforces",
+          "question_id": "75383f12130b46cf761c755cb0711c63",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 27,
+            "max_repeated_response_span": 27,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 13,
+            "max_repeated_response_span": 13,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 15,
+          "platform": "codeforces",
+          "question_id": "ba5ae4331b31080cbce2618e10155a04",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": false,
+            "extractable_syntax_valid_python": true,
+            "generated_tokens": 180,
+            "max_repeated_reasoning_span": 0,
+            "max_repeated_response_span": 1,
+            "outcome": "runtime_error",
+            "passed_source_tests": false,
+            "reached_execution": true,
+            "reasoning_tokens": 0
+          },
+          "before": {
+            "capped": false,
+            "extractable_syntax_valid_python": true,
+            "generated_tokens": 180,
+            "max_repeated_reasoning_span": 0,
+            "max_repeated_response_span": 1,
+            "outcome": "runtime_error",
+            "passed_source_tests": false,
+            "reached_execution": true,
+            "reasoning_tokens": 0
+          },
+          "extends_old_capped_text": false,
+          "max_repeated_added_span": null,
+          "platform": "codeforces",
+          "question_id": "417346cdd3a55fe985b422dc057a3e54",
+          "retention_percent": 100
+        }
+      ]
+    },
+    "60": {
+      "2048": {
+        "capped_with_extractable_syntax_valid_python": 3,
+        "capped_with_repeated_reasoning": 12,
+        "capped_with_repeated_response": 13,
+        "complete_syntax_valid_programs_scored": 1,
+        "length_stops": 13,
+        "mean_output_tokens": 1914.5714285714287,
+        "mean_reasoning_tokens": 1758.4285714285713,
+        "median_reasoning_tokens": 2044.0,
+        "n": 14,
+        "outcomes": {
+          "length_limit": 13,
+          "runtime_error": 1
+        },
+        "pass_at_1": 0.0,
+        "passed": 0,
+        "retention_percent": 60
+      },
+      "4096": {
+        "capped_with_extractable_syntax_valid_python": 2,
+        "capped_with_repeated_reasoning": 12,
+        "capped_with_repeated_response": 13,
+        "complete_syntax_valid_programs_scored": 1,
+        "length_stops": 13,
+        "mean_output_tokens": 3816.285714285714,
+        "mean_reasoning_tokens": 3514.1428571428573,
+        "median_reasoning_tokens": 4092.0,
+        "n": 14,
+        "outcomes": {
+          "length_limit": 13,
+          "runtime_error": 1
+        },
+        "pass_at_1": 0.0,
+        "passed": 0,
+        "retention_percent": 60
+      },
+      "paired": {
+        "both_capped_continued_repetition_from_prefix": 13,
+        "both_capped_extends_old_prefix": 13,
+        "both_capped_repeated_added_text": 13,
+        "old_capped": 13,
+        "old_capped_now_passed": 0,
+        "old_capped_now_reached_execution": 0,
+        "old_capped_repeated_added_text": 13,
+        "still_capped": 13
+      },
+      "per_problem": [
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": true,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 2,
+            "max_repeated_response_span": 67,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 664
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": true,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 2,
+            "max_repeated_response_span": 24,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 664
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 43,
+          "platform": "codechef",
+          "question_id": "cfcd54790f9e6b456b9c88e252ab3f7c",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 292,
+            "max_repeated_response_span": 292,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 135,
+            "max_repeated_response_span": 135,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 155,
+          "platform": "hackerearth",
+          "question_id": "b6d5b8ea8e02220dc72ffa2a8bb45639",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 36,
+            "max_repeated_response_span": 36,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4060
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": true,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 16,
+            "max_repeated_response_span": 18,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 1840
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 18,
+          "platform": "codechef",
+          "question_id": "5556e9038c91b7eb616556b245663363",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 29,
+            "max_repeated_response_span": 29,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 13,
+            "max_repeated_response_span": 13,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 16,
+          "platform": "codeforces",
+          "question_id": "9980de90f8d2e8777c3c54a810be427c",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 75,
+            "max_repeated_response_span": 75,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 35,
+            "max_repeated_response_span": 35,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 40,
+          "platform": "codechef",
+          "question_id": "c50e85e84df108c00a18058d3e97ac07",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 82,
+            "max_repeated_response_span": 82,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 40,
+            "max_repeated_response_span": 40,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 43,
+          "platform": "atcoder",
+          "question_id": "7361a5ce1c179c6f7e87c168c3bc9e22",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 22,
+            "max_repeated_response_span": 22,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 11,
+            "max_repeated_response_span": 11,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 12,
+          "platform": "atcoder",
+          "question_id": "62f1fabac5a102b47466a10efee15b77",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": true,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 13,
+            "max_repeated_response_span": 14,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 3596
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 7,
+            "max_repeated_response_span": 7,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 1988
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 7,
+          "platform": "codechef",
+          "question_id": "01d6adb15ad2c9746745a9fdf97f5bfc",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 55,
+            "max_repeated_response_span": 55,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 26,
+            "max_repeated_response_span": 26,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 30,
+          "platform": "atcoder",
+          "question_id": "18b9e6b382926b4bc31d2913aca82e8f",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 39,
+            "max_repeated_response_span": 39,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 19,
+            "max_repeated_response_span": 19,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 20,
+          "platform": "codechef",
+          "question_id": "cf745aaa0df9fbdcbda19481dbd45b3f",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 25,
+            "max_repeated_response_span": 25,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 12,
+            "max_repeated_response_span": 12,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 13,
+          "platform": "codeforces",
+          "question_id": "ca67359c13a2453760ff3d8a909a161e",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 9,
+            "max_repeated_response_span": 9,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4050
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": true,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 4,
+            "max_repeated_response_span": 4,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 1730
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 5,
+          "platform": "codeforces",
+          "question_id": "75383f12130b46cf761c755cb0711c63",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 62,
+            "max_repeated_response_span": 62,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 28,
+            "max_repeated_response_span": 28,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 34,
+          "platform": "codeforces",
+          "question_id": "ba5ae4331b31080cbce2618e10155a04",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": false,
+            "extractable_syntax_valid_python": true,
+            "generated_tokens": 180,
+            "max_repeated_reasoning_span": 0,
+            "max_repeated_response_span": 1,
+            "outcome": "runtime_error",
+            "passed_source_tests": false,
+            "reached_execution": true,
+            "reasoning_tokens": 0
+          },
+          "before": {
+            "capped": false,
+            "extractable_syntax_valid_python": true,
+            "generated_tokens": 180,
+            "max_repeated_reasoning_span": 0,
+            "max_repeated_response_span": 1,
+            "outcome": "runtime_error",
+            "passed_source_tests": false,
+            "reached_execution": true,
+            "reasoning_tokens": 0
+          },
+          "extends_old_capped_text": false,
+          "max_repeated_added_span": null,
+          "platform": "codeforces",
+          "question_id": "417346cdd3a55fe985b422dc057a3e54",
+          "retention_percent": 60
+        }
+      ]
+    }
+  },
+  "llmlingua2": {
+    "100": {
+      "2048": {
+        "capped_with_extractable_syntax_valid_python": 0,
+        "capped_with_repeated_reasoning": 11,
+        "capped_with_repeated_response": 11,
+        "complete_syntax_valid_programs_scored": 2,
+        "length_stops": 12,
+        "mean_output_tokens": 1824,
+        "mean_reasoning_tokens": 1804.2857142857142,
+        "median_reasoning_tokens": 2044.0,
+        "n": 14,
+        "outcomes": {
+          "length_limit": 12,
+          "output_mismatch": 1,
+          "runtime_error": 1
+        },
+        "pass_at_1": 0.0,
+        "passed": 0,
+        "retention_percent": 100
+      },
+      "4096": {
+        "capped_with_extractable_syntax_valid_python": 0,
+        "capped_with_repeated_reasoning": 11,
+        "capped_with_repeated_response": 11,
+        "complete_syntax_valid_programs_scored": 2,
+        "length_stops": 12,
+        "mean_output_tokens": 3579.4285714285716,
+        "mean_reasoning_tokens": 3559.714285714286,
+        "median_reasoning_tokens": 4092.0,
+        "n": 14,
+        "outcomes": {
+          "length_limit": 12,
+          "output_mismatch": 1,
+          "runtime_error": 1
+        },
+        "pass_at_1": 0.0,
+        "passed": 0,
+        "retention_percent": 100
+      },
+      "paired": {
+        "both_capped_continued_repetition_from_prefix": 11,
+        "both_capped_extends_old_prefix": 12,
+        "both_capped_repeated_added_text": 11,
+        "old_capped": 12,
+        "old_capped_now_passed": 0,
+        "old_capped_now_reached_execution": 0,
+        "old_capped_repeated_added_text": 11,
+        "still_capped": 12
+      },
+      "per_problem": [
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 33,
+            "max_repeated_response_span": 33,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 17,
+            "max_repeated_response_span": 17,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 17,
+          "platform": "codechef",
+          "question_id": "cfcd54790f9e6b456b9c88e252ab3f7c",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 44,
+            "max_repeated_response_span": 44,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 22,
+            "max_repeated_response_span": 22,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 22,
+          "platform": "hackerearth",
+          "question_id": "b6d5b8ea8e02220dc72ffa2a8bb45639",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 203,
+            "max_repeated_response_span": 203,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 101,
+            "max_repeated_response_span": 101,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 102,
+          "platform": "codechef",
+          "question_id": "5556e9038c91b7eb616556b245663363",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 138,
+            "max_repeated_response_span": 138,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 67,
+            "max_repeated_response_span": 67,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 70,
+          "platform": "codeforces",
+          "question_id": "9980de90f8d2e8777c3c54a810be427c",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": false,
+            "extractable_syntax_valid_python": true,
+            "generated_tokens": 359,
+            "max_repeated_reasoning_span": 1,
+            "max_repeated_response_span": 1,
+            "outcome": "output_mismatch",
+            "passed_source_tests": false,
+            "reached_execution": true,
+            "reasoning_tokens": 242
+          },
+          "before": {
+            "capped": false,
+            "extractable_syntax_valid_python": true,
+            "generated_tokens": 359,
+            "max_repeated_reasoning_span": 1,
+            "max_repeated_response_span": 1,
+            "outcome": "output_mismatch",
+            "passed_source_tests": false,
+            "reached_execution": true,
+            "reasoning_tokens": 242
+          },
+          "extends_old_capped_text": false,
+          "max_repeated_added_span": null,
+          "platform": "codechef",
+          "question_id": "c50e85e84df108c00a18058d3e97ac07",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 32,
+            "max_repeated_response_span": 32,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 16,
+            "max_repeated_response_span": 16,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2043
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 16,
+          "platform": "atcoder",
+          "question_id": "7361a5ce1c179c6f7e87c168c3bc9e22",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 59,
+            "max_repeated_response_span": 59,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 27,
+            "max_repeated_response_span": 27,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 32,
+          "platform": "atcoder",
+          "question_id": "62f1fabac5a102b47466a10efee15b77",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 34,
+            "max_repeated_response_span": 34,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 17,
+            "max_repeated_response_span": 17,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 17,
+          "platform": "codechef",
+          "question_id": "01d6adb15ad2c9746745a9fdf97f5bfc",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 653,
+            "max_repeated_response_span": 653,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4091
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 312,
+            "max_repeated_response_span": 312,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 339,
+          "platform": "atcoder",
+          "question_id": "18b9e6b382926b4bc31d2913aca82e8f",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 99,
+            "max_repeated_response_span": 99,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 49,
+            "max_repeated_response_span": 49,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 50,
+          "platform": "codechef",
+          "question_id": "cf745aaa0df9fbdcbda19481dbd45b3f",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 1,
+            "max_repeated_response_span": 1,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 1,
+            "max_repeated_response_span": 1,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 1,
+          "platform": "codeforces",
+          "question_id": "ca67359c13a2453760ff3d8a909a161e",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 56,
+            "max_repeated_response_span": 56,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 26,
+            "max_repeated_response_span": 26,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 30,
+          "platform": "codeforces",
+          "question_id": "75383f12130b46cf761c755cb0711c63",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 509,
+            "max_repeated_response_span": 509,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 253,
+            "max_repeated_response_span": 253,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 255,
+          "platform": "codeforces",
+          "question_id": "ba5ae4331b31080cbce2618e10155a04",
+          "retention_percent": 100
+        },
+        {
+          "after": {
+            "capped": false,
+            "extractable_syntax_valid_python": true,
+            "generated_tokens": 601,
+            "max_repeated_reasoning_span": 2,
+            "max_repeated_response_span": 2,
+            "outcome": "runtime_error",
+            "passed_source_tests": false,
+            "reached_execution": true,
+            "reasoning_tokens": 491
+          },
+          "before": {
+            "capped": false,
+            "extractable_syntax_valid_python": true,
+            "generated_tokens": 601,
+            "max_repeated_reasoning_span": 2,
+            "max_repeated_response_span": 2,
+            "outcome": "runtime_error",
+            "passed_source_tests": false,
+            "reached_execution": true,
+            "reasoning_tokens": 491
+          },
+          "extends_old_capped_text": false,
+          "max_repeated_added_span": null,
+          "platform": "codeforces",
+          "question_id": "417346cdd3a55fe985b422dc057a3e54",
+          "retention_percent": 100
+        }
+      ]
+    },
+    "60": {
+      "2048": {
+        "capped_with_extractable_syntax_valid_python": 0,
+        "capped_with_repeated_reasoning": 10,
+        "capped_with_repeated_response": 10,
+        "complete_syntax_valid_programs_scored": 0,
+        "length_stops": 13,
+        "mean_output_tokens": 1924.7857142857142,
+        "mean_reasoning_tokens": 1920.357142857143,
+        "median_reasoning_tokens": 2044.0,
+        "n": 14,
+        "outcomes": {
+          "length_limit": 13,
+          "missing_final_code": 1
+        },
+        "pass_at_1": 0.0,
+        "passed": 0,
+        "retention_percent": 60
+      },
+      "4096": {
+        "capped_with_extractable_syntax_valid_python": 0,
+        "capped_with_repeated_reasoning": 10,
+        "capped_with_repeated_response": 10,
+        "complete_syntax_valid_programs_scored": 0,
+        "length_stops": 13,
+        "mean_output_tokens": 3826.5,
+        "mean_reasoning_tokens": 3822.0714285714284,
+        "median_reasoning_tokens": 4092.0,
+        "n": 14,
+        "outcomes": {
+          "length_limit": 13,
+          "missing_final_code": 1
+        },
+        "pass_at_1": 0.0,
+        "passed": 0,
+        "retention_percent": 60
+      },
+      "paired": {
+        "both_capped_continued_repetition_from_prefix": 10,
+        "both_capped_extends_old_prefix": 13,
+        "both_capped_repeated_added_text": 10,
+        "old_capped": 13,
+        "old_capped_now_passed": 0,
+        "old_capped_now_reached_execution": 0,
+        "old_capped_repeated_added_text": 10,
+        "still_capped": 13
+      },
+      "per_problem": [
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 33,
+            "max_repeated_response_span": 33,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 17,
+            "max_repeated_response_span": 17,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 17,
+          "platform": "codechef",
+          "question_id": "cfcd54790f9e6b456b9c88e252ab3f7c",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 44,
+            "max_repeated_response_span": 44,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 22,
+            "max_repeated_response_span": 22,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 22,
+          "platform": "hackerearth",
+          "question_id": "b6d5b8ea8e02220dc72ffa2a8bb45639",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 203,
+            "max_repeated_response_span": 203,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 101,
+            "max_repeated_response_span": 101,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 102,
+          "platform": "codechef",
+          "question_id": "5556e9038c91b7eb616556b245663363",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 138,
+            "max_repeated_response_span": 138,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 67,
+            "max_repeated_response_span": 67,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 70,
+          "platform": "codeforces",
+          "question_id": "9980de90f8d2e8777c3c54a810be427c",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": false,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 323,
+            "max_repeated_reasoning_span": 1,
+            "max_repeated_response_span": 1,
+            "outcome": "missing_final_code",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 314
+          },
+          "before": {
+            "capped": false,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 323,
+            "max_repeated_reasoning_span": 1,
+            "max_repeated_response_span": 1,
+            "outcome": "missing_final_code",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 314
+          },
+          "extends_old_capped_text": false,
+          "max_repeated_added_span": null,
+          "platform": "codechef",
+          "question_id": "c50e85e84df108c00a18058d3e97ac07",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 32,
+            "max_repeated_response_span": 32,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 16,
+            "max_repeated_response_span": 16,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2043
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 16,
+          "platform": "atcoder",
+          "question_id": "7361a5ce1c179c6f7e87c168c3bc9e22",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 1,
+            "max_repeated_response_span": 1,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 1,
+            "max_repeated_response_span": 1,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 1,
+          "platform": "atcoder",
+          "question_id": "62f1fabac5a102b47466a10efee15b77",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 104,
+            "max_repeated_response_span": 104,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 49,
+            "max_repeated_response_span": 49,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 56,
+          "platform": "codechef",
+          "question_id": "01d6adb15ad2c9746745a9fdf97f5bfc",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 653,
+            "max_repeated_response_span": 653,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4091
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 312,
+            "max_repeated_response_span": 312,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 339,
+          "platform": "atcoder",
+          "question_id": "18b9e6b382926b4bc31d2913aca82e8f",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 235,
+            "max_repeated_response_span": 235,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 115,
+            "max_repeated_response_span": 115,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 120,
+          "platform": "codechef",
+          "question_id": "cf745aaa0df9fbdcbda19481dbd45b3f",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 1,
+            "max_repeated_response_span": 1,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 1,
+            "max_repeated_response_span": 1,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 1,
+          "platform": "codeforces",
+          "question_id": "ca67359c13a2453760ff3d8a909a161e",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 1,
+            "max_repeated_response_span": 1,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 1,
+            "max_repeated_response_span": 1,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 1,
+          "platform": "codeforces",
+          "question_id": "75383f12130b46cf761c755cb0711c63",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 509,
+            "max_repeated_response_span": 509,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 253,
+            "max_repeated_response_span": 253,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 255,
+          "platform": "codeforces",
+          "question_id": "ba5ae4331b31080cbce2618e10155a04",
+          "retention_percent": 60
+        },
+        {
+          "after": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 4096,
+            "max_repeated_reasoning_span": 173,
+            "max_repeated_response_span": 173,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 4092
+          },
+          "before": {
+            "capped": true,
+            "extractable_syntax_valid_python": false,
+            "generated_tokens": 2048,
+            "max_repeated_reasoning_span": 80,
+            "max_repeated_response_span": 80,
+            "outcome": "length_limit",
+            "passed_source_tests": false,
+            "reached_execution": false,
+            "reasoning_tokens": 2044
+          },
+          "extends_old_capped_text": true,
+          "max_repeated_added_span": 93,
+          "platform": "codeforces",
+          "question_id": "417346cdd3a55fe985b422dc057a3e54",
+          "retention_percent": 60
+        }
+      ]
+    }
+  }
+}
