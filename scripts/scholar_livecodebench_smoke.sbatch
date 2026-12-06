@@ -21,8 +21,12 @@ if [[ ! -s "$image" ]]; then
     apptainer pull "$image" docker://python:3.12-slim-bookworm
 fi
 container=(apptainer exec --cleanenv --containall --bind "$work:/work" --pwd /work "$image")
+install_tmp=".pip-tmp/$SLURM_JOB_ID"
+mkdir -p "$install_tmp"
 "${container[@]}" python -m venv .venv
-"${container[@]}" .venv/bin/python -m pip install --disable-pip-version-check -r requirements-livecodebench.txt
+"${container[@]}" env TMPDIR="/work/$install_tmp" .venv/bin/python -m pip install \
+    --disable-pip-version-check --no-cache-dir -r requirements-livecodebench.txt
+"${container[@]}" .venv/bin/python -c 'import platform; print("Runtime:", platform.system(), platform.machine(), platform.python_version())'
 "${container[@]}" env PYTHONPATH=/work/upstream OPENBLAS_NUM_THREADS=1 .venv/bin/python \
     scripts/smoke_livecodebench.py --dataset test6.jsonl --tokenizer tokenizer.json \
     --out "results/$SLURM_JOB_ID"

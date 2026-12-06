@@ -8,7 +8,7 @@ CS 577 project by Caleb Li and Advait Bhowmik. We test whether adapting LLMLingu
 
 ## LiveCodeBench evaluator
 
-The evaluator scores one saved Python response per question with the official LiveCodeBench code-generation grader. [The smoke manifest](configs/livecodebench-smoke.json) pins three problems from the release-v6 increment, including stdin and function-call tasks. This slice verifies the evaluator. The final benchmark slice and training-overlap check are separate from this smoke test. [Smoke-test results](reports/livecodebench-smoke-results.json)
+The evaluator scores one saved Python response per question with the official LiveCodeBench code-generation grader. [The smoke manifest](configs/livecodebench-smoke.json) pins three problems from the release-v6 increment, including stdin and function-call tasks. All three assertions passed on Scholar in CPU job `500111`. The final benchmark slice and training-overlap check are separate from this smoke test. [Scholar results](reports/livecodebench-scholar-smoke-results.json) · [Local results](reports/livecodebench-smoke-results.json)
 
 ### Stage the pinned smoke inputs
 
