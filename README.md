@@ -2,7 +2,9 @@
 
 CS 577 project by Caleb Li and Advait Bhowmik. We test whether adapting LLMLingua-2 to programming reasoning improves the pass@1 versus generated-token tradeoff. A second experiment compares dataset and generator-produced traces as compressor supervision while both compressors prune the same dataset-derived generator training corpus.
 
-[Read the completed 200-record audit](reports/nemotron-200.md).
+**Built with Qwen.**
+
+[Start with the CS 577 handoff](HANDOFF.md) for current results, a Scholar runbook, and the remaining experiments. [Read the completed 200-record audit](reports/nemotron-200.md).
 
 ## Reproduce the 200-record Nemotron audit
 
