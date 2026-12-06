@@ -58,6 +58,43 @@ PYTHONPATH=/path/to/pinned/LiveCodeBench python scripts/evaluate_livecodebench.p
 
 Use an isolated CPU environment for model-generated submissions. The grader runs the first complete Python block, or syntax-valid bare Python, against the released public and private tests. Clean completion requires an uncapped stop with syntax-valid final code. It is measured separately from execution correctness. The output includes both metrics, cap hits, token counts, and per-problem scores.
 
+### Generate and score the n=500 integration pilot
+
+The [eight-problem manifest](configs/livecodebench-n500-pilot.json) pins a March 2025 exploratory slice. It is balanced across easy and medium AtCoder and LeetCode problems. The training overlap audit requires the exact n=500 training manifest. See the [base-model integration check](reports/livecodebench-generator-smoke-results.json) for the three earlier generator-to-grader cases.
+
+Screen the pinned problems using the original `train.jsonl` and `train_sha256` from the n=500 training run. The script reports matching IDs, normalized statements, and candidates for manual near-duplicate review. Review the candidates before freezing the final benchmark slice.
+
+```bash
+python scripts/audit_livecodebench_overlap.py \
+  --manifest configs/livecodebench-n500-pilot.json --dataset /path/to/test6.jsonl \
+  --train /path/to/n500/train.jsonl --train-sha256 "$TRAIN_SHA256" \
+  --output runs/livecodebench-overlap.json
+```
+
+Export the questions from the pinned dataset shard. The export gives Scholar each problem statement and its invocation instructions, including the starter signature for function-call tasks.
+
+```bash
+python scripts/export_livecodebench_problems.py \
+  --manifest configs/livecodebench-n500-pilot.json --dataset /path/to/test6.jsonl \
+  --output runs/livecodebench-pilot-questions.jsonl
+```
+
+Use the exported JSONL as the input to the [Scholar generator](docs/n500-scholar-generator.md). Use `code` for the code-only comparison and `ratio60` for the tagless reasoning comparison. Run the base under both prompts, the code-only adapter under `code`, and the full, frozen-compressor, and adapted-compressor adapters under `ratio60`. All runs use one greedy response per problem with a 4,096-token cap.
+
+For isolated grading, use the same Python image pinned in the Nemotron audit below. Install the evaluator's requirements into a directory from that image so the binary wheels match its Python and architecture. The scorer mounts that directory and the input files read-only and disables the container's network.
+
+```bash
+mkdir -p "$PWD/runs/livecodebench-deps"
+image='python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016'
+docker run --rm \
+  --mount "type=bind,src=$PWD/requirements-livecodebench.txt,dst=/requirements.txt,readonly" \
+  --mount "type=bind,src=$PWD/runs/livecodebench-deps,dst=/deps" \
+  "$image" python -m pip install --target /deps -r /requirements.txt
+bash scripts/score_livecodebench_docker.sh /path/to/pinned/LiveCodeBench runs/livecodebench-deps \
+  configs/livecodebench-n500-pilot.json /path/to/test6.jsonl /path/to/generations.jsonl \
+  .audit/models/qwen-mlx-4bit/tokenizer.json > runs/livecodebench-pilot-score.json
+```
+
 ## Reproduce the 200-record Nemotron audit
 
 Requires Python 3.10+ and Docker for the execution stage. Run from the repository root.
