@@ -9,11 +9,10 @@ from statistics import mean, median
 
 from transformers import AutoTokenizer
 
-from audit_nemotron import syntax_passes
 from build_nemotron_pilot import all_tests, read_jsonl
-from evaluate_pruning_pilot import matches_suite, parse_completion
+from evaluate_pruning_pilot import matches_suite
 from hf_sources import load_sources
-from nemotron_records import PYTHON_BLOCK
+from pilot_completion import first_program, parse_completion, syntax_passes
 
 CONDITIONS = ("base", "full-reasoning", "llmlingua2", "code-only")
 
@@ -26,8 +25,7 @@ def score(row, generated, cases, tokenizer, cap):
     if stop not in {"length", "stop"} or len(tokens) > cap:
         raise ValueError(f"Invalid decode for {row['question_id']}")
     text = tokenizer.decode(tokens)
-    blocks = PYTHON_BLOCK.findall(text)
-    candidate = blocks[0] if blocks else text.strip()
+    candidate, block_count = first_program(text)
     reasoning, final_code, _ = parse_completion(text)
     valid_candidate = bool(candidate) and syntax_passes(candidate)
     outcome, cases_run = "missing_code", 0
@@ -35,14 +33,14 @@ def score(row, generated, cases, tokenizer, cap):
         outcome, cases_run = all_tests(candidate, cases)
         if outcome == "runner_error":
             raise RuntimeError(f"Execution runner failed for {row['question_id']}")
-    elif blocks:
+    elif block_count:
         outcome = "syntax_error"
     return {
         "question_id": row["question_id"],
         "outcome": outcome,
         "clean_completion": stop == "stop" and final_code is not None and syntax_passes(final_code),
         "finish_reason": stop,
-        "complete_python_blocks": len(blocks),
+        "complete_python_blocks": block_count,
         "valid_first_program": valid_candidate,
         "cases_run": cases_run,
         "cases_available": len(cases),

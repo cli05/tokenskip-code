@@ -1,0 +1,90 @@
+{
+  "benchmark": {
+    "grader_commit": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+    "dataset": "livecodebench/code_generation_lite",
+    "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+    "release": "release_v6",
+    "shard": "test6.jsonl",
+    "problems": {
+      "abc392_a": "c7051f78dd2fe607f0cc35b14866ddd81c9575db393335877b0e34c93a459c6e",
+      "abc399_a": "438e0d049f7aab14beec7563333a2bc783aa73cd3d428e8ad08e5b3984fcd909",
+      "3704": "0f9b80e4359da5301c21e5550a8c99b1435effe850862ceddea59bfaa1237a41"
+    }
+  },
+  "summary": {
+    "n": 3,
+    "cap": 256,
+    "timeout_seconds": 6,
+    "passed": 2,
+    "code_pass_at_1": 0.6666666666666666,
+    "clean_completions": 2,
+    "clean_completion_rate": 0.6666666666666666,
+    "length_stops": 1,
+    "cap_hit_rate": 0.3333333333333333,
+    "mean_output_tokens": 99.33333333333333,
+    "median_output_tokens": 33,
+    "mean_reasoning_tokens": 0
+  },
+  "per_problem": [
+    {
+      "question_id": "3704",
+      "platform": "leetcode",
+      "difficulty": "easy",
+      "test_type": "functional",
+      "cases_available": 34,
+      "finish_reason": "length",
+      "clean_completion": false,
+      "valid_first_program": true,
+      "complete_python_blocks": 1,
+      "generated_tokens": 256,
+      "reasoning_tokens": 0,
+      "passed": true,
+      "grader_error_code": null,
+      "grader_error_message": null
+    },
+    {
+      "question_id": "abc392_a",
+      "platform": "atcoder",
+      "difficulty": "easy",
+      "test_type": "stdin",
+      "cases_available": 42,
+      "finish_reason": "stop",
+      "clean_completion": true,
+      "valid_first_program": true,
+      "complete_python_blocks": 1,
+      "generated_tokens": 33,
+      "reasoning_tokens": 0,
+      "passed": true,
+      "grader_error_code": null,
+      "grader_error_message": null
+    },
+    {
+      "question_id": "abc399_a",
+      "platform": "atcoder",
+      "difficulty": "easy",
+      "test_type": "stdin",
+      "cases_available": 44,
+      "finish_reason": "stop",
+      "clean_completion": true,
+      "valid_first_program": true,
+      "complete_python_blocks": 1,
+      "generated_tokens": 9,
+      "reasoning_tokens": 0,
+      "passed": false,
+      "grader_error_code": -2,
+      "grader_error_message": "Wrong answer at output_line_idx=0: 0 != 2"
+    }
+  ],
+  "execution_environment": {
+    "runtime": "Purdue Scholar CPU via Apptainer",
+    "job_id": 500111,
+    "node": "scholar-a000",
+    "partition": "cpu",
+    "state": "COMPLETED",
+    "elapsed": "00:00:24",
+    "exit_code": "0:0",
+    "os": "Linux",
+    "machine": "x86_64",
+    "python": "3.12.16"
+  }
+}

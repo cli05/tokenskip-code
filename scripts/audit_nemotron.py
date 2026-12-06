@@ -15,6 +15,7 @@ from tokenizers import Tokenizer
 
 from hf_sources import SOURCES, TOKENIZER_REVISION, load_sources, tokenizer_file
 from nemotron_records import extract, references
+from pilot_completion import syntax_passes
 from sample_nemotron import DATASET, REVISION
 
 IMAGE = "python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016"
@@ -122,14 +123,6 @@ def container_run(code, tests):
     except (subprocess.SubprocessError, OSError, ValueError, KeyError):
         subprocess.run(["docker", "rm", "-f", name], capture_output=True, timeout=10, check=False)
         return {"outcome": "runner_error", "cases_run": None}
-
-
-def syntax_passes(code):
-    try:
-        compile(code, "<candidate>", "exec")
-        return True
-    except (SyntaxError, ValueError):
-        return False
 
 
 def evaluate(entry, sources, tokenizer, execute):

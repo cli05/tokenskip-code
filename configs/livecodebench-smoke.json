@@ -1,0 +1,12 @@
+{
+  "grader_commit": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+  "dataset": "livecodebench/code_generation_lite",
+  "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+  "release": "release_v6",
+  "shard": "test6.jsonl",
+  "problems": {
+    "abc392_a": "c7051f78dd2fe607f0cc35b14866ddd81c9575db393335877b0e34c93a459c6e",
+    "abc399_a": "438e0d049f7aab14beec7563333a2bc783aa73cd3d428e8ad08e5b3984fcd909",
+    "3704": "0f9b80e4359da5301c21e5550a8c99b1435effe850862ceddea59bfaa1237a41"
+  }
+}

@@ -4,50 +4,22 @@ import argparse
 from collections import Counter
 import json
 from pathlib import Path
-import re
 import statistics
 import time
 
-from audit_nemotron import same_problem, source_tests, syntax_passes
+from audit_nemotron import same_problem, source_tests
 from build_nemotron_pilot import all_tests, read_jsonl
 from hf_sources import load_sources
-from nemotron_records import PYTHON_BLOCK
+from pilot_completion import parse_completion, syntax_passes
 from pilot_decode import greedy_batch
 from pilot_inference_prompt import RETENTIONS, no_tags_messages
 from prepare_pruning_pilot import messages_at
-
-CODE_OPEN = re.compile(r"(?im)^```(?:python|py)[ \t]*\r?\n")
 
 
 def repeated_span(text, width=12, count=4):
     words = text.split()
     spans = Counter(tuple(words[i:i + width]) for i in range(len(words) - width + 1))
     return max(spans.values(), default=0) >= count
-
-
-def parse_completion(text):
-    """Prefer the final Python fence outside reasoning; accept unfenced valid Python."""
-    close = text.rfind("</reasoning>")
-    if close >= 0:
-        prefix = text[:close]
-        think = prefix.split("<reasoning>", 1)[-1].strip()
-        tail = text[close + len("</reasoning>"):]
-        if blocks := PYTHON_BLOCK.findall(tail):
-            return think, blocks[-1], "reasoning_tags_and_fence"
-        if tail.strip() and syntax_passes(tail.strip()):
-            return think, tail.strip(), "reasoning_tags_and_plain_code"
-        return think, None, "missing_final_code"
-
-    openings = list(CODE_OPEN.finditer(text))
-    if openings:
-        blocks = list(PYTHON_BLOCK.finditer(text))
-        if blocks and blocks[-1].start() == openings[-1].start():
-            block = blocks[-1]
-            return text[:block.start()].replace("<reasoning>", "", 1).strip(), block[1], "fence_only"
-        return text[:openings[-1].start()].replace("<reasoning>", "", 1).strip(), None, "unclosed_fence"
-    if text.strip() and syntax_passes(text.strip()):
-        return "", text.strip(), "plain_code"
-    return text.replace("<reasoning>", "", 1).strip(), None, "missing_final_code"
 
 
 def matches_suite(row, source_rows):
