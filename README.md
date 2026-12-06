@@ -70,9 +70,9 @@ python -m mlx_lm convert --hf-path .audit/models/qwen-original \
 python scripts/prepare_pruning_pilot.py --compressor .audit/models/llmlingua2 \
   --out runs/llmlingua2-qwen-pilot/sft
 python -m mlx_lm lora --config configs/llmlingua2-qwen-pilot.yaml
-python scripts/evaluate_pruning_pilot.py --retentions 60 \
+python scripts/evaluate_pruning_pilot.py --legacy-tagged-prompt --retentions 60 \
   --out runs/llmlingua2-qwen-pilot/base
-python scripts/evaluate_pruning_pilot.py --retentions 60 100 \
+python scripts/evaluate_pruning_pilot.py --legacy-tagged-prompt --retentions 60 100 \
   --adapter runs/llmlingua2-qwen-pilot/adapters --out runs/llmlingua2-qwen-pilot/tuned
 ```
 
@@ -87,8 +87,14 @@ Use the same pilot dataset, 4-bit Qwen base, and Apple Silicon environment as ab
 ```sh
 python scripts/prepare_full_reasoning_pilot.py
 python -m mlx_lm lora --config configs/full-reasoning-qwen-pilot.yaml
-python scripts/evaluate_pruning_pilot.py --retentions 100 60 \
+python scripts/evaluate_pruning_pilot.py --legacy-tagged-prompt --retentions 100 60 \
   --adapter runs/full-reasoning-qwen-pilot/adapters --out runs/full-reasoning-qwen-pilot/eval
 ```
 
 The full-reasoning condition uses each original 100%-retention training chat once. Both fine-tunes start from the same base and use identical optimizer, adapter, context, seed, and update-count settings. Full-reasoning targets expose the model to more tokens. Both evaluations use the existing dev split, source test suites, and 2,048-new-token cap. The primary comparison uses the shared 100% prompt, with 60% as a prompt sensitivity check.
+
+## Current pilot inference prompt
+
+[Read the completion diagnostic](reports/repetition-diagnostic.md). New dev evaluations and Scholar prompt exports default to the same prompt: `Solve this programming problem in Python. Reasoning retention: N%. Briefly explain the algorithm, then give one final Python code block and stop.` The prompt omits `<reasoning>` tags. `N` can be 40, 60, 80, or 100; it is still explicit in the input. The existing generator training targets and adapters have not changed. Use `--legacy-tagged-prompt` with `evaluate_pruning_pilot.py` or `--legacy-tagged` with `export_pilot_prompts.py` to reproduce the earlier tagged runs. Save new evaluations to a fresh output directory rather than resuming an older prompt style.
+
+For Scholar generation, run `python scripts/export_pilot_prompts.py --retentions 60 100 --out dev-prompts.json`, then pass that file to `generate_pilot_dev.py`. The standard generation cap is 4,096 for local and Scholar evaluation. `generate_pilot_dev.py` also defaults to 4,096. Older 2,048-token comparisons require an explicit cap argument. The evaluator now reports natural, syntax-valid completions and repeated reasoning alongside pass@1 and cap hits. These prompt changes improve structural completion on the 14-problem dev pilot; final LiveCodeBench pass@1 and whether the model actually follows the requested retention are still unmeasured.

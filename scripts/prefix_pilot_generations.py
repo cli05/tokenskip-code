@@ -9,7 +9,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--from-generations", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
-    parser.add_argument("--cap", type=int, default=2048)
+    parser.add_argument("--cap", type=int, required=True,
+                        help="Historical prefix budget; pass 2048 explicitly for the old comparison")
     args = parser.parse_args()
     if args.cap < 1:
         parser.error("--cap must be positive")

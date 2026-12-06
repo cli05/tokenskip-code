@@ -14,7 +14,7 @@ def main():
     parser.add_argument("--adapter", type=Path)
     parser.add_argument("--prompts", type=Path, default=Path("dev-prompts.json"))
     parser.add_argument("--out", type=Path, required=True)
-    parser.add_argument("--retention", type=int, choices=(0, 60, 100), required=True,
+    parser.add_argument("--retention", type=int, choices=(0, 40, 60, 80, 100), required=True,
                         help="Prompt key, where 0 selects the shared code-only or concise prompt")
     parser.add_argument("--cap", type=int, default=4096)
     parser.add_argument("--probe", action="store_true", help="Decode eight tokens from one prompt")

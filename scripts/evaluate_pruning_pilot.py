@@ -13,9 +13,16 @@ from build_nemotron_pilot import all_tests, read_jsonl
 from hf_sources import load_sources
 from nemotron_records import PYTHON_BLOCK
 from pilot_decode import greedy_batch
+from pilot_inference_prompt import RETENTIONS, no_tags_messages
 from prepare_pruning_pilot import messages_at
 
 CODE_OPEN = re.compile(r"(?im)^```(?:python|py)[ \t]*\r?\n")
+
+
+def repeated_span(text, width=12, count=4):
+    words = text.split()
+    spans = Counter(tuple(words[i:i + width]) for i in range(len(words) - width + 1))
+    return max(spans.values(), default=0) >= count
 
 
 def parse_completion(text):
@@ -75,6 +82,9 @@ def run(args):
     def count(text):
         return len(tokenizer.encode(text, add_special_tokens=False))
 
+    prompt_style = "saved_generations" if args.generations else (
+        "legacy_tagged" if args.legacy_tagged_prompt else "no_tags"
+    )
     summary = []
     for retention in args.retentions:
         path = args.out / f"predictions-{retention}.jsonl"
@@ -84,6 +94,8 @@ def run(args):
             expected = [row["question_id"] for row in rows[:len(records)]]
             if [record["question_id"] for record in records] != expected:
                 raise ValueError(f"Unexpected records in resume file: {path}")
+            if any(record.get("prompt_style") != prompt_style for record in records):
+                raise ValueError(f"Cannot mix prompt styles while resuming {path}")
         else:
             path.write_text("")
         todo = list(zip(rows, tests, strict=True))[len(records):]
@@ -102,8 +114,12 @@ def run(args):
             generations = [(r["token_ids"], r["finish_reason"]) for r in saved[len(records):]]
         else:
             prompts = [
-                tokenizer.apply_chat_template(messages_at(row, "", retention)[:1],
-                                              tokenize=True, add_generation_prompt=True, return_dict=False)
+                tokenizer.apply_chat_template(
+                    messages_at(row, "", retention)[:1] if args.legacy_tagged_prompt
+                    else no_tags_messages(row["question"], retention),
+                    tokenize=True, add_generation_prompt=True, return_dict=False,
+                    enable_thinking=False,
+                )
                 for row, _ in todo
             ]
             limits = [min(args.max_new_tokens, 8192 - len(ids)) for ids in prompts]
@@ -126,9 +142,12 @@ def run(args):
                 record = {
                     "question_id": row["question_id"], "platform": row["platform"],
                     "difficulty": row["difficulty"], "retention_percent": retention,
+                    "prompt_style": prompt_style,
                     "finish_reason": finish_reason, "parse": kind, "outcome": outcome,
                     "cases_run": cases_run, "cases_available": len(cases),
-                    "reasoning_tokens": count(reasoning), "generated_tokens": generated, "text": text,
+                    "reasoning_tokens": count(reasoning), "generated_tokens": generated,
+                    "clean_completion": finish_reason == "stop" and code is not None and syntax_passes(code),
+                    "repeated_reasoning": repeated_span(reasoning), "text": text,
                 }
                 records.append(record)
                 stream.write(json.dumps(record, ensure_ascii=False) + "\n")
@@ -147,10 +166,13 @@ def run(args):
             "mean_output_tokens": statistics.mean(x["generated_tokens"] for x in records),
             "outcomes": dict(Counter(x["outcome"] for x in records)),
             "length_stops": sum(x["finish_reason"] == "length" for x in records),
+            "clean_completions": sum(x["clean_completion"] for x in records),
+            "repeated_reasoning": sum(x["repeated_reasoning"] for x in records),
         })
         result = {
             "model": str(args.model), "adapter": str(args.adapter) if args.adapter else None,
             "greedy": True, "max_new_tokens": args.max_new_tokens, "batch_size": args.batch_size,
+            "prompt_style": prompt_style,
             "results": summary,
         }
         (args.out / "summary.json").write_text(json.dumps(result, indent=2) + "\n")
@@ -164,12 +186,17 @@ def main():
     parser.add_argument("--model", type=Path, default=Path(".audit/models/qwen-mlx-4bit"))
     parser.add_argument("--adapter", type=Path)
     parser.add_argument("--out", type=Path, required=True)
-    parser.add_argument("--retentions", type=int, nargs="+", default=[60, 100])
-    parser.add_argument("--max-new-tokens", type=int, default=2048)
+    parser.add_argument("--retentions", type=int, nargs="+", choices=RETENTIONS, default=[60, 100])
+    parser.add_argument("--legacy-tagged-prompt", action="store_true",
+                        help="Reproduce the original tagged generation prompt")
+    parser.add_argument("--max-new-tokens", type=int, default=4096)
     parser.add_argument("--batch-size", type=int, default=8)
     parser.add_argument("--generations", type=Path, help="Score saved generation token IDs instead of running MLX inference")
     parser.add_argument("--resume", action="store_true")
-    run(parser.parse_args())
+    args = parser.parse_args()
+    if not 0 < args.max_new_tokens <= 8192:
+        parser.error("--max-new-tokens must be between 1 and 8192")
+    run(args)
 
 
 if __name__ == "__main__":

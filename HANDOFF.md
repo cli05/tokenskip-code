@@ -51,7 +51,7 @@ cp scripts/scholar_cap4096.sbatch "$cap/"
 cp scripts/scholar_requirements.txt "$cap/requirements.txt"
 cp scripts/scholar_code_only_pilot.sbatch "$code/"
 cp configs/code-only-qwen-pilot.yaml "$code/code-only.yaml"
-python scripts/export_pilot_prompts.py --out "$cap/dev-prompts.json"
+python scripts/export_pilot_prompts.py --legacy-tagged --out "$cap/dev-prompts.json"
 python scripts/prepare_code_only_pilot.py --out "$code/sft"
 python scripts/export_pilot_prompts.py --concise --out "$code/concise-prompts.json"
 ```
@@ -101,7 +101,7 @@ for adapter in full-reasoning-qwen-pilot llmlingua2-qwen-pilot; do
   python scripts/evaluate_pruning_pilot.py --generations "$raw" \
     --adapter "runs/$adapter/adapters" --retentions 100 60 --max-new-tokens 4096 \
     --out "runs/qwen-cap-4096/$adapter"
-  python scripts/prefix_pilot_generations.py --from-generations "$raw" --out "$prefix"
+  python scripts/prefix_pilot_generations.py --from-generations "$raw" --cap 2048 --out "$prefix"
   python scripts/evaluate_pruning_pilot.py --generations "$prefix" \
     --adapter "runs/$adapter/adapters" --retentions 100 60 --max-new-tokens 2048 \
     --out "runs/scholar-pulled/prefix-evals/$adapter"
