@@ -1,0 +1,13 @@
+{
+  "teacher": "Qwen/Qwen2.5-Coder-3B-Instruct",
+  "train_windows": 3749,
+  "dev_windows": 758,
+  "epochs": 2,
+  "batch_size": 8,
+  "device": "cpu",
+  "epoch_1_mean_loss": 0.6486590402339821,
+  "epoch_2_mean_loss": 0.6038631000625554,
+  "dev_keep_precision": 0.6615720727002278,
+  "dev_keep_recall": 0.9577787049623817,
+  "dev_keep_f1": 0.7825847886332644
+}
