@@ -60,7 +60,7 @@ Use an isolated CPU environment for model-generated submissions. The grader runs
 
 ### Generate and score the n=500 integration pilot
 
-The [eight-problem manifest](configs/livecodebench-n500-pilot.json) pins a March 2025 exploratory slice. It is balanced across easy and medium AtCoder and LeetCode problems. The training overlap audit requires the exact n=500 training manifest. See the [base-model integration check](reports/livecodebench-generator-smoke-results.json) for the three earlier generator-to-grader cases.
+The [eight-problem manifest](configs/livecodebench-n500-pilot.json) pins a March 2025 exploratory slice. It is balanced across easy and medium AtCoder and LeetCode problems. The training overlap audit requires the exact n=500 training manifest. [Six-condition comparison](reports/livecodebench-n500-pilot.md) · [Base-model integration check](reports/livecodebench-generator-smoke-results.json)
 
 Screen the pinned problems using the original `train.jsonl` and `train_sha256` from the n=500 training run. The script reports matching IDs, normalized statements, and candidates for manual near-duplicate review. Review the candidates before freezing the final benchmark slice.
 
