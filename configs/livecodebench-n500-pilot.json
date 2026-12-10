@@ -1,0 +1,37 @@
+{
+  "grader_commit": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+  "dataset": "livecodebench/code_generation_lite",
+  "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+  "release": "release_v6",
+  "shard": "test6.jsonl",
+  "problems": {
+    "abc397_a": "ddaf0c5ac5cde629954a4c0fe9db70919ce04d196ab2fad45c0bd03080f70ac3",
+    "abc395_a": "6ec168848ce4db3ea165f531429781c1d9f49f5ff4156415b749a90ea94d4fb6",
+    "abc398_c": "77c8584572f6c9d8672ffd245d69414ff415f3b373a58a581ce1f09aaff62543",
+    "arc194_a": "0774ec673fdcd18ad13b22275b03af92c7258325e83700eee8dfc15eb16f5376",
+    "3705": "ede13caf91326682fa426b504dce15637bea9e52e56d9d6151de9d653f21b978",
+    "3778": "60ea2ccaf6c6306596f80cba0c59accda78e001755c752c03507b1808a61858c",
+    "3795": "ccf4b5bc82a06a5475cd90c1d91662a8ced4cf449c8dbb9aef5a1fb5e348b99c",
+    "3785": "b561df94f4c3c48e02bd7098ca890e80d4b76e0a9da805acbdc27957fc4d3d74"
+  },
+  "selection": {
+    "start_date": "2025-03-01",
+    "end_date": "2025-03-31",
+    "seed": 577,
+    "rule": "Two per platform and difficulty bucket ordered by SHA-256 of seed:question_id.",
+    "platforms": [
+      "atcoder",
+      "leetcode"
+    ],
+    "difficulties": [
+      "easy",
+      "medium"
+    ],
+    "excluded_smoke_ids": [
+      "3704",
+      "abc392_a",
+      "abc399_a"
+    ],
+    "training_overlap_status": "unverified_pending_exact_n500_manifest"
+  }
+}
