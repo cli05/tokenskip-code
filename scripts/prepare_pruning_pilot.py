@@ -31,11 +31,13 @@ def spans_for(text):
 
 
 class FrozenScorer:
-    def __init__(self, path):
+    def __init__(self, path, **model_kwargs):
         self.device = "mps" if torch.backends.mps.is_available() else "cpu"
         torch.set_num_threads(4)
         self.tokenizer = AutoTokenizer.from_pretrained(path, local_files_only=True, use_fast=True)
-        self.model = AutoModelForTokenClassification.from_pretrained(path, local_files_only=True)
+        self.model = AutoModelForTokenClassification.from_pretrained(
+            path, local_files_only=True, **model_kwargs
+        )
         self.model.eval().to(self.device)
 
     @torch.inference_mode()

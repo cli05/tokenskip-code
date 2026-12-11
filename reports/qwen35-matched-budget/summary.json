@@ -1,0 +1,194 @@
+{
+  "sft_budgets": {
+    "n": 500,
+    "review_methods": {
+      "teacher_review": 493,
+      "direct_reference_code_review": 7
+    },
+    "all_targets": {
+      "original_pruned_tokens": {
+        "mean": 2023.724,
+        "median": 1503.0,
+        "min": 88,
+        "max": 7573
+      },
+      "code_grounded_tokens": {
+        "mean": 157.936,
+        "median": 153.0,
+        "min": 82,
+        "max": 255
+      },
+      "pruned_matched_tokens": {
+        "mean": 157.936,
+        "median": 153.0,
+        "min": 82,
+        "max": 255
+      }
+    },
+    "by_retention": {
+      "40": {
+        "original_pruned_tokens": {
+          "mean": 1204.632,
+          "median": 997,
+          "min": 88,
+          "max": 3120
+        },
+        "code_grounded_tokens": {
+          "mean": 156.296,
+          "median": 152,
+          "min": 82,
+          "max": 250
+        },
+        "pruned_matched_tokens": {
+          "mean": 156.296,
+          "median": 152,
+          "min": 82,
+          "max": 250
+        }
+      },
+      "60": {
+        "original_pruned_tokens": {
+          "mean": 1656.496,
+          "median": 1319,
+          "min": 156,
+          "max": 4717
+        },
+        "code_grounded_tokens": {
+          "mean": 159.048,
+          "median": 151,
+          "min": 93,
+          "max": 255
+        },
+        "pruned_matched_tokens": {
+          "mean": 159.048,
+          "median": 151,
+          "min": 93,
+          "max": 255
+        }
+      },
+      "80": {
+        "original_pruned_tokens": {
+          "mean": 2171.032,
+          "median": 1814,
+          "min": 183,
+          "max": 5969
+        },
+        "code_grounded_tokens": {
+          "mean": 154.648,
+          "median": 150,
+          "min": 82,
+          "max": 254
+        },
+        "pruned_matched_tokens": {
+          "mean": 154.648,
+          "median": 150,
+          "min": 82,
+          "max": 254
+        }
+      },
+      "100": {
+        "original_pruned_tokens": {
+          "mean": 3062.736,
+          "median": 2438,
+          "min": 356,
+          "max": 7573
+        },
+        "code_grounded_tokens": {
+          "mean": 161.752,
+          "median": 158,
+          "min": 95,
+          "max": 254
+        },
+        "pruned_matched_tokens": {
+          "mean": 161.752,
+          "median": 158,
+          "min": 95,
+          "max": 254
+        }
+      }
+    },
+    "exact_length_matches": 500,
+    "max_absolute_length_difference": 0,
+    "total_token_difference": 0
+  },
+  "conditions": {
+    "code-grounded": {
+      "n": 50,
+      "passed": 24,
+      "mean_generated_tokens": 426.9,
+      "mean_total_tokens": 876.64,
+      "cap_hits": 0,
+      "outcomes": {
+        "pass_source_tests": 24,
+        "output_mismatch": 24,
+        "runtime_error": 2
+      }
+    },
+    "pruned-matched": {
+      "n": 50,
+      "passed": 30,
+      "mean_generated_tokens": 1565.9,
+      "mean_total_tokens": 2015.64,
+      "cap_hits": 6,
+      "outcomes": {
+        "missing_final_code": 5,
+        "pass_source_tests": 30,
+        "output_mismatch": 14,
+        "runtime_error": 1
+      }
+    },
+    "original-frozen-at-60": {
+      "n": 50,
+      "passed": 26,
+      "mean_generated_tokens": 1737.4,
+      "mean_total_tokens": 2187.14,
+      "cap_hits": 10,
+      "outcomes": {
+        "pass_source_tests": 26,
+        "missing_final_code": 12,
+        "output_mismatch": 11,
+        "syntax_error": 1
+      }
+    },
+    "original-adapted-at-60": {
+      "n": 50,
+      "passed": 30,
+      "mean_generated_tokens": 2734.96,
+      "mean_total_tokens": 3184.7,
+      "cap_hits": 16,
+      "outcomes": {
+        "pass_source_tests": 30,
+        "missing_final_code": 11,
+        "runtime_error": 2,
+        "output_mismatch": 7
+      }
+    }
+  },
+  "paired_comparison": {
+    "code_grounded_only_passed": [
+      "35a48d8bfb376f428bef00a0b762d01c",
+      "1b59066a6e83bf4a1980304dba7ce94e",
+      "708bddc4159b0dda18b81445268e3115",
+      "3f99692a757b924e8311e580e2a313e8",
+      "5ee8fccb5529b0506f323d1f4bc0f18a",
+      "eb2e4c045e9afcc7d32e3a2d7e85a2f5",
+      "9cecac2e94f5191628a40849200d85af"
+    ],
+    "pruned_matched_only_passed": [
+      "08b8efca630c5854ad3f6fce22196e6e",
+      "fe8bcc4e495f1bba8ad37fff5a5f7db9",
+      "5109cff2dc6b143430739696964cad25",
+      "8ad362182da2a173f8e9c442c92e5ee9",
+      "16032c4b4060cd93d2dbe22bd54f9fc6",
+      "8ac661d40fd01d6fe76a9fdde61ef270",
+      "341c3318ff3ca26399eb65ffcd19a7d9",
+      "01e75f7a8f3a47de652f611cac249be9",
+      "65043ee62fcefd00f959fdf5312fb101",
+      "9be2ddff0843bf5c5e870dcce18fd2d1",
+      "a50db4cc478be36879c1aa5826cbba32",
+      "b1da6f11a5831cd752290bbc29e13280",
+      "6d2de604d7c06ebb8708ff0c5a3c06d2"
+    ],
+    "exact_mcnemar_p": 0.26317596435546875
+  }
+}
