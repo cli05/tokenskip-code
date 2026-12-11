@@ -1,0 +1,4909 @@
+{
+  "backend": "Apple Metal",
+  "base_sha256": "b3ed65ffabe70cedc7bf0fe73633f485a00efb4439bde4bf1795d67b8e1621f4",
+  "prompt_rows_sha256": "597a8137d2df399c89f236751c86be1b34169f42c4317e7bfbfd5d70eee3be20",
+  "cap": 4096,
+  "training": {
+    "verified_code_explanations": {
+      "source_sha256": "3ef040ba97c3e730b04c7881042784acb676e66df6b79bb7769b17cfb07e8c46",
+      "generations_sha256": "6165b80d74d719699fad1a03ab0c469fe5095b60f1f8eb80f934c84a7b80eec9",
+      "reasoning_budget": 256,
+      "generation_prompt": "explain-verified-code",
+      "outcomes": {
+        "passed_source_tests": 44,
+        "outside_reasoning_budget": 17
+      },
+      "candidate_outcomes": [
+        {
+          "question_id": "77659120f28d67c6469e2f8f8baebdc1",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "4a8c22a5c58d949f1561d9753b34f260",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "fd52e18df463da29e06dab4545f6477b",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "51e4c03a229fc9f7f8e7620087aec94a",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "b66f185700bb3c9169f6d3841cb4e55a",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "0587f0a8f86ecdfd21a6bc71311be403",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "395d9e29937098ad9b4571f7edc75a38",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "98a0623581c7434b9c7b74e6602d9e38",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "48b2ef9e986c5d8ae10a9aaad4ca8501",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "97b4376712d61ecd2237f36da5089b2b",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "25531fb8ffdb9af276aaab0c12a2ef44",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "157c796aeda11445c8e0a3a8c122e731",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "c5bbe5597ef60d4298cf56d291b0c7bf",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "7a5fe29aed51e31553d2c0b296ed35fe",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "897656c04ce2285175cd2978f30e5b39",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "01ab604e72be521a18c068a3526e0add",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "358be8ccec237b8cc5fffebfd1a3c1c1",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "3edb180d083148b784327bf05a40cd38",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "8d6ff57570e23d7bc3dccb8b2659b276",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "b29cc43407ae24970bcff797e0bb4032",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "2f21d800e4663c8c1cf0fa538f695944",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "f429d6512a8133501ed96b14cc6f8c73",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "757c87fab6deab32bde46e2f1eedd5d2",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "44a60b67aeacce2842bc2bbbefbfeb61",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "f965d972e61ed966f3003da43495cb43",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "2b87de0578c3debf279673996735ce0d",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "8f4736247ef1003a8e3b2d126526eb53",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "ef5250012471d9d1e618acef45e47a59",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "a6ddaa553dfc181b7c8bcca5fa045f41",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "babec5a1332ae9e16248c2a52b830442",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "e9a2480c9eb1e910bc39d65902cf21d8",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "4c2f8c2fa4035167506f0a136dc6bd32",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "47dd1ef6dfe95e9993105dcc86282aea",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "34256d1487748bd9c7b87bd0c6db756c",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "d0b7e1327a774d58229948cc9fb9dbbf",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "110242b759efbf28ee7efa56bbc03af4",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "c6f1823cf932357f48fd9638faca5fe4",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "5c6cbc38a47aa5e2735f0785130fe71c",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "3ef5c2cd7c8e762c4a4fbd4bc56d5f19",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "0074ebb85c8155d2fd20813226a5172d",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "aa226a7898919688e28bce898d677b0b",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "c64232165231b3b2884426f26ea6d6e6",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "9f24d01a68d720e2f8054484855fa446",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "34d130df5beef099c9f29e8496561632",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "890f1baab2c82a2dbaa55eff3be702ea",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "35777fba8a538418a230849f052a2827",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "51436a21541bdc2a7522a7ad1b5dc304",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "aaf74ecb1ca17b0d6364fa63bd950f0c",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "3c22ce7c8aeec331b5404f83929a31c7",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "f0af2ce0dbc5a716fb47f04eb617f836",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "19d4a0fdc4b9c536b171050f4a407a0f",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "ac21e69eb5221f96990d7b7fc2fff489",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "edd961333ba659db75e728737f752d1b",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "1d99832b3220eb9d2ffbe7dcce6eb149",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "bb96493d1175e9271b3bfa599805d2f6",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "6be640b609ded4a11ee68f7a19a01fd1",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "6573d40c74c3847ec395192c76047047",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "c08bdc93fc257619f6cb609e02f15cd7",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "4355d2208081c6a7064c15aa05f4a435",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "21f4e353baad01a748f73a6d1dc11b4a",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "834ca8c8cc447c2b43a83002b89e20cb",
+          "outcome": "passed_source_tests"
+        }
+      ],
+      "median_reasoning_tokens": 120.5,
+      "post_code_text_removed": 0,
+      "splits": {
+        "train": [
+          {
+            "question_id": "01ab604e72be521a18c068a3526e0add",
+            "cases_run": 2,
+            "code_sha256": "f709326b40bd99decda8eecc9afa49ab268d53fbdd57248d07a8c69e40552aa2"
+          },
+          {
+            "question_id": "ac21e69eb5221f96990d7b7fc2fff489",
+            "cases_run": 35,
+            "code_sha256": "d19120f876b60b16bfd070ce6c96bea70c54d1c1db1e582e23fba1dfefb0acc3"
+          },
+          {
+            "question_id": "2b87de0578c3debf279673996735ce0d",
+            "cases_run": 1,
+            "code_sha256": "b1fae6440eaf7293a031bc1fd192578f96a3b656b185fac059c77082e4506203"
+          },
+          {
+            "question_id": "8f4736247ef1003a8e3b2d126526eb53",
+            "cases_run": 2,
+            "code_sha256": "bb6dcdaadd74fee98ae6570ac24afb436f2ad38ed2e3697643e37253e9a4e2e2"
+          },
+          {
+            "question_id": "834ca8c8cc447c2b43a83002b89e20cb",
+            "cases_run": 1,
+            "code_sha256": "202003bcd64a57d1c68a9764b2ee41fc074ddb3ccbad4c009bef85883c4ba4d0"
+          },
+          {
+            "question_id": "babec5a1332ae9e16248c2a52b830442",
+            "cases_run": 1,
+            "code_sha256": "f7e7df8b815015e9062ace4223b85286bf2f3dfd3301b9999c83181bb7785db7"
+          },
+          {
+            "question_id": "e9a2480c9eb1e910bc39d65902cf21d8",
+            "cases_run": 3,
+            "code_sha256": "04b71f7766bc1fc2662a72cc8d76a5249595c4de0815a9a5d0ff22a5cae1d874"
+          },
+          {
+            "question_id": "358be8ccec237b8cc5fffebfd1a3c1c1",
+            "cases_run": 1,
+            "code_sha256": "6bd998260da5a12c07b2cd67c50bf15cc1a014987c032fd947ac643a680447a3"
+          },
+          {
+            "question_id": "3edb180d083148b784327bf05a40cd38",
+            "cases_run": 1,
+            "code_sha256": "31540ac7e5070c9dbb0b141c56da0b73a73e0089f2909da3a5b715e475dd73d1"
+          },
+          {
+            "question_id": "8d6ff57570e23d7bc3dccb8b2659b276",
+            "cases_run": 1,
+            "code_sha256": "a40192769bb8af5be4435cf155183cf06e855e3db3ee54a48bea740108471330"
+          },
+          {
+            "question_id": "0587f0a8f86ecdfd21a6bc71311be403",
+            "cases_run": 1,
+            "code_sha256": "42bc4eb57a5f6d421aa5eeaf9ef5b6ef66215e52e33540c7c3e687b6794af5c3"
+          },
+          {
+            "question_id": "4c2f8c2fa4035167506f0a136dc6bd32",
+            "cases_run": 3,
+            "code_sha256": "3b5e6ac5c910994e6d7a3ce85f36d9649ed00283df511e7b217246c63c310048"
+          },
+          {
+            "question_id": "47dd1ef6dfe95e9993105dcc86282aea",
+            "cases_run": 3,
+            "code_sha256": "de416fc5dad03eb074a81b30c7a4f2070bb7bbfb39f0250b1ad9eec0398c887c"
+          },
+          {
+            "question_id": "b29cc43407ae24970bcff797e0bb4032",
+            "cases_run": 1,
+            "code_sha256": "20879cc0b77be5edb09a5718b1f64d7bdad4f4b31de7b3a51fa8422c2395526e"
+          },
+          {
+            "question_id": "395d9e29937098ad9b4571f7edc75a38",
+            "cases_run": 76,
+            "code_sha256": "95c2d8a027a9451e070f548e189949fa1d2f0f8dd454098bdf22cd1a97747e5d"
+          },
+          {
+            "question_id": "1d99832b3220eb9d2ffbe7dcce6eb149",
+            "cases_run": 10,
+            "code_sha256": "bc5e05231cb08e9658701ca5dcc58e1f5d371c572f27e39eef7f703c02dee2d8"
+          },
+          {
+            "question_id": "bb96493d1175e9271b3bfa599805d2f6",
+            "cases_run": 26,
+            "code_sha256": "250bdf656882691bbb967905ad2076446a4b207fa2b9b40d0f569956f17190eb"
+          },
+          {
+            "question_id": "6be640b609ded4a11ee68f7a19a01fd1",
+            "cases_run": 23,
+            "code_sha256": "a8cb82f684e0bf029f5c553df49c5609ac1ef51fd2a1d24df53c4ac994b3e982"
+          },
+          {
+            "question_id": "34256d1487748bd9c7b87bd0c6db756c",
+            "cases_run": 3,
+            "code_sha256": "0dcd5833923a7e9f0a850cdb9af539dd6699cba5dbc4b7703f77829cc056e97f"
+          },
+          {
+            "question_id": "c64232165231b3b2884426f26ea6d6e6",
+            "cases_run": 1,
+            "code_sha256": "d7ad037528a906b789ab59e7be07af61402ceea955a5968981e4dd17cb935dd0"
+          },
+          {
+            "question_id": "6573d40c74c3847ec395192c76047047",
+            "cases_run": 109,
+            "code_sha256": "6fb99aa452f2cab461e207e03a866d37ce1925d62283c7fadf187c168ada8e7b"
+          },
+          {
+            "question_id": "97b4376712d61ecd2237f36da5089b2b",
+            "cases_run": 51,
+            "code_sha256": "57a03bffc05480d1cc5a07b6d2001f20955bd0fef889e4e97a2ed6d5d700a389"
+          },
+          {
+            "question_id": "25531fb8ffdb9af276aaab0c12a2ef44",
+            "cases_run": 101,
+            "code_sha256": "54e3c3596dbc7c58050af53bf76bfe47ed024554dd4f8b7cb0fc7d2d78a6018c"
+          },
+          {
+            "question_id": "d0b7e1327a774d58229948cc9fb9dbbf",
+            "cases_run": 3,
+            "code_sha256": "f5f5a23dc7ab84d53bd266424d1129f38f38528f1783f25997395cf4a878bca0"
+          },
+          {
+            "question_id": "77659120f28d67c6469e2f8f8baebdc1",
+            "cases_run": 1,
+            "code_sha256": "37269ca4fc7458b68ff58ad0dc85ac4c28f2b6f5e9f15ec35d26a9a3dd9faa1e"
+          },
+          {
+            "question_id": "110242b759efbf28ee7efa56bbc03af4",
+            "cases_run": 1,
+            "code_sha256": "5ee2fec2eaaa2ddd22ce4b9a519beaaaf41350cf5a08cd84e6d779db53153714"
+          },
+          {
+            "question_id": "c6f1823cf932357f48fd9638faca5fe4",
+            "cases_run": 3,
+            "code_sha256": "f7a66f6b3d5559e211e8699ddbcd8e7978d535d2dada60ae39e73d9dd304189e"
+          },
+          {
+            "question_id": "9f24d01a68d720e2f8054484855fa446",
+            "cases_run": 2,
+            "code_sha256": "b2d7e0c6f59c4e7a1cbba8f86513168db24dec33134e0cf932573c25e932ed19"
+          },
+          {
+            "question_id": "5c6cbc38a47aa5e2735f0785130fe71c",
+            "cases_run": 4,
+            "code_sha256": "96233ed90e01b98fdac215220d7837bf079f7f0c06b415b49e6a181bc316c8f5"
+          },
+          {
+            "question_id": "f429d6512a8133501ed96b14cc6f8c73",
+            "cases_run": 1,
+            "code_sha256": "a1d622d2dcabd6c0064a73d767d95bddffa48455d58b0ef2b84214599f6c28cd"
+          },
+          {
+            "question_id": "4355d2208081c6a7064c15aa05f4a435",
+            "cases_run": 1,
+            "code_sha256": "79912cc5549539898330f9d2d6cdc4cefeab1c35220a47b8845be33d000fbde8"
+          },
+          {
+            "question_id": "3ef5c2cd7c8e762c4a4fbd4bc56d5f19",
+            "cases_run": 4,
+            "code_sha256": "9e8a91b03a357d079bd4b4f0b4a6293e0c350135a2c6f629f3962cf1ad7e45f5"
+          },
+          {
+            "question_id": "21f4e353baad01a748f73a6d1dc11b4a",
+            "cases_run": 1,
+            "code_sha256": "dc371f7b8a0835354192e47a1e9a56df800823547282e67eb67cd358a73f955c"
+          },
+          {
+            "question_id": "0074ebb85c8155d2fd20813226a5172d",
+            "cases_run": 2,
+            "code_sha256": "961b5abeaee16c07eb5023bbb82aa6cd8add39f2945e99ec95d76a1f74e11b22"
+          },
+          {
+            "question_id": "aa226a7898919688e28bce898d677b0b",
+            "cases_run": 3,
+            "code_sha256": "486ddcd6451303f28a14f831a743cf8d030e4597a8bc2cb2d3f7ad831483f287"
+          }
+        ],
+        "valid": [
+          {
+            "question_id": "890f1baab2c82a2dbaa55eff3be702ea",
+            "cases_run": 57,
+            "code_sha256": "0633601a1888c10748587fbd951233d9f7ad2917b784e67ab73ae643c7f244f6"
+          },
+          {
+            "question_id": "35777fba8a538418a230849f052a2827",
+            "cases_run": 3,
+            "code_sha256": "31c749c953badfc1c08a48e80edbede27e8363c1179d2311443513fae37b7310"
+          },
+          {
+            "question_id": "c5bbe5597ef60d4298cf56d291b0c7bf",
+            "cases_run": 99,
+            "code_sha256": "cdeeab9ed9fd323316b3a462f71aa020f285fa7e4e7e0209ad58e59b955ce06b"
+          },
+          {
+            "question_id": "44a60b67aeacce2842bc2bbbefbfeb61",
+            "cases_run": 2,
+            "code_sha256": "af389bd82cb51a5657c2f6b88070203fda8c185053b75cc795f0016c18544079"
+          },
+          {
+            "question_id": "aaf74ecb1ca17b0d6364fa63bd950f0c",
+            "cases_run": 7,
+            "code_sha256": "cba0b3c48899973ce62a0f133143767152851df9d254ddf8228c0695389f2a61"
+          },
+          {
+            "question_id": "3c22ce7c8aeec331b5404f83929a31c7",
+            "cases_run": 11,
+            "code_sha256": "8f52172e8c3b346d03624a2adc2430c5f8dbf9a90c2f33892eeadf37bf6965e1"
+          },
+          {
+            "question_id": "f0af2ce0dbc5a716fb47f04eb617f836",
+            "cases_run": 10,
+            "code_sha256": "632a08ffa17da1f6a9f800deb6692e39efcddf76417338b5ecf5c8f43eee8bff"
+          },
+          {
+            "question_id": "f965d972e61ed966f3003da43495cb43",
+            "cases_run": 1,
+            "code_sha256": "f461a0d31890bf18614a19503d9c32ada42a5d4ae3cafe2f14c18a2fdc401918"
+          },
+          {
+            "question_id": "19d4a0fdc4b9c536b171050f4a407a0f",
+            "cases_run": 1,
+            "code_sha256": "fd97d6571288daefc68ac22efe6e7eb6c4a1da2e6fc763348d6ce16a31cda865"
+          }
+        ]
+      },
+      "sft_sha256": {
+        "full": {
+          "train": "d445f9ea74b5a3ad7e95fe5883c20d55c976d15d5302dd66895789bae96e8aec",
+          "valid": "d23bfaf601c8693187f616d66aa0969066e8d61555e2656c94baac4e9055c53a"
+        },
+        "generic": {
+          "train": "3ab40b7c767e0f21f76070c382765594611ba93677b7ddfb70914c3e4c220bcd",
+          "valid": "c6219c5f133c9b42896995c7578d6c9537f39ab3b5f97119fd9cf03565d6311a"
+        }
+      },
+      "adapter_sha256": {
+        "full": "989d86043e5cf4b34578c462232d5bc286f7c776e5d157eff882dc081bd831d8",
+        "generic": "62dd9bb70cbc5296f1ef3d56a273cea34047d2c384cce290a2f3af322c229907"
+      }
+    },
+    "direct_generation": {
+      "source_sha256": "3ef040ba97c3e730b04c7881042784acb676e66df6b79bb7769b17cfb07e8c46",
+      "generations_sha256": "508b4c3838b2143c5424ff0009de68941a946e0d8c652117ba0a027638a797b4",
+      "reasoning_budget": 256,
+      "generation_prompt": "short-trace",
+      "outcomes": {
+        "runtime_error": 8,
+        "output_mismatch": 28,
+        "outside_reasoning_budget": 10,
+        "passed_source_tests": 13,
+        "hit_generation_cap": 1,
+        "invalid_python": 1
+      },
+      "candidate_outcomes": [
+        {
+          "question_id": "77659120f28d67c6469e2f8f8baebdc1",
+          "outcome": "runtime_error"
+        },
+        {
+          "question_id": "4a8c22a5c58d949f1561d9753b34f260",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "fd52e18df463da29e06dab4545f6477b",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "51e4c03a229fc9f7f8e7620087aec94a",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "b66f185700bb3c9169f6d3841cb4e55a",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "0587f0a8f86ecdfd21a6bc71311be403",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "395d9e29937098ad9b4571f7edc75a38",
+          "outcome": "runtime_error"
+        },
+        {
+          "question_id": "98a0623581c7434b9c7b74e6602d9e38",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "48b2ef9e986c5d8ae10a9aaad4ca8501",
+          "outcome": "runtime_error"
+        },
+        {
+          "question_id": "97b4376712d61ecd2237f36da5089b2b",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "25531fb8ffdb9af276aaab0c12a2ef44",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "157c796aeda11445c8e0a3a8c122e731",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "c5bbe5597ef60d4298cf56d291b0c7bf",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "7a5fe29aed51e31553d2c0b296ed35fe",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "897656c04ce2285175cd2978f30e5b39",
+          "outcome": "hit_generation_cap"
+        },
+        {
+          "question_id": "01ab604e72be521a18c068a3526e0add",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "358be8ccec237b8cc5fffebfd1a3c1c1",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "3edb180d083148b784327bf05a40cd38",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "8d6ff57570e23d7bc3dccb8b2659b276",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "b29cc43407ae24970bcff797e0bb4032",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "2f21d800e4663c8c1cf0fa538f695944",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "f429d6512a8133501ed96b14cc6f8c73",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "757c87fab6deab32bde46e2f1eedd5d2",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "44a60b67aeacce2842bc2bbbefbfeb61",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "f965d972e61ed966f3003da43495cb43",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "2b87de0578c3debf279673996735ce0d",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "8f4736247ef1003a8e3b2d126526eb53",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "ef5250012471d9d1e618acef45e47a59",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "a6ddaa553dfc181b7c8bcca5fa045f41",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "babec5a1332ae9e16248c2a52b830442",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "e9a2480c9eb1e910bc39d65902cf21d8",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "4c2f8c2fa4035167506f0a136dc6bd32",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "47dd1ef6dfe95e9993105dcc86282aea",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "34256d1487748bd9c7b87bd0c6db756c",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "d0b7e1327a774d58229948cc9fb9dbbf",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "110242b759efbf28ee7efa56bbc03af4",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "c6f1823cf932357f48fd9638faca5fe4",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "5c6cbc38a47aa5e2735f0785130fe71c",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "3ef5c2cd7c8e762c4a4fbd4bc56d5f19",
+          "outcome": "runtime_error"
+        },
+        {
+          "question_id": "0074ebb85c8155d2fd20813226a5172d",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "aa226a7898919688e28bce898d677b0b",
+          "outcome": "runtime_error"
+        },
+        {
+          "question_id": "c64232165231b3b2884426f26ea6d6e6",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "9f24d01a68d720e2f8054484855fa446",
+          "outcome": "runtime_error"
+        },
+        {
+          "question_id": "34d130df5beef099c9f29e8496561632",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "890f1baab2c82a2dbaa55eff3be702ea",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "35777fba8a538418a230849f052a2827",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "51436a21541bdc2a7522a7ad1b5dc304",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "aaf74ecb1ca17b0d6364fa63bd950f0c",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "3c22ce7c8aeec331b5404f83929a31c7",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "f0af2ce0dbc5a716fb47f04eb617f836",
+          "outcome": "runtime_error"
+        },
+        {
+          "question_id": "19d4a0fdc4b9c536b171050f4a407a0f",
+          "outcome": "runtime_error"
+        },
+        {
+          "question_id": "ac21e69eb5221f96990d7b7fc2fff489",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "edd961333ba659db75e728737f752d1b",
+          "outcome": "invalid_python"
+        },
+        {
+          "question_id": "1d99832b3220eb9d2ffbe7dcce6eb149",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "bb96493d1175e9271b3bfa599805d2f6",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "6be640b609ded4a11ee68f7a19a01fd1",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "6573d40c74c3847ec395192c76047047",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "c08bdc93fc257619f6cb609e02f15cd7",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "4355d2208081c6a7064c15aa05f4a435",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "21f4e353baad01a748f73a6d1dc11b4a",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "834ca8c8cc447c2b43a83002b89e20cb",
+          "outcome": "output_mismatch"
+        }
+      ],
+      "median_reasoning_tokens": 149,
+      "post_code_text_removed": 13,
+      "splits": {
+        "train": [
+          {
+            "question_id": "e9a2480c9eb1e910bc39d65902cf21d8",
+            "cases_run": 3,
+            "code_sha256": "48ab398b407439948d7f1b096dc5066a78e8aa2963eb5ea9c66d6732d40a9659"
+          },
+          {
+            "question_id": "358be8ccec237b8cc5fffebfd1a3c1c1",
+            "cases_run": 1,
+            "code_sha256": "c2c370526795b72054119965e429acd321d3cc0978eb0c68eaf56f13827ec5c1"
+          },
+          {
+            "question_id": "8d6ff57570e23d7bc3dccb8b2659b276",
+            "cases_run": 1,
+            "code_sha256": "35662425336c909e91ce9ce1e2a6cf3b34fcb65dbdff072eaf9066dee3e56ea4"
+          },
+          {
+            "question_id": "4c2f8c2fa4035167506f0a136dc6bd32",
+            "cases_run": 3,
+            "code_sha256": "3484206142d030a1198bddcf9eca269a5826b6d7576f0c6bd0a2bab09b98c3cf"
+          },
+          {
+            "question_id": "2f21d800e4663c8c1cf0fa538f695944",
+            "cases_run": 1,
+            "code_sha256": "b3ab075d1e0a16b51ea976d5a33d15823dd054b1e61568b1051437a714e8c593"
+          },
+          {
+            "question_id": "34256d1487748bd9c7b87bd0c6db756c",
+            "cases_run": 3,
+            "code_sha256": "86338772642708a452a7e0d87d57a58593afb2066e9f391a72ca662d23d6e406"
+          },
+          {
+            "question_id": "25531fb8ffdb9af276aaab0c12a2ef44",
+            "cases_run": 101,
+            "code_sha256": "0e188476625bdbc97970cae7a5e17e5046e88a0265447a365a2b30eff4d45445"
+          },
+          {
+            "question_id": "757c87fab6deab32bde46e2f1eedd5d2",
+            "cases_run": 1,
+            "code_sha256": "f3db36f552e8e8e22ee3611dfc92b66ec2ef96181857039296b613e41f556a27"
+          },
+          {
+            "question_id": "21f4e353baad01a748f73a6d1dc11b4a",
+            "cases_run": 1,
+            "code_sha256": "2581a8b1d7e83e6327150d7942f93a65138214b7c679d901b083ef206b7f721b"
+          },
+          {
+            "question_id": "0074ebb85c8155d2fd20813226a5172d",
+            "cases_run": 2,
+            "code_sha256": "c76aa2994a36da0157425c48d43ecc407f078e7f1bac071b1121ef558cba840c"
+          }
+        ],
+        "valid": [
+          {
+            "question_id": "157c796aeda11445c8e0a3a8c122e731",
+            "cases_run": 202,
+            "code_sha256": "566f1559f7f6a6a51635857dec049b6de9ffff814f0e64a1851b2bdec058fb61"
+          },
+          {
+            "question_id": "44a60b67aeacce2842bc2bbbefbfeb61",
+            "cases_run": 2,
+            "code_sha256": "3376a4304c9de4d11ff371d4a5ff39684b508ed194c6a292bc34b338940ea803"
+          },
+          {
+            "question_id": "f965d972e61ed966f3003da43495cb43",
+            "cases_run": 1,
+            "code_sha256": "f4711b79416bd4fd309b6bb3df41998173978cc69ffe841ad3f70e0bd64c5096"
+          }
+        ]
+      },
+      "sft_sha256": {
+        "full": {
+          "train": "9827e429b1465615968af0ef05722a834c6ddc6fcfa0fca6b6de4336da8696fb",
+          "valid": "5200639d23f7cbd3dd2da1b9db566756b2924dba4da85478d866eb1355c92c97"
+        },
+        "generic": {
+          "train": "41a1394bdabb2c529e1ed0d8a97c972a755d77739554b6f1abb97f41aa73c1fb",
+          "valid": "453a0025237e76db44f8b2d01c4f36a04039c109b731d1b3b857763f5c787474"
+        }
+      },
+      "adapter_sha256": {
+        "full": "55720b1ef5213127c2ff55ac081d622690b41f0d6a5f651a27d1d866f226752f",
+        "generic": "3069b64b26ccdfddcbc4bd3c838d831e5f0bb87ddec903f75f276d0b88bdf09f"
+      }
+    },
+    "matched_nemotron": {
+      "shared_split": "verified_code_explanations",
+      "update_count": 35,
+      "median_train_reasoning_tokens": 2106,
+      "median_valid_reasoning_tokens": 1604,
+      "sft_sha256": {
+        "train": "7613c88845fce81b488ee7dc5768b2ab74390fceeb958d9672b5191ef356cf76",
+        "valid": "f8b4d9ea8985def34ac9c571db2ba17522d219b20da5ca20be1f22e8637a4bd1"
+      },
+      "adapter_sha256": "fb60f811ad5aed080ad09b6e85c6e3853f75b0b3339b7fa941f1c8280f12abf3"
+    }
+  },
+  "runs": {
+    "adapted-code": {
+      "prompt": "code",
+      "generations_sha256": "3f945303bd560efdbeca459cfb9fe55e8477dca26bcc493c4763619cee67ba59",
+      "benchmark": {
+        "grader_commit": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "dataset": "livecodebench/code_generation_lite",
+        "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+        "release": "release_v6",
+        "shard": "test6.jsonl",
+        "problems": {
+          "abc397_a": "ddaf0c5ac5cde629954a4c0fe9db70919ce04d196ab2fad45c0bd03080f70ac3",
+          "abc395_a": "6ec168848ce4db3ea165f531429781c1d9f49f5ff4156415b749a90ea94d4fb6",
+          "abc398_c": "77c8584572f6c9d8672ffd245d69414ff415f3b373a58a581ce1f09aaff62543",
+          "arc194_a": "0774ec673fdcd18ad13b22275b03af92c7258325e83700eee8dfc15eb16f5376",
+          "3705": "ede13caf91326682fa426b504dce15637bea9e52e56d9d6151de9d653f21b978",
+          "3778": "60ea2ccaf6c6306596f80cba0c59accda78e001755c752c03507b1808a61858c",
+          "3795": "ccf4b5bc82a06a5475cd90c1d91662a8ced4cf449c8dbb9aef5a1fb5e348b99c",
+          "3785": "b561df94f4c3c48e02bd7098ca890e80d4b76e0a9da805acbdc27957fc4d3d74"
+        },
+        "selection": {
+          "start_date": "2025-03-01",
+          "end_date": "2025-03-31",
+          "seed": 577,
+          "rule": "Two per platform and difficulty bucket ordered by SHA-256 of seed:question_id.",
+          "platforms": [
+            "atcoder",
+            "leetcode"
+          ],
+          "difficulties": [
+            "easy",
+            "medium"
+          ],
+          "excluded_smoke_ids": [
+            "3704",
+            "abc392_a",
+            "abc399_a"
+          ],
+          "training_overlap_status": "unverified_pending_exact_n500_manifest"
+        }
+      },
+      "summary": {
+        "n": 8,
+        "cap": 4096,
+        "timeout_seconds": 6,
+        "passed": 0,
+        "code_pass_at_1": 0.0,
+        "clean_completions": 0,
+        "clean_completion_rate": 0.0,
+        "length_stops": 8,
+        "cap_hit_rate": 1.0,
+        "mean_output_tokens": 4096,
+        "median_output_tokens": 4096.0,
+        "mean_reasoning_tokens": 4096,
+        "repeated_responses": 8
+      },
+      "per_problem": [
+        {
+          "question_id": "3705",
+          "platform": "leetcode",
+          "difficulty": "easy",
+          "test_type": "functional",
+          "cases_available": 34,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "3778",
+          "platform": "leetcode",
+          "difficulty": "easy",
+          "test_type": "functional",
+          "cases_available": 33,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "3785",
+          "platform": "leetcode",
+          "difficulty": "medium",
+          "test_type": "functional",
+          "cases_available": 43,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "3795",
+          "platform": "leetcode",
+          "difficulty": "medium",
+          "test_type": "functional",
+          "cases_available": 44,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "abc395_a",
+          "platform": "atcoder",
+          "difficulty": "easy",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: expected an indented block after function definition on line 38 (<string>, line 38)",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "abc397_a",
+          "platform": "atcoder",
+          "difficulty": "easy",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: expected an indented block after function definition on line 38 (<string>, line 38)",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "abc398_c",
+          "platform": "atcoder",
+          "difficulty": "medium",
+          "test_type": "stdin",
+          "cases_available": 42,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: expected an indented block after function definition on line 38 (<string>, line 38)",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "arc194_a",
+          "platform": "atcoder",
+          "difficulty": "medium",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: expected an indented block after function definition on line 38 (<string>, line 38)",
+          "repeated_12_word_span": true
+        }
+      ]
+    },
+    "base-short-ratio100": {
+      "prompt": "short-ratio100",
+      "generations_sha256": "910d2fb535f540665409cced1f3cb28136605a02bd5df80bf561b86678a54ac5",
+      "benchmark": {
+        "grader_commit": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "dataset": "livecodebench/code_generation_lite",
+        "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+        "release": "release_v6",
+        "shard": "test6.jsonl",
+        "problems": {
+          "abc397_a": "ddaf0c5ac5cde629954a4c0fe9db70919ce04d196ab2fad45c0bd03080f70ac3",
+          "abc395_a": "6ec168848ce4db3ea165f531429781c1d9f49f5ff4156415b749a90ea94d4fb6",
+          "abc398_c": "77c8584572f6c9d8672ffd245d69414ff415f3b373a58a581ce1f09aaff62543",
+          "arc194_a": "0774ec673fdcd18ad13b22275b03af92c7258325e83700eee8dfc15eb16f5376",
+          "3705": "ede13caf91326682fa426b504dce15637bea9e52e56d9d6151de9d653f21b978",
+          "3778": "60ea2ccaf6c6306596f80cba0c59accda78e001755c752c03507b1808a61858c",
+          "3795": "ccf4b5bc82a06a5475cd90c1d91662a8ced4cf449c8dbb9aef5a1fb5e348b99c",
+          "3785": "b561df94f4c3c48e02bd7098ca890e80d4b76e0a9da805acbdc27957fc4d3d74"
+        },
+        "selection": {
+          "start_date": "2025-03-01",
+          "end_date": "2025-03-31",
+          "seed": 577,
+          "rule": "Two per platform and difficulty bucket ordered by SHA-256 of seed:question_id.",
+          "platforms": [
+            "atcoder",
+            "leetcode"
+          ],
+          "difficulties": [
+            "easy",
+            "medium"
+          ],
+          "excluded_smoke_ids": [
+            "3704",
+            "abc392_a",
+            "abc399_a"
+          ],
+          "training_overlap_status": "unverified_pending_exact_n500_manifest"
+        }
+      },
+      "summary": {
+        "n": 8,
+        "cap": 4096,
+        "timeout_seconds": 6,
+        "passed": 3,
+        "code_pass_at_1": 0.375,
+        "clean_completions": 8,
+        "clean_completion_rate": 1.0,
+        "length_stops": 0,
+        "cap_hit_rate": 0.0,
+        "mean_output_tokens": 422.875,
+        "median_output_tokens": 438.0,
+        "mean_reasoning_tokens": 161.75,
+        "repeated_responses": 1
+      },
+      "per_problem": [
+        {
+          "question_id": "3705",
+          "platform": "leetcode",
+          "difficulty": "easy",
+          "test_type": "functional",
+          "cases_available": 34,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 446,
+          "reasoning_tokens": 120,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong Answer",
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "3778",
+          "platform": "leetcode",
+          "difficulty": "easy",
+          "test_type": "functional",
+          "cases_available": 33,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 278,
+          "reasoning_tokens": 57,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "3785",
+          "platform": "leetcode",
+          "difficulty": "medium",
+          "test_type": "functional",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 537,
+          "reasoning_tokens": 188,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong Answer",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "3795",
+          "platform": "leetcode",
+          "difficulty": "medium",
+          "test_type": "functional",
+          "cases_available": 44,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 564,
+          "reasoning_tokens": 211,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong Answer",
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "abc395_a",
+          "platform": "atcoder",
+          "difficulty": "easy",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 339,
+          "reasoning_tokens": 106,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "abc397_a",
+          "platform": "atcoder",
+          "difficulty": "easy",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 251,
+          "reasoning_tokens": 148,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "abc398_c",
+          "platform": "atcoder",
+          "difficulty": "medium",
+          "test_type": "stdin",
+          "cases_available": 42,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 430,
+          "reasoning_tokens": 150,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong answer at output_line_idx=0: 8 != 9",
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "arc194_a",
+          "platform": "atcoder",
+          "difficulty": "medium",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 538,
+          "reasoning_tokens": 314,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong answer at output_line_idx=0: -11 != 8",
+          "repeated_12_word_span": false
+        }
+      ]
+    },
+    "base-short-ratio60": {
+      "prompt": "short-ratio60",
+      "generations_sha256": "10e482d68bae12c7593fe699d6da76c085cfabbc08fe25099023e5416b8b704b",
+      "benchmark": {
+        "grader_commit": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "dataset": "livecodebench/code_generation_lite",
+        "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+        "release": "release_v6",
+        "shard": "test6.jsonl",
+        "problems": {
+          "abc397_a": "ddaf0c5ac5cde629954a4c0fe9db70919ce04d196ab2fad45c0bd03080f70ac3",
+          "abc395_a": "6ec168848ce4db3ea165f531429781c1d9f49f5ff4156415b749a90ea94d4fb6",
+          "abc398_c": "77c8584572f6c9d8672ffd245d69414ff415f3b373a58a581ce1f09aaff62543",
+          "arc194_a": "0774ec673fdcd18ad13b22275b03af92c7258325e83700eee8dfc15eb16f5376",
+          "3705": "ede13caf91326682fa426b504dce15637bea9e52e56d9d6151de9d653f21b978",
+          "3778": "60ea2ccaf6c6306596f80cba0c59accda78e001755c752c03507b1808a61858c",
+          "3795": "ccf4b5bc82a06a5475cd90c1d91662a8ced4cf449c8dbb9aef5a1fb5e348b99c",
+          "3785": "b561df94f4c3c48e02bd7098ca890e80d4b76e0a9da805acbdc27957fc4d3d74"
+        },
+        "selection": {
+          "start_date": "2025-03-01",
+          "end_date": "2025-03-31",
+          "seed": 577,
+          "rule": "Two per platform and difficulty bucket ordered by SHA-256 of seed:question_id.",
+          "platforms": [
+            "atcoder",
+            "leetcode"
+          ],
+          "difficulties": [
+            "easy",
+            "medium"
+          ],
+          "excluded_smoke_ids": [
+            "3704",
+            "abc392_a",
+            "abc399_a"
+          ],
+          "training_overlap_status": "unverified_pending_exact_n500_manifest"
+        }
+      },
+      "summary": {
+        "n": 8,
+        "cap": 4096,
+        "timeout_seconds": 6,
+        "passed": 3,
+        "code_pass_at_1": 0.375,
+        "clean_completions": 8,
+        "clean_completion_rate": 1.0,
+        "length_stops": 0,
+        "cap_hit_rate": 0.0,
+        "mean_output_tokens": 432.375,
+        "median_output_tokens": 449.5,
+        "mean_reasoning_tokens": 163.5,
+        "repeated_responses": 1
+      },
+      "per_problem": [
+        {
+          "question_id": "3705",
+          "platform": "leetcode",
+          "difficulty": "easy",
+          "test_type": "functional",
+          "cases_available": 34,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 469,
+          "reasoning_tokens": 120,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong Answer",
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "3778",
+          "platform": "leetcode",
+          "difficulty": "easy",
+          "test_type": "functional",
+          "cases_available": 33,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 278,
+          "reasoning_tokens": 57,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "3785",
+          "platform": "leetcode",
+          "difficulty": "medium",
+          "test_type": "functional",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 538,
+          "reasoning_tokens": 188,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong Answer",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "3795",
+          "platform": "leetcode",
+          "difficulty": "medium",
+          "test_type": "functional",
+          "cases_available": 44,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 564,
+          "reasoning_tokens": 211,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong Answer",
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "abc395_a",
+          "platform": "atcoder",
+          "difficulty": "easy",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 383,
+          "reasoning_tokens": 112,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "abc397_a",
+          "platform": "atcoder",
+          "difficulty": "easy",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 259,
+          "reasoning_tokens": 156,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "abc398_c",
+          "platform": "atcoder",
+          "difficulty": "medium",
+          "test_type": "stdin",
+          "cases_available": 42,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 430,
+          "reasoning_tokens": 150,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong answer at output_line_idx=0: 8 != 9",
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "arc194_a",
+          "platform": "atcoder",
+          "difficulty": "medium",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 538,
+          "reasoning_tokens": 314,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong answer at output_line_idx=0: -11 != 8",
+          "repeated_12_word_span": false
+        }
+      ]
+    },
+    "direct-full": {
+      "prompt": "short-ratio100",
+      "generations_sha256": "0ea3a3c7fe66113a00ec226eaac893841b67661bde9f75e042dbd62506751c0e",
+      "benchmark": {
+        "grader_commit": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "dataset": "livecodebench/code_generation_lite",
+        "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+        "release": "release_v6",
+        "shard": "test6.jsonl",
+        "problems": {
+          "abc397_a": "ddaf0c5ac5cde629954a4c0fe9db70919ce04d196ab2fad45c0bd03080f70ac3",
+          "abc395_a": "6ec168848ce4db3ea165f531429781c1d9f49f5ff4156415b749a90ea94d4fb6",
+          "abc398_c": "77c8584572f6c9d8672ffd245d69414ff415f3b373a58a581ce1f09aaff62543",
+          "arc194_a": "0774ec673fdcd18ad13b22275b03af92c7258325e83700eee8dfc15eb16f5376",
+          "3705": "ede13caf91326682fa426b504dce15637bea9e52e56d9d6151de9d653f21b978",
+          "3778": "60ea2ccaf6c6306596f80cba0c59accda78e001755c752c03507b1808a61858c",
+          "3795": "ccf4b5bc82a06a5475cd90c1d91662a8ced4cf449c8dbb9aef5a1fb5e348b99c",
+          "3785": "b561df94f4c3c48e02bd7098ca890e80d4b76e0a9da805acbdc27957fc4d3d74"
+        },
+        "selection": {
+          "start_date": "2025-03-01",
+          "end_date": "2025-03-31",
+          "seed": 577,
+          "rule": "Two per platform and difficulty bucket ordered by SHA-256 of seed:question_id.",
+          "platforms": [
+            "atcoder",
+            "leetcode"
+          ],
+          "difficulties": [
+            "easy",
+            "medium"
+          ],
+          "excluded_smoke_ids": [
+            "3704",
+            "abc392_a",
+            "abc399_a"
+          ],
+          "training_overlap_status": "unverified_pending_exact_n500_manifest"
+        }
+      },
+      "summary": {
+        "n": 8,
+        "cap": 4096,
+        "timeout_seconds": 6,
+        "passed": 3,
+        "code_pass_at_1": 0.375,
+        "clean_completions": 8,
+        "clean_completion_rate": 1.0,
+        "length_stops": 0,
+        "cap_hit_rate": 0.0,
+        "mean_output_tokens": 305.125,
+        "median_output_tokens": 340.0,
+        "mean_reasoning_tokens": 153.625,
+        "repeated_responses": 0
+      },
+      "per_problem": [
+        {
+          "question_id": "3705",
+          "platform": "leetcode",
+          "difficulty": "easy",
+          "test_type": "functional",
+          "cases_available": 34,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 376,
+          "reasoning_tokens": 139,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong Answer",
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "3778",
+          "platform": "leetcode",
+          "difficulty": "easy",
+          "test_type": "functional",
+          "cases_available": 33,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 145,
+          "reasoning_tokens": 57,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "3785",
+          "platform": "leetcode",
+          "difficulty": "medium",
+          "test_type": "functional",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 376,
+          "reasoning_tokens": 160,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong Answer",
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "3795",
+          "platform": "leetcode",
+          "difficulty": "medium",
+          "test_type": "functional",
+          "cases_available": 44,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 404,
+          "reasoning_tokens": 232,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong Answer",
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "abc395_a",
+          "platform": "atcoder",
+          "difficulty": "easy",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 217,
+          "reasoning_tokens": 114,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "abc397_a",
+          "platform": "atcoder",
+          "difficulty": "easy",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 240,
+          "reasoning_tokens": 169,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "abc398_c",
+          "platform": "atcoder",
+          "difficulty": "medium",
+          "test_type": "stdin",
+          "cases_available": 42,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 379,
+          "reasoning_tokens": 171,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong answer at output_line_idx=0: 4 != 9",
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "arc194_a",
+          "platform": "atcoder",
+          "difficulty": "medium",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 304,
+          "reasoning_tokens": 187,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong answer at output_line_idx=0: 0 != 8",
+          "repeated_12_word_span": false
+        }
+      ]
+    },
+    "direct-generic": {
+      "prompt": "short-ratio60",
+      "generations_sha256": "2bc400dd53879b4a9aea1192636add89f21fe85b6deb8b99be23b5c4a6c1bc90",
+      "benchmark": {
+        "grader_commit": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "dataset": "livecodebench/code_generation_lite",
+        "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+        "release": "release_v6",
+        "shard": "test6.jsonl",
+        "problems": {
+          "abc397_a": "ddaf0c5ac5cde629954a4c0fe9db70919ce04d196ab2fad45c0bd03080f70ac3",
+          "abc395_a": "6ec168848ce4db3ea165f531429781c1d9f49f5ff4156415b749a90ea94d4fb6",
+          "abc398_c": "77c8584572f6c9d8672ffd245d69414ff415f3b373a58a581ce1f09aaff62543",
+          "arc194_a": "0774ec673fdcd18ad13b22275b03af92c7258325e83700eee8dfc15eb16f5376",
+          "3705": "ede13caf91326682fa426b504dce15637bea9e52e56d9d6151de9d653f21b978",
+          "3778": "60ea2ccaf6c6306596f80cba0c59accda78e001755c752c03507b1808a61858c",
+          "3795": "ccf4b5bc82a06a5475cd90c1d91662a8ced4cf449c8dbb9aef5a1fb5e348b99c",
+          "3785": "b561df94f4c3c48e02bd7098ca890e80d4b76e0a9da805acbdc27957fc4d3d74"
+        },
+        "selection": {
+          "start_date": "2025-03-01",
+          "end_date": "2025-03-31",
+          "seed": 577,
+          "rule": "Two per platform and difficulty bucket ordered by SHA-256 of seed:question_id.",
+          "platforms": [
+            "atcoder",
+            "leetcode"
+          ],
+          "difficulties": [
+            "easy",
+            "medium"
+          ],
+          "excluded_smoke_ids": [
+            "3704",
+            "abc392_a",
+            "abc399_a"
+          ],
+          "training_overlap_status": "unverified_pending_exact_n500_manifest"
+        }
+      },
+      "summary": {
+        "n": 8,
+        "cap": 4096,
+        "timeout_seconds": 6,
+        "passed": 3,
+        "code_pass_at_1": 0.375,
+        "clean_completions": 8,
+        "clean_completion_rate": 1.0,
+        "length_stops": 0,
+        "cap_hit_rate": 0.0,
+        "mean_output_tokens": 400.625,
+        "median_output_tokens": 418.5,
+        "mean_reasoning_tokens": 186.5,
+        "repeated_responses": 0
+      },
+      "per_problem": [
+        {
+          "question_id": "3705",
+          "platform": "leetcode",
+          "difficulty": "easy",
+          "test_type": "functional",
+          "cases_available": 34,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 486,
+          "reasoning_tokens": 164,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong Answer",
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "3778",
+          "platform": "leetcode",
+          "difficulty": "easy",
+          "test_type": "functional",
+          "cases_available": 33,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 277,
+          "reasoning_tokens": 57,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "3785",
+          "platform": "leetcode",
+          "difficulty": "medium",
+          "test_type": "functional",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 422,
+          "reasoning_tokens": 183,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong Answer",
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "3795",
+          "platform": "leetcode",
+          "difficulty": "medium",
+          "test_type": "functional",
+          "cases_available": 44,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 536,
+          "reasoning_tokens": 274,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong Answer",
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "abc395_a",
+          "platform": "atcoder",
+          "difficulty": "easy",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 289,
+          "reasoning_tokens": 156,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "abc397_a",
+          "platform": "atcoder",
+          "difficulty": "easy",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 289,
+          "reasoning_tokens": 177,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "abc398_c",
+          "platform": "atcoder",
+          "difficulty": "medium",
+          "test_type": "stdin",
+          "cases_available": 42,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 491,
+          "reasoning_tokens": 200,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong answer at output_line_idx=0: 976945261 != 18",
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "arc194_a",
+          "platform": "atcoder",
+          "difficulty": "medium",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 415,
+          "reasoning_tokens": 281,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Runtime Error",
+          "repeated_12_word_span": false
+        }
+      ]
+    },
+    "full-code": {
+      "prompt": "code",
+      "generations_sha256": "28c38c6d2cf7157fb0f394b7c21d341a4668e66c58348d03de017d07643d4901",
+      "benchmark": {
+        "grader_commit": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "dataset": "livecodebench/code_generation_lite",
+        "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+        "release": "release_v6",
+        "shard": "test6.jsonl",
+        "problems": {
+          "abc397_a": "ddaf0c5ac5cde629954a4c0fe9db70919ce04d196ab2fad45c0bd03080f70ac3",
+          "abc395_a": "6ec168848ce4db3ea165f531429781c1d9f49f5ff4156415b749a90ea94d4fb6",
+          "abc398_c": "77c8584572f6c9d8672ffd245d69414ff415f3b373a58a581ce1f09aaff62543",
+          "arc194_a": "0774ec673fdcd18ad13b22275b03af92c7258325e83700eee8dfc15eb16f5376",
+          "3705": "ede13caf91326682fa426b504dce15637bea9e52e56d9d6151de9d653f21b978",
+          "3778": "60ea2ccaf6c6306596f80cba0c59accda78e001755c752c03507b1808a61858c",
+          "3795": "ccf4b5bc82a06a5475cd90c1d91662a8ced4cf449c8dbb9aef5a1fb5e348b99c",
+          "3785": "b561df94f4c3c48e02bd7098ca890e80d4b76e0a9da805acbdc27957fc4d3d74"
+        },
+        "selection": {
+          "start_date": "2025-03-01",
+          "end_date": "2025-03-31",
+          "seed": 577,
+          "rule": "Two per platform and difficulty bucket ordered by SHA-256 of seed:question_id.",
+          "platforms": [
+            "atcoder",
+            "leetcode"
+          ],
+          "difficulties": [
+            "easy",
+            "medium"
+          ],
+          "excluded_smoke_ids": [
+            "3704",
+            "abc392_a",
+            "abc399_a"
+          ],
+          "training_overlap_status": "unverified_pending_exact_n500_manifest"
+        }
+      },
+      "summary": {
+        "n": 8,
+        "cap": 4096,
+        "timeout_seconds": 6,
+        "passed": 2,
+        "code_pass_at_1": 0.25,
+        "clean_completions": 3,
+        "clean_completion_rate": 0.375,
+        "length_stops": 5,
+        "cap_hit_rate": 0.625,
+        "mean_output_tokens": 2597.125,
+        "median_output_tokens": 4096.0,
+        "mean_reasoning_tokens": 2075,
+        "repeated_responses": 5
+      },
+      "per_problem": [
+        {
+          "question_id": "3705",
+          "platform": "leetcode",
+          "difficulty": "easy",
+          "test_type": "functional",
+          "cases_available": 34,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "3778",
+          "platform": "leetcode",
+          "difficulty": "easy",
+          "test_type": "functional",
+          "cases_available": 33,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "3785",
+          "platform": "leetcode",
+          "difficulty": "medium",
+          "test_type": "functional",
+          "cases_available": 43,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "3795",
+          "platform": "leetcode",
+          "difficulty": "medium",
+          "test_type": "functional",
+          "cases_available": 44,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "abc395_a",
+          "platform": "atcoder",
+          "difficulty": "easy",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 96,
+          "reasoning_tokens": 0,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "abc397_a",
+          "platform": "atcoder",
+          "difficulty": "easy",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 88,
+          "reasoning_tokens": 0,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "abc398_c",
+          "platform": "atcoder",
+          "difficulty": "medium",
+          "test_type": "stdin",
+          "cases_available": 42,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 216,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong answer at output_line_idx=0: 1 != -1",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "arc194_a",
+          "platform": "atcoder",
+          "difficulty": "medium",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 113,
+          "reasoning_tokens": 0,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong answer at output_line_idx=0: -4 != 8",
+          "repeated_12_word_span": false
+        }
+      ]
+    },
+    "full-ratio100": {
+      "prompt": "ratio100",
+      "generations_sha256": "60c342730d94fa5bc948ffa4f6965d6e11037d22b574715224e80cc0f2af4a79",
+      "benchmark": {
+        "grader_commit": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "dataset": "livecodebench/code_generation_lite",
+        "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+        "release": "release_v6",
+        "shard": "test6.jsonl",
+        "problems": {
+          "abc397_a": "ddaf0c5ac5cde629954a4c0fe9db70919ce04d196ab2fad45c0bd03080f70ac3",
+          "abc395_a": "6ec168848ce4db3ea165f531429781c1d9f49f5ff4156415b749a90ea94d4fb6",
+          "abc398_c": "77c8584572f6c9d8672ffd245d69414ff415f3b373a58a581ce1f09aaff62543",
+          "arc194_a": "0774ec673fdcd18ad13b22275b03af92c7258325e83700eee8dfc15eb16f5376",
+          "3705": "ede13caf91326682fa426b504dce15637bea9e52e56d9d6151de9d653f21b978",
+          "3778": "60ea2ccaf6c6306596f80cba0c59accda78e001755c752c03507b1808a61858c",
+          "3795": "ccf4b5bc82a06a5475cd90c1d91662a8ced4cf449c8dbb9aef5a1fb5e348b99c",
+          "3785": "b561df94f4c3c48e02bd7098ca890e80d4b76e0a9da805acbdc27957fc4d3d74"
+        },
+        "selection": {
+          "start_date": "2025-03-01",
+          "end_date": "2025-03-31",
+          "seed": 577,
+          "rule": "Two per platform and difficulty bucket ordered by SHA-256 of seed:question_id.",
+          "platforms": [
+            "atcoder",
+            "leetcode"
+          ],
+          "difficulties": [
+            "easy",
+            "medium"
+          ],
+          "excluded_smoke_ids": [
+            "3704",
+            "abc392_a",
+            "abc399_a"
+          ],
+          "training_overlap_status": "unverified_pending_exact_n500_manifest"
+        }
+      },
+      "summary": {
+        "n": 8,
+        "cap": 4096,
+        "timeout_seconds": 6,
+        "passed": 2,
+        "code_pass_at_1": 0.25,
+        "clean_completions": 2,
+        "clean_completion_rate": 0.25,
+        "length_stops": 6,
+        "cap_hit_rate": 0.75,
+        "mean_output_tokens": 3223,
+        "median_output_tokens": 4096.0,
+        "mean_reasoning_tokens": 3191.75,
+        "repeated_responses": 7
+      },
+      "per_problem": [
+        {
+          "question_id": "3705",
+          "platform": "leetcode",
+          "difficulty": "easy",
+          "test_type": "functional",
+          "cases_available": 34,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "3778",
+          "platform": "leetcode",
+          "difficulty": "easy",
+          "test_type": "functional",
+          "cases_available": 33,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "3785",
+          "platform": "leetcode",
+          "difficulty": "medium",
+          "test_type": "functional",
+          "cases_available": 43,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4032,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "3795",
+          "platform": "leetcode",
+          "difficulty": "medium",
+          "test_type": "functional",
+          "cases_available": 44,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "abc395_a",
+          "platform": "atcoder",
+          "difficulty": "easy",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 2,
+          "generated_tokens": 465,
+          "reasoning_tokens": 370,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "abc397_a",
+          "platform": "atcoder",
+          "difficulty": "easy",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 4,
+          "generated_tokens": 743,
+          "reasoning_tokens": 652,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "abc398_c",
+          "platform": "atcoder",
+          "difficulty": "medium",
+          "test_type": "stdin",
+          "cases_available": 42,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: expected an indented block after function definition on line 38 (<string>, line 38)",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "arc194_a",
+          "platform": "atcoder",
+          "difficulty": "medium",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: expected an indented block after function definition on line 38 (<string>, line 38)",
+          "repeated_12_word_span": true
+        }
+      ]
+    },
+    "generic-code": {
+      "prompt": "code",
+      "generations_sha256": "b14b306eb7a84f8d176edf2a6337285392841c01197bfe7936baeda95b26a57f",
+      "benchmark": {
+        "grader_commit": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "dataset": "livecodebench/code_generation_lite",
+        "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+        "release": "release_v6",
+        "shard": "test6.jsonl",
+        "problems": {
+          "abc397_a": "ddaf0c5ac5cde629954a4c0fe9db70919ce04d196ab2fad45c0bd03080f70ac3",
+          "abc395_a": "6ec168848ce4db3ea165f531429781c1d9f49f5ff4156415b749a90ea94d4fb6",
+          "abc398_c": "77c8584572f6c9d8672ffd245d69414ff415f3b373a58a581ce1f09aaff62543",
+          "arc194_a": "0774ec673fdcd18ad13b22275b03af92c7258325e83700eee8dfc15eb16f5376",
+          "3705": "ede13caf91326682fa426b504dce15637bea9e52e56d9d6151de9d653f21b978",
+          "3778": "60ea2ccaf6c6306596f80cba0c59accda78e001755c752c03507b1808a61858c",
+          "3795": "ccf4b5bc82a06a5475cd90c1d91662a8ced4cf449c8dbb9aef5a1fb5e348b99c",
+          "3785": "b561df94f4c3c48e02bd7098ca890e80d4b76e0a9da805acbdc27957fc4d3d74"
+        },
+        "selection": {
+          "start_date": "2025-03-01",
+          "end_date": "2025-03-31",
+          "seed": 577,
+          "rule": "Two per platform and difficulty bucket ordered by SHA-256 of seed:question_id.",
+          "platforms": [
+            "atcoder",
+            "leetcode"
+          ],
+          "difficulties": [
+            "easy",
+            "medium"
+          ],
+          "excluded_smoke_ids": [
+            "3704",
+            "abc392_a",
+            "abc399_a"
+          ],
+          "training_overlap_status": "unverified_pending_exact_n500_manifest"
+        }
+      },
+      "summary": {
+        "n": 8,
+        "cap": 4096,
+        "timeout_seconds": 6,
+        "passed": 3,
+        "code_pass_at_1": 0.375,
+        "clean_completions": 6,
+        "clean_completion_rate": 0.75,
+        "length_stops": 2,
+        "cap_hit_rate": 0.25,
+        "mean_output_tokens": 1141.375,
+        "median_output_tokens": 143.0,
+        "mean_reasoning_tokens": 1052.25,
+        "repeated_responses": 2
+      },
+      "per_problem": [
+        {
+          "question_id": "3705",
+          "platform": "leetcode",
+          "difficulty": "easy",
+          "test_type": "functional",
+          "cases_available": 34,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 391,
+          "reasoning_tokens": 226,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong Answer",
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "3778",
+          "platform": "leetcode",
+          "difficulty": "easy",
+          "test_type": "functional",
+          "cases_available": 33,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 75,
+          "reasoning_tokens": 0,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "3785",
+          "platform": "leetcode",
+          "difficulty": "medium",
+          "test_type": "functional",
+          "cases_available": 43,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "3795",
+          "platform": "leetcode",
+          "difficulty": "medium",
+          "test_type": "functional",
+          "cases_available": 44,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "abc395_a",
+          "platform": "atcoder",
+          "difficulty": "easy",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 0,
+          "generated_tokens": 109,
+          "reasoning_tokens": 0,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "abc397_a",
+          "platform": "atcoder",
+          "difficulty": "easy",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 0,
+          "generated_tokens": 78,
+          "reasoning_tokens": 0,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "abc398_c",
+          "platform": "atcoder",
+          "difficulty": "medium",
+          "test_type": "stdin",
+          "cases_available": 42,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 0,
+          "generated_tokens": 177,
+          "reasoning_tokens": 0,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong answer at output_line_idx=0: -1 != 9",
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "arc194_a",
+          "platform": "atcoder",
+          "difficulty": "medium",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 0,
+          "generated_tokens": 109,
+          "reasoning_tokens": 0,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong answer at output_line_idx=0: -4 != 8",
+          "repeated_12_word_span": false
+        }
+      ]
+    },
+    "nemotron-matched": {
+      "prompt": "short-ratio100",
+      "generations_sha256": "eb1efdf2af5391bf8f610e60343a60a17ae15619cb966809f788c1aefc2958a6",
+      "benchmark": {
+        "grader_commit": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "dataset": "livecodebench/code_generation_lite",
+        "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+        "release": "release_v6",
+        "shard": "test6.jsonl",
+        "problems": {
+          "abc397_a": "ddaf0c5ac5cde629954a4c0fe9db70919ce04d196ab2fad45c0bd03080f70ac3",
+          "abc395_a": "6ec168848ce4db3ea165f531429781c1d9f49f5ff4156415b749a90ea94d4fb6",
+          "abc398_c": "77c8584572f6c9d8672ffd245d69414ff415f3b373a58a581ce1f09aaff62543",
+          "arc194_a": "0774ec673fdcd18ad13b22275b03af92c7258325e83700eee8dfc15eb16f5376",
+          "3705": "ede13caf91326682fa426b504dce15637bea9e52e56d9d6151de9d653f21b978",
+          "3778": "60ea2ccaf6c6306596f80cba0c59accda78e001755c752c03507b1808a61858c",
+          "3795": "ccf4b5bc82a06a5475cd90c1d91662a8ced4cf449c8dbb9aef5a1fb5e348b99c",
+          "3785": "b561df94f4c3c48e02bd7098ca890e80d4b76e0a9da805acbdc27957fc4d3d74"
+        },
+        "selection": {
+          "start_date": "2025-03-01",
+          "end_date": "2025-03-31",
+          "seed": 577,
+          "rule": "Two per platform and difficulty bucket ordered by SHA-256 of seed:question_id.",
+          "platforms": [
+            "atcoder",
+            "leetcode"
+          ],
+          "difficulties": [
+            "easy",
+            "medium"
+          ],
+          "excluded_smoke_ids": [
+            "3704",
+            "abc392_a",
+            "abc399_a"
+          ],
+          "training_overlap_status": "unverified_pending_exact_n500_manifest"
+        }
+      },
+      "summary": {
+        "n": 8,
+        "cap": 4096,
+        "timeout_seconds": 6,
+        "passed": 0,
+        "code_pass_at_1": 0.0,
+        "clean_completions": 0,
+        "clean_completion_rate": 0.0,
+        "length_stops": 8,
+        "cap_hit_rate": 1.0,
+        "mean_output_tokens": 4096,
+        "median_output_tokens": 4096.0,
+        "mean_reasoning_tokens": 4096,
+        "repeated_responses": 8
+      },
+      "per_problem": [
+        {
+          "question_id": "3705",
+          "platform": "leetcode",
+          "difficulty": "easy",
+          "test_type": "functional",
+          "cases_available": 34,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "3778",
+          "platform": "leetcode",
+          "difficulty": "easy",
+          "test_type": "functional",
+          "cases_available": 33,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "3785",
+          "platform": "leetcode",
+          "difficulty": "medium",
+          "test_type": "functional",
+          "cases_available": 43,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "3795",
+          "platform": "leetcode",
+          "difficulty": "medium",
+          "test_type": "functional",
+          "cases_available": 44,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "abc395_a",
+          "platform": "atcoder",
+          "difficulty": "easy",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: expected an indented block after function definition on line 38 (<string>, line 38)",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "abc397_a",
+          "platform": "atcoder",
+          "difficulty": "easy",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: expected an indented block after function definition on line 38 (<string>, line 38)",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "abc398_c",
+          "platform": "atcoder",
+          "difficulty": "medium",
+          "test_type": "stdin",
+          "cases_available": 42,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: expected an indented block after function definition on line 38 (<string>, line 38)",
+          "repeated_12_word_span": true
+        },
+        {
+          "question_id": "arc194_a",
+          "platform": "atcoder",
+          "difficulty": "medium",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "length",
+          "clean_completion": false,
+          "valid_first_program": false,
+          "complete_python_blocks": 0,
+          "generated_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "passed": false,
+          "grader_error_code": -4,
+          "grader_error_message": "Error during testing: expected an indented block after function definition on line 38 (<string>, line 38)",
+          "repeated_12_word_span": true
+        }
+      ]
+    },
+    "short-full": {
+      "prompt": "short-ratio100",
+      "generations_sha256": "ccf746309d96046897428f7a116a50b766a0338f441bb7bf14c7b15d517b15f9",
+      "benchmark": {
+        "grader_commit": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "dataset": "livecodebench/code_generation_lite",
+        "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+        "release": "release_v6",
+        "shard": "test6.jsonl",
+        "problems": {
+          "abc397_a": "ddaf0c5ac5cde629954a4c0fe9db70919ce04d196ab2fad45c0bd03080f70ac3",
+          "abc395_a": "6ec168848ce4db3ea165f531429781c1d9f49f5ff4156415b749a90ea94d4fb6",
+          "abc398_c": "77c8584572f6c9d8672ffd245d69414ff415f3b373a58a581ce1f09aaff62543",
+          "arc194_a": "0774ec673fdcd18ad13b22275b03af92c7258325e83700eee8dfc15eb16f5376",
+          "3705": "ede13caf91326682fa426b504dce15637bea9e52e56d9d6151de9d653f21b978",
+          "3778": "60ea2ccaf6c6306596f80cba0c59accda78e001755c752c03507b1808a61858c",
+          "3795": "ccf4b5bc82a06a5475cd90c1d91662a8ced4cf449c8dbb9aef5a1fb5e348b99c",
+          "3785": "b561df94f4c3c48e02bd7098ca890e80d4b76e0a9da805acbdc27957fc4d3d74"
+        },
+        "selection": {
+          "start_date": "2025-03-01",
+          "end_date": "2025-03-31",
+          "seed": 577,
+          "rule": "Two per platform and difficulty bucket ordered by SHA-256 of seed:question_id.",
+          "platforms": [
+            "atcoder",
+            "leetcode"
+          ],
+          "difficulties": [
+            "easy",
+            "medium"
+          ],
+          "excluded_smoke_ids": [
+            "3704",
+            "abc392_a",
+            "abc399_a"
+          ],
+          "training_overlap_status": "unverified_pending_exact_n500_manifest"
+        }
+      },
+      "summary": {
+        "n": 8,
+        "cap": 4096,
+        "timeout_seconds": 6,
+        "passed": 3,
+        "code_pass_at_1": 0.375,
+        "clean_completions": 8,
+        "clean_completion_rate": 1.0,
+        "length_stops": 0,
+        "cap_hit_rate": 0.0,
+        "mean_output_tokens": 213.125,
+        "median_output_tokens": 229.0,
+        "mean_reasoning_tokens": 105,
+        "repeated_responses": 0
+      },
+      "per_problem": [
+        {
+          "question_id": "3705",
+          "platform": "leetcode",
+          "difficulty": "easy",
+          "test_type": "functional",
+          "cases_available": 34,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 226,
+          "reasoning_tokens": 96,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong Answer",
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "3778",
+          "platform": "leetcode",
+          "difficulty": "easy",
+          "test_type": "functional",
+          "cases_available": 33,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 149,
+          "reasoning_tokens": 67,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "3785",
+          "platform": "leetcode",
+          "difficulty": "medium",
+          "test_type": "functional",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 271,
+          "reasoning_tokens": 118,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong Answer",
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "3795",
+          "platform": "leetcode",
+          "difficulty": "medium",
+          "test_type": "functional",
+          "cases_available": 44,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 200,
+          "reasoning_tokens": 89,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong Answer",
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "abc395_a",
+          "platform": "atcoder",
+          "difficulty": "easy",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 242,
+          "reasoning_tokens": 124,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "abc397_a",
+          "platform": "atcoder",
+          "difficulty": "easy",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 145,
+          "reasoning_tokens": 77,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "abc398_c",
+          "platform": "atcoder",
+          "difficulty": "medium",
+          "test_type": "stdin",
+          "cases_available": 42,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 240,
+          "reasoning_tokens": 130,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong answer at output_line_idx=0: -1 != 9",
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "arc194_a",
+          "platform": "atcoder",
+          "difficulty": "medium",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 232,
+          "reasoning_tokens": 139,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong answer at output_line_idx=0: -4 != 8",
+          "repeated_12_word_span": false
+        }
+      ]
+    },
+    "short-generic": {
+      "prompt": "short-ratio60",
+      "generations_sha256": "527d98b926862cb5eac56c5655449877736dcf8ec4254ec4934c355d31a5cc10",
+      "benchmark": {
+        "grader_commit": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+        "dataset": "livecodebench/code_generation_lite",
+        "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+        "release": "release_v6",
+        "shard": "test6.jsonl",
+        "problems": {
+          "abc397_a": "ddaf0c5ac5cde629954a4c0fe9db70919ce04d196ab2fad45c0bd03080f70ac3",
+          "abc395_a": "6ec168848ce4db3ea165f531429781c1d9f49f5ff4156415b749a90ea94d4fb6",
+          "abc398_c": "77c8584572f6c9d8672ffd245d69414ff415f3b373a58a581ce1f09aaff62543",
+          "arc194_a": "0774ec673fdcd18ad13b22275b03af92c7258325e83700eee8dfc15eb16f5376",
+          "3705": "ede13caf91326682fa426b504dce15637bea9e52e56d9d6151de9d653f21b978",
+          "3778": "60ea2ccaf6c6306596f80cba0c59accda78e001755c752c03507b1808a61858c",
+          "3795": "ccf4b5bc82a06a5475cd90c1d91662a8ced4cf449c8dbb9aef5a1fb5e348b99c",
+          "3785": "b561df94f4c3c48e02bd7098ca890e80d4b76e0a9da805acbdc27957fc4d3d74"
+        },
+        "selection": {
+          "start_date": "2025-03-01",
+          "end_date": "2025-03-31",
+          "seed": 577,
+          "rule": "Two per platform and difficulty bucket ordered by SHA-256 of seed:question_id.",
+          "platforms": [
+            "atcoder",
+            "leetcode"
+          ],
+          "difficulties": [
+            "easy",
+            "medium"
+          ],
+          "excluded_smoke_ids": [
+            "3704",
+            "abc392_a",
+            "abc399_a"
+          ],
+          "training_overlap_status": "unverified_pending_exact_n500_manifest"
+        }
+      },
+      "summary": {
+        "n": 8,
+        "cap": 4096,
+        "timeout_seconds": 6,
+        "passed": 3,
+        "code_pass_at_1": 0.375,
+        "clean_completions": 8,
+        "clean_completion_rate": 1.0,
+        "length_stops": 0,
+        "cap_hit_rate": 0.0,
+        "mean_output_tokens": 191.5,
+        "median_output_tokens": 179.0,
+        "mean_reasoning_tokens": 70.5,
+        "repeated_responses": 0
+      },
+      "per_problem": [
+        {
+          "question_id": "3705",
+          "platform": "leetcode",
+          "difficulty": "easy",
+          "test_type": "functional",
+          "cases_available": 34,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 162,
+          "reasoning_tokens": 53,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong Answer",
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "3778",
+          "platform": "leetcode",
+          "difficulty": "easy",
+          "test_type": "functional",
+          "cases_available": 33,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 157,
+          "reasoning_tokens": 81,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "3785",
+          "platform": "leetcode",
+          "difficulty": "medium",
+          "test_type": "functional",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 294,
+          "reasoning_tokens": 69,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong Answer",
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "3795",
+          "platform": "leetcode",
+          "difficulty": "medium",
+          "test_type": "functional",
+          "cases_available": 44,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 204,
+          "reasoning_tokens": 71,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong Answer",
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "abc395_a",
+          "platform": "atcoder",
+          "difficulty": "easy",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 175,
+          "reasoning_tokens": 64,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "abc397_a",
+          "platform": "atcoder",
+          "difficulty": "easy",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 183,
+          "reasoning_tokens": 84,
+          "passed": true,
+          "grader_error_code": null,
+          "grader_error_message": null,
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "abc398_c",
+          "platform": "atcoder",
+          "difficulty": "medium",
+          "test_type": "stdin",
+          "cases_available": 42,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 190,
+          "reasoning_tokens": 77,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong answer at output_line_idx=0: 8 != 9",
+          "repeated_12_word_span": false
+        },
+        {
+          "question_id": "arc194_a",
+          "platform": "atcoder",
+          "difficulty": "medium",
+          "test_type": "stdin",
+          "cases_available": 43,
+          "finish_reason": "stop",
+          "clean_completion": true,
+          "valid_first_program": true,
+          "complete_python_blocks": 1,
+          "generated_tokens": 167,
+          "reasoning_tokens": 65,
+          "passed": false,
+          "grader_error_code": -2,
+          "grader_error_message": "Wrong answer at output_line_idx=0: 2 != 8",
+          "repeated_12_word_span": false
+        }
+      ]
+    }
+  },
+  "scholar": {
+    "backend": "NVIDIA A40",
+    "direct_generation_job_id": 500238,
+    "direct_generation_verification": {
+      "source_sha256": "3ef040ba97c3e730b04c7881042784acb676e66df6b79bb7769b17cfb07e8c46",
+      "generations_sha256": "d32a523647da2b72c9f01bd1c841d45d990591b1a67382e7f3f0a728f32235fa",
+      "reasoning_budget": 256,
+      "generation_prompt": "short-trace",
+      "outcomes": {
+        "runtime_error": 9,
+        "outside_reasoning_budget": 11,
+        "passed_source_tests": 15,
+        "output_mismatch": 24,
+        "hit_generation_cap": 1,
+        "invalid_python": 1
+      },
+      "candidate_outcomes": [
+        {
+          "question_id": "77659120f28d67c6469e2f8f8baebdc1",
+          "outcome": "runtime_error"
+        },
+        {
+          "question_id": "4a8c22a5c58d949f1561d9753b34f260",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "fd52e18df463da29e06dab4545f6477b",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "51e4c03a229fc9f7f8e7620087aec94a",
+          "outcome": "runtime_error"
+        },
+        {
+          "question_id": "b66f185700bb3c9169f6d3841cb4e55a",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "0587f0a8f86ecdfd21a6bc71311be403",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "395d9e29937098ad9b4571f7edc75a38",
+          "outcome": "runtime_error"
+        },
+        {
+          "question_id": "98a0623581c7434b9c7b74e6602d9e38",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "48b2ef9e986c5d8ae10a9aaad4ca8501",
+          "outcome": "runtime_error"
+        },
+        {
+          "question_id": "97b4376712d61ecd2237f36da5089b2b",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "25531fb8ffdb9af276aaab0c12a2ef44",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "157c796aeda11445c8e0a3a8c122e731",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "c5bbe5597ef60d4298cf56d291b0c7bf",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "7a5fe29aed51e31553d2c0b296ed35fe",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "897656c04ce2285175cd2978f30e5b39",
+          "outcome": "hit_generation_cap"
+        },
+        {
+          "question_id": "01ab604e72be521a18c068a3526e0add",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "358be8ccec237b8cc5fffebfd1a3c1c1",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "3edb180d083148b784327bf05a40cd38",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "8d6ff57570e23d7bc3dccb8b2659b276",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "b29cc43407ae24970bcff797e0bb4032",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "2f21d800e4663c8c1cf0fa538f695944",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "f429d6512a8133501ed96b14cc6f8c73",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "757c87fab6deab32bde46e2f1eedd5d2",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "44a60b67aeacce2842bc2bbbefbfeb61",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "f965d972e61ed966f3003da43495cb43",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "2b87de0578c3debf279673996735ce0d",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "8f4736247ef1003a8e3b2d126526eb53",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "ef5250012471d9d1e618acef45e47a59",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "a6ddaa553dfc181b7c8bcca5fa045f41",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "babec5a1332ae9e16248c2a52b830442",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "e9a2480c9eb1e910bc39d65902cf21d8",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "4c2f8c2fa4035167506f0a136dc6bd32",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "47dd1ef6dfe95e9993105dcc86282aea",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "34256d1487748bd9c7b87bd0c6db756c",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "d0b7e1327a774d58229948cc9fb9dbbf",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "110242b759efbf28ee7efa56bbc03af4",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "c6f1823cf932357f48fd9638faca5fe4",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "5c6cbc38a47aa5e2735f0785130fe71c",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "3ef5c2cd7c8e762c4a4fbd4bc56d5f19",
+          "outcome": "runtime_error"
+        },
+        {
+          "question_id": "0074ebb85c8155d2fd20813226a5172d",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "aa226a7898919688e28bce898d677b0b",
+          "outcome": "runtime_error"
+        },
+        {
+          "question_id": "c64232165231b3b2884426f26ea6d6e6",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "9f24d01a68d720e2f8054484855fa446",
+          "outcome": "runtime_error"
+        },
+        {
+          "question_id": "34d130df5beef099c9f29e8496561632",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "890f1baab2c82a2dbaa55eff3be702ea",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "35777fba8a538418a230849f052a2827",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "51436a21541bdc2a7522a7ad1b5dc304",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "aaf74ecb1ca17b0d6364fa63bd950f0c",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "3c22ce7c8aeec331b5404f83929a31c7",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "f0af2ce0dbc5a716fb47f04eb617f836",
+          "outcome": "runtime_error"
+        },
+        {
+          "question_id": "19d4a0fdc4b9c536b171050f4a407a0f",
+          "outcome": "runtime_error"
+        },
+        {
+          "question_id": "ac21e69eb5221f96990d7b7fc2fff489",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "edd961333ba659db75e728737f752d1b",
+          "outcome": "invalid_python"
+        },
+        {
+          "question_id": "1d99832b3220eb9d2ffbe7dcce6eb149",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "bb96493d1175e9271b3bfa599805d2f6",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "6be640b609ded4a11ee68f7a19a01fd1",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "6573d40c74c3847ec395192c76047047",
+          "outcome": "output_mismatch"
+        },
+        {
+          "question_id": "c08bdc93fc257619f6cb609e02f15cd7",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "4355d2208081c6a7064c15aa05f4a435",
+          "outcome": "outside_reasoning_budget"
+        },
+        {
+          "question_id": "21f4e353baad01a748f73a6d1dc11b4a",
+          "outcome": "passed_source_tests"
+        },
+        {
+          "question_id": "834ca8c8cc447c2b43a83002b89e20cb",
+          "outcome": "output_mismatch"
+        }
+      ],
+      "median_reasoning_tokens": 155,
+      "post_code_text_removed": 15,
+      "splits": {
+        "train": [
+          {
+            "question_id": "f965d972e61ed966f3003da43495cb43",
+            "cases_run": 1,
+            "code_sha256": "f4711b79416bd4fd309b6bb3df41998173978cc69ffe841ad3f70e0bd64c5096"
+          },
+          {
+            "question_id": "e9a2480c9eb1e910bc39d65902cf21d8",
+            "cases_run": 3,
+            "code_sha256": "56c1a42213c620f7cb46a260a525649865d4a092bbef931afe66355a70947ccf"
+          },
+          {
+            "question_id": "358be8ccec237b8cc5fffebfd1a3c1c1",
+            "cases_run": 1,
+            "code_sha256": "c2c370526795b72054119965e429acd321d3cc0978eb0c68eaf56f13827ec5c1"
+          },
+          {
+            "question_id": "3edb180d083148b784327bf05a40cd38",
+            "cases_run": 1,
+            "code_sha256": "7d66fe8d88a438c0d4e12ba4bff0c46767f5e401f12f5f5457d3afbb8720a05c"
+          },
+          {
+            "question_id": "8d6ff57570e23d7bc3dccb8b2659b276",
+            "cases_run": 1,
+            "code_sha256": "35662425336c909e91ce9ce1e2a6cf3b34fcb65dbdff072eaf9066dee3e56ea4"
+          },
+          {
+            "question_id": "4c2f8c2fa4035167506f0a136dc6bd32",
+            "cases_run": 3,
+            "code_sha256": "3484206142d030a1198bddcf9eca269a5826b6d7576f0c6bd0a2bab09b98c3cf"
+          },
+          {
+            "question_id": "2f21d800e4663c8c1cf0fa538f695944",
+            "cases_run": 1,
+            "code_sha256": "b3ab075d1e0a16b51ea976d5a33d15823dd054b1e61568b1051437a714e8c593"
+          },
+          {
+            "question_id": "34256d1487748bd9c7b87bd0c6db756c",
+            "cases_run": 3,
+            "code_sha256": "86338772642708a452a7e0d87d57a58593afb2066e9f391a72ca662d23d6e406"
+          },
+          {
+            "question_id": "25531fb8ffdb9af276aaab0c12a2ef44",
+            "cases_run": 101,
+            "code_sha256": "f79a74f691a9111921a506960f347f7c79443edfcac0b9e532920ce17d9f1da3"
+          },
+          {
+            "question_id": "757c87fab6deab32bde46e2f1eedd5d2",
+            "cases_run": 1,
+            "code_sha256": "f3db36f552e8e8e22ee3611dfc92b66ec2ef96181857039296b613e41f556a27"
+          },
+          {
+            "question_id": "21f4e353baad01a748f73a6d1dc11b4a",
+            "cases_run": 1,
+            "code_sha256": "2581a8b1d7e83e6327150d7942f93a65138214b7c679d901b083ef206b7f721b"
+          },
+          {
+            "question_id": "0074ebb85c8155d2fd20813226a5172d",
+            "cases_run": 2,
+            "code_sha256": "c76aa2994a36da0157425c48d43ecc407f078e7f1bac071b1121ef558cba840c"
+          }
+        ],
+        "valid": [
+          {
+            "question_id": "fd52e18df463da29e06dab4545f6477b",
+            "cases_run": 93,
+            "code_sha256": "4617e3eca0f8a8fc44f66ed779335ca147bac63d42b5537e79e3625e4adbef48"
+          },
+          {
+            "question_id": "157c796aeda11445c8e0a3a8c122e731",
+            "cases_run": 202,
+            "code_sha256": "566f1559f7f6a6a51635857dec049b6de9ffff814f0e64a1851b2bdec058fb61"
+          },
+          {
+            "question_id": "44a60b67aeacce2842bc2bbbefbfeb61",
+            "cases_run": 2,
+            "code_sha256": "3376a4304c9de4d11ff371d4a5ff39684b508ed194c6a292bc34b338940ea803"
+          }
+        ]
+      }
+    },
+    "runs": {
+      "adapted-code": {
+        "prompt": "code",
+        "generations_sha256": "c5e4356b2ed7beead4256b1dd67899f2d0c88fcb697d3311b998faf9740685fc",
+        "benchmark": {
+          "grader_commit": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+          "dataset": "livecodebench/code_generation_lite",
+          "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+          "release": "release_v6",
+          "shard": "test6.jsonl",
+          "problems": {
+            "abc397_a": "ddaf0c5ac5cde629954a4c0fe9db70919ce04d196ab2fad45c0bd03080f70ac3",
+            "abc395_a": "6ec168848ce4db3ea165f531429781c1d9f49f5ff4156415b749a90ea94d4fb6",
+            "abc398_c": "77c8584572f6c9d8672ffd245d69414ff415f3b373a58a581ce1f09aaff62543",
+            "arc194_a": "0774ec673fdcd18ad13b22275b03af92c7258325e83700eee8dfc15eb16f5376",
+            "3705": "ede13caf91326682fa426b504dce15637bea9e52e56d9d6151de9d653f21b978",
+            "3778": "60ea2ccaf6c6306596f80cba0c59accda78e001755c752c03507b1808a61858c",
+            "3795": "ccf4b5bc82a06a5475cd90c1d91662a8ced4cf449c8dbb9aef5a1fb5e348b99c",
+            "3785": "b561df94f4c3c48e02bd7098ca890e80d4b76e0a9da805acbdc27957fc4d3d74"
+          },
+          "selection": {
+            "start_date": "2025-03-01",
+            "end_date": "2025-03-31",
+            "seed": 577,
+            "rule": "Two per platform and difficulty bucket ordered by SHA-256 of seed:question_id.",
+            "platforms": [
+              "atcoder",
+              "leetcode"
+            ],
+            "difficulties": [
+              "easy",
+              "medium"
+            ],
+            "excluded_smoke_ids": [
+              "3704",
+              "abc392_a",
+              "abc399_a"
+            ],
+            "training_overlap_status": "unverified_pending_exact_n500_manifest"
+          }
+        },
+        "summary": {
+          "n": 8,
+          "cap": 4096,
+          "timeout_seconds": 6,
+          "passed": 1,
+          "code_pass_at_1": 0.125,
+          "clean_completions": 1,
+          "clean_completion_rate": 0.125,
+          "length_stops": 7,
+          "cap_hit_rate": 0.875,
+          "mean_output_tokens": 3625.375,
+          "median_output_tokens": 4096.0,
+          "mean_reasoning_tokens": 3614.5,
+          "repeated_responses": 7
+        },
+        "per_problem": [
+          {
+            "question_id": "3705",
+            "platform": "leetcode",
+            "difficulty": "easy",
+            "test_type": "functional",
+            "cases_available": 34,
+            "finish_reason": "length",
+            "clean_completion": false,
+            "valid_first_program": false,
+            "complete_python_blocks": 0,
+            "generated_tokens": 4096,
+            "reasoning_tokens": 4096,
+            "passed": false,
+            "grader_error_code": -4,
+            "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+            "repeated_12_word_span": true
+          },
+          {
+            "question_id": "3778",
+            "platform": "leetcode",
+            "difficulty": "easy",
+            "test_type": "functional",
+            "cases_available": 33,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 331,
+            "reasoning_tokens": 244,
+            "passed": true,
+            "grader_error_code": null,
+            "grader_error_message": null,
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "3785",
+            "platform": "leetcode",
+            "difficulty": "medium",
+            "test_type": "functional",
+            "cases_available": 43,
+            "finish_reason": "length",
+            "clean_completion": false,
+            "valid_first_program": false,
+            "complete_python_blocks": 0,
+            "generated_tokens": 4096,
+            "reasoning_tokens": 4096,
+            "passed": false,
+            "grader_error_code": -4,
+            "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+            "repeated_12_word_span": true
+          },
+          {
+            "question_id": "3795",
+            "platform": "leetcode",
+            "difficulty": "medium",
+            "test_type": "functional",
+            "cases_available": 44,
+            "finish_reason": "length",
+            "clean_completion": false,
+            "valid_first_program": false,
+            "complete_python_blocks": 0,
+            "generated_tokens": 4096,
+            "reasoning_tokens": 4096,
+            "passed": false,
+            "grader_error_code": -4,
+            "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+            "repeated_12_word_span": true
+          },
+          {
+            "question_id": "abc395_a",
+            "platform": "atcoder",
+            "difficulty": "easy",
+            "test_type": "stdin",
+            "cases_available": 43,
+            "finish_reason": "length",
+            "clean_completion": false,
+            "valid_first_program": false,
+            "complete_python_blocks": 0,
+            "generated_tokens": 4096,
+            "reasoning_tokens": 4096,
+            "passed": false,
+            "grader_error_code": -4,
+            "grader_error_message": "Error during testing: expected an indented block after function definition on line 38 (<string>, line 38)",
+            "repeated_12_word_span": true
+          },
+          {
+            "question_id": "abc397_a",
+            "platform": "atcoder",
+            "difficulty": "easy",
+            "test_type": "stdin",
+            "cases_available": 43,
+            "finish_reason": "length",
+            "clean_completion": false,
+            "valid_first_program": false,
+            "complete_python_blocks": 0,
+            "generated_tokens": 4096,
+            "reasoning_tokens": 4096,
+            "passed": false,
+            "grader_error_code": -4,
+            "grader_error_message": "Error during testing: expected an indented block after function definition on line 38 (<string>, line 38)",
+            "repeated_12_word_span": true
+          },
+          {
+            "question_id": "abc398_c",
+            "platform": "atcoder",
+            "difficulty": "medium",
+            "test_type": "stdin",
+            "cases_available": 42,
+            "finish_reason": "length",
+            "clean_completion": false,
+            "valid_first_program": false,
+            "complete_python_blocks": 0,
+            "generated_tokens": 4096,
+            "reasoning_tokens": 4096,
+            "passed": false,
+            "grader_error_code": -4,
+            "grader_error_message": "Error during testing: expected an indented block after function definition on line 38 (<string>, line 38)",
+            "repeated_12_word_span": true
+          },
+          {
+            "question_id": "arc194_a",
+            "platform": "atcoder",
+            "difficulty": "medium",
+            "test_type": "stdin",
+            "cases_available": 43,
+            "finish_reason": "length",
+            "clean_completion": false,
+            "valid_first_program": false,
+            "complete_python_blocks": 0,
+            "generated_tokens": 4096,
+            "reasoning_tokens": 4096,
+            "passed": false,
+            "grader_error_code": -4,
+            "grader_error_message": "Error during testing: expected an indented block after function definition on line 38 (<string>, line 38)",
+            "repeated_12_word_span": true
+          }
+        ],
+        "scholar_job_id": 500241
+      },
+      "base-short-ratio100": {
+        "prompt": "short-ratio100",
+        "generations_sha256": "e84d04b74d90c521b9bbf9536b5e46367858d99364c7391444d330f9fd55d545",
+        "benchmark": {
+          "grader_commit": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+          "dataset": "livecodebench/code_generation_lite",
+          "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+          "release": "release_v6",
+          "shard": "test6.jsonl",
+          "problems": {
+            "abc397_a": "ddaf0c5ac5cde629954a4c0fe9db70919ce04d196ab2fad45c0bd03080f70ac3",
+            "abc395_a": "6ec168848ce4db3ea165f531429781c1d9f49f5ff4156415b749a90ea94d4fb6",
+            "abc398_c": "77c8584572f6c9d8672ffd245d69414ff415f3b373a58a581ce1f09aaff62543",
+            "arc194_a": "0774ec673fdcd18ad13b22275b03af92c7258325e83700eee8dfc15eb16f5376",
+            "3705": "ede13caf91326682fa426b504dce15637bea9e52e56d9d6151de9d653f21b978",
+            "3778": "60ea2ccaf6c6306596f80cba0c59accda78e001755c752c03507b1808a61858c",
+            "3795": "ccf4b5bc82a06a5475cd90c1d91662a8ced4cf449c8dbb9aef5a1fb5e348b99c",
+            "3785": "b561df94f4c3c48e02bd7098ca890e80d4b76e0a9da805acbdc27957fc4d3d74"
+          },
+          "selection": {
+            "start_date": "2025-03-01",
+            "end_date": "2025-03-31",
+            "seed": 577,
+            "rule": "Two per platform and difficulty bucket ordered by SHA-256 of seed:question_id.",
+            "platforms": [
+              "atcoder",
+              "leetcode"
+            ],
+            "difficulties": [
+              "easy",
+              "medium"
+            ],
+            "excluded_smoke_ids": [
+              "3704",
+              "abc392_a",
+              "abc399_a"
+            ],
+            "training_overlap_status": "unverified_pending_exact_n500_manifest"
+          }
+        },
+        "summary": {
+          "n": 8,
+          "cap": 4096,
+          "timeout_seconds": 6,
+          "passed": 3,
+          "code_pass_at_1": 0.375,
+          "clean_completions": 8,
+          "clean_completion_rate": 1.0,
+          "length_stops": 0,
+          "cap_hit_rate": 0.0,
+          "mean_output_tokens": 411.625,
+          "median_output_tokens": 438.0,
+          "mean_reasoning_tokens": 159.625,
+          "repeated_responses": 0
+        },
+        "per_problem": [
+          {
+            "question_id": "3705",
+            "platform": "leetcode",
+            "difficulty": "easy",
+            "test_type": "functional",
+            "cases_available": 34,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 446,
+            "reasoning_tokens": 120,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong Answer",
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "3778",
+            "platform": "leetcode",
+            "difficulty": "easy",
+            "test_type": "functional",
+            "cases_available": 33,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 278,
+            "reasoning_tokens": 57,
+            "passed": true,
+            "grader_error_code": null,
+            "grader_error_message": null,
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "3785",
+            "platform": "leetcode",
+            "difficulty": "medium",
+            "test_type": "functional",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 447,
+            "reasoning_tokens": 171,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong Answer",
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "3795",
+            "platform": "leetcode",
+            "difficulty": "medium",
+            "test_type": "functional",
+            "cases_available": 44,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 564,
+            "reasoning_tokens": 211,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong Answer",
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "abc395_a",
+            "platform": "atcoder",
+            "difficulty": "easy",
+            "test_type": "stdin",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 339,
+            "reasoning_tokens": 106,
+            "passed": true,
+            "grader_error_code": null,
+            "grader_error_message": null,
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "abc397_a",
+            "platform": "atcoder",
+            "difficulty": "easy",
+            "test_type": "stdin",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 251,
+            "reasoning_tokens": 148,
+            "passed": true,
+            "grader_error_code": null,
+            "grader_error_message": null,
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "abc398_c",
+            "platform": "atcoder",
+            "difficulty": "medium",
+            "test_type": "stdin",
+            "cases_available": 42,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 430,
+            "reasoning_tokens": 150,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong answer at output_line_idx=0: 8 != 9",
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "arc194_a",
+            "platform": "atcoder",
+            "difficulty": "medium",
+            "test_type": "stdin",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 538,
+            "reasoning_tokens": 314,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong answer at output_line_idx=0: -11 != 8",
+            "repeated_12_word_span": false
+          }
+        ],
+        "scholar_job_id": 500243
+      },
+      "base-short-ratio60": {
+        "prompt": "short-ratio60",
+        "generations_sha256": "f6a1280c44d03a1d50bb7a2458967248c80a8ebdec4cb37e20043b5e20f9e525",
+        "benchmark": {
+          "grader_commit": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+          "dataset": "livecodebench/code_generation_lite",
+          "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+          "release": "release_v6",
+          "shard": "test6.jsonl",
+          "problems": {
+            "abc397_a": "ddaf0c5ac5cde629954a4c0fe9db70919ce04d196ab2fad45c0bd03080f70ac3",
+            "abc395_a": "6ec168848ce4db3ea165f531429781c1d9f49f5ff4156415b749a90ea94d4fb6",
+            "abc398_c": "77c8584572f6c9d8672ffd245d69414ff415f3b373a58a581ce1f09aaff62543",
+            "arc194_a": "0774ec673fdcd18ad13b22275b03af92c7258325e83700eee8dfc15eb16f5376",
+            "3705": "ede13caf91326682fa426b504dce15637bea9e52e56d9d6151de9d653f21b978",
+            "3778": "60ea2ccaf6c6306596f80cba0c59accda78e001755c752c03507b1808a61858c",
+            "3795": "ccf4b5bc82a06a5475cd90c1d91662a8ced4cf449c8dbb9aef5a1fb5e348b99c",
+            "3785": "b561df94f4c3c48e02bd7098ca890e80d4b76e0a9da805acbdc27957fc4d3d74"
+          },
+          "selection": {
+            "start_date": "2025-03-01",
+            "end_date": "2025-03-31",
+            "seed": 577,
+            "rule": "Two per platform and difficulty bucket ordered by SHA-256 of seed:question_id.",
+            "platforms": [
+              "atcoder",
+              "leetcode"
+            ],
+            "difficulties": [
+              "easy",
+              "medium"
+            ],
+            "excluded_smoke_ids": [
+              "3704",
+              "abc392_a",
+              "abc399_a"
+            ],
+            "training_overlap_status": "unverified_pending_exact_n500_manifest"
+          }
+        },
+        "summary": {
+          "n": 8,
+          "cap": 4096,
+          "timeout_seconds": 6,
+          "passed": 3,
+          "code_pass_at_1": 0.375,
+          "clean_completions": 8,
+          "clean_completion_rate": 1.0,
+          "length_stops": 0,
+          "cap_hit_rate": 0.0,
+          "mean_output_tokens": 420,
+          "median_output_tokens": 434.5,
+          "mean_reasoning_tokens": 161.375,
+          "repeated_responses": 0
+        },
+        "per_problem": [
+          {
+            "question_id": "3705",
+            "platform": "leetcode",
+            "difficulty": "easy",
+            "test_type": "functional",
+            "cases_available": 34,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 469,
+            "reasoning_tokens": 120,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong Answer",
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "3778",
+            "platform": "leetcode",
+            "difficulty": "easy",
+            "test_type": "functional",
+            "cases_available": 33,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 278,
+            "reasoning_tokens": 57,
+            "passed": true,
+            "grader_error_code": null,
+            "grader_error_message": null,
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "3785",
+            "platform": "leetcode",
+            "difficulty": "medium",
+            "test_type": "functional",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 439,
+            "reasoning_tokens": 171,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong Answer",
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "3795",
+            "platform": "leetcode",
+            "difficulty": "medium",
+            "test_type": "functional",
+            "cases_available": 44,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 564,
+            "reasoning_tokens": 211,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong Answer",
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "abc395_a",
+            "platform": "atcoder",
+            "difficulty": "easy",
+            "test_type": "stdin",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 383,
+            "reasoning_tokens": 112,
+            "passed": true,
+            "grader_error_code": null,
+            "grader_error_message": null,
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "abc397_a",
+            "platform": "atcoder",
+            "difficulty": "easy",
+            "test_type": "stdin",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 259,
+            "reasoning_tokens": 156,
+            "passed": true,
+            "grader_error_code": null,
+            "grader_error_message": null,
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "abc398_c",
+            "platform": "atcoder",
+            "difficulty": "medium",
+            "test_type": "stdin",
+            "cases_available": 42,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 430,
+            "reasoning_tokens": 150,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong answer at output_line_idx=0: 8 != 9",
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "arc194_a",
+            "platform": "atcoder",
+            "difficulty": "medium",
+            "test_type": "stdin",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 538,
+            "reasoning_tokens": 314,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong answer at output_line_idx=0: -11 != 8",
+            "repeated_12_word_span": false
+          }
+        ],
+        "scholar_job_id": 500244
+      },
+      "full-code": {
+        "prompt": "code",
+        "generations_sha256": "9b5f2f59ef6a5ad9dec94ea2ed9cac6de4a7af7220f639962eeab07cf2d2cfe1",
+        "benchmark": {
+          "grader_commit": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+          "dataset": "livecodebench/code_generation_lite",
+          "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+          "release": "release_v6",
+          "shard": "test6.jsonl",
+          "problems": {
+            "abc397_a": "ddaf0c5ac5cde629954a4c0fe9db70919ce04d196ab2fad45c0bd03080f70ac3",
+            "abc395_a": "6ec168848ce4db3ea165f531429781c1d9f49f5ff4156415b749a90ea94d4fb6",
+            "abc398_c": "77c8584572f6c9d8672ffd245d69414ff415f3b373a58a581ce1f09aaff62543",
+            "arc194_a": "0774ec673fdcd18ad13b22275b03af92c7258325e83700eee8dfc15eb16f5376",
+            "3705": "ede13caf91326682fa426b504dce15637bea9e52e56d9d6151de9d653f21b978",
+            "3778": "60ea2ccaf6c6306596f80cba0c59accda78e001755c752c03507b1808a61858c",
+            "3795": "ccf4b5bc82a06a5475cd90c1d91662a8ced4cf449c8dbb9aef5a1fb5e348b99c",
+            "3785": "b561df94f4c3c48e02bd7098ca890e80d4b76e0a9da805acbdc27957fc4d3d74"
+          },
+          "selection": {
+            "start_date": "2025-03-01",
+            "end_date": "2025-03-31",
+            "seed": 577,
+            "rule": "Two per platform and difficulty bucket ordered by SHA-256 of seed:question_id.",
+            "platforms": [
+              "atcoder",
+              "leetcode"
+            ],
+            "difficulties": [
+              "easy",
+              "medium"
+            ],
+            "excluded_smoke_ids": [
+              "3704",
+              "abc392_a",
+              "abc399_a"
+            ],
+            "training_overlap_status": "unverified_pending_exact_n500_manifest"
+          }
+        },
+        "summary": {
+          "n": 8,
+          "cap": 4096,
+          "timeout_seconds": 6,
+          "passed": 2,
+          "code_pass_at_1": 0.25,
+          "clean_completions": 4,
+          "clean_completion_rate": 0.5,
+          "length_stops": 4,
+          "cap_hit_rate": 0.5,
+          "mean_output_tokens": 2244.25,
+          "median_output_tokens": 2684.5,
+          "mean_reasoning_tokens": 1230.5,
+          "repeated_responses": 5
+        },
+        "per_problem": [
+          {
+            "question_id": "3705",
+            "platform": "leetcode",
+            "difficulty": "easy",
+            "test_type": "functional",
+            "cases_available": 34,
+            "finish_reason": "length",
+            "clean_completion": false,
+            "valid_first_program": false,
+            "complete_python_blocks": 0,
+            "generated_tokens": 4096,
+            "reasoning_tokens": 4096,
+            "passed": false,
+            "grader_error_code": -4,
+            "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+            "repeated_12_word_span": true
+          },
+          {
+            "question_id": "3778",
+            "platform": "leetcode",
+            "difficulty": "easy",
+            "test_type": "functional",
+            "cases_available": 33,
+            "finish_reason": "length",
+            "clean_completion": false,
+            "valid_first_program": false,
+            "complete_python_blocks": 0,
+            "generated_tokens": 4096,
+            "reasoning_tokens": 265,
+            "passed": false,
+            "grader_error_code": -4,
+            "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+            "repeated_12_word_span": true
+          },
+          {
+            "question_id": "3785",
+            "platform": "leetcode",
+            "difficulty": "medium",
+            "test_type": "functional",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 1273,
+            "reasoning_tokens": 1171,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong Answer",
+            "repeated_12_word_span": true
+          },
+          {
+            "question_id": "3795",
+            "platform": "leetcode",
+            "difficulty": "medium",
+            "test_type": "functional",
+            "cases_available": 44,
+            "finish_reason": "length",
+            "clean_completion": false,
+            "valid_first_program": false,
+            "complete_python_blocks": 0,
+            "generated_tokens": 4096,
+            "reasoning_tokens": 4096,
+            "passed": false,
+            "grader_error_code": -4,
+            "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+            "repeated_12_word_span": true
+          },
+          {
+            "question_id": "abc395_a",
+            "platform": "atcoder",
+            "difficulty": "easy",
+            "test_type": "stdin",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 96,
+            "reasoning_tokens": 0,
+            "passed": true,
+            "grader_error_code": null,
+            "grader_error_message": null,
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "abc397_a",
+            "platform": "atcoder",
+            "difficulty": "easy",
+            "test_type": "stdin",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 88,
+            "reasoning_tokens": 0,
+            "passed": true,
+            "grader_error_code": null,
+            "grader_error_message": null,
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "abc398_c",
+            "platform": "atcoder",
+            "difficulty": "medium",
+            "test_type": "stdin",
+            "cases_available": 42,
+            "finish_reason": "length",
+            "clean_completion": false,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 4096,
+            "reasoning_tokens": 216,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong answer at output_line_idx=0: 1 != -1",
+            "repeated_12_word_span": true
+          },
+          {
+            "question_id": "arc194_a",
+            "platform": "atcoder",
+            "difficulty": "medium",
+            "test_type": "stdin",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 113,
+            "reasoning_tokens": 0,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong answer at output_line_idx=0: -4 != 8",
+            "repeated_12_word_span": false
+          }
+        ],
+        "scholar_job_id": 500239
+      },
+      "full-ratio100": {
+        "prompt": "ratio100",
+        "generations_sha256": "7a84e16da165eacddc9f8081e1616cfe1140e8ba4362adc62af7d24c7049e209",
+        "benchmark": {
+          "grader_commit": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+          "dataset": "livecodebench/code_generation_lite",
+          "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+          "release": "release_v6",
+          "shard": "test6.jsonl",
+          "problems": {
+            "abc397_a": "ddaf0c5ac5cde629954a4c0fe9db70919ce04d196ab2fad45c0bd03080f70ac3",
+            "abc395_a": "6ec168848ce4db3ea165f531429781c1d9f49f5ff4156415b749a90ea94d4fb6",
+            "abc398_c": "77c8584572f6c9d8672ffd245d69414ff415f3b373a58a581ce1f09aaff62543",
+            "arc194_a": "0774ec673fdcd18ad13b22275b03af92c7258325e83700eee8dfc15eb16f5376",
+            "3705": "ede13caf91326682fa426b504dce15637bea9e52e56d9d6151de9d653f21b978",
+            "3778": "60ea2ccaf6c6306596f80cba0c59accda78e001755c752c03507b1808a61858c",
+            "3795": "ccf4b5bc82a06a5475cd90c1d91662a8ced4cf449c8dbb9aef5a1fb5e348b99c",
+            "3785": "b561df94f4c3c48e02bd7098ca890e80d4b76e0a9da805acbdc27957fc4d3d74"
+          },
+          "selection": {
+            "start_date": "2025-03-01",
+            "end_date": "2025-03-31",
+            "seed": 577,
+            "rule": "Two per platform and difficulty bucket ordered by SHA-256 of seed:question_id.",
+            "platforms": [
+              "atcoder",
+              "leetcode"
+            ],
+            "difficulties": [
+              "easy",
+              "medium"
+            ],
+            "excluded_smoke_ids": [
+              "3704",
+              "abc392_a",
+              "abc399_a"
+            ],
+            "training_overlap_status": "unverified_pending_exact_n500_manifest"
+          }
+        },
+        "summary": {
+          "n": 8,
+          "cap": 4096,
+          "timeout_seconds": 6,
+          "passed": 2,
+          "code_pass_at_1": 0.25,
+          "clean_completions": 2,
+          "clean_completion_rate": 0.25,
+          "length_stops": 6,
+          "cap_hit_rate": 0.75,
+          "mean_output_tokens": 3218.625,
+          "median_output_tokens": 4096.0,
+          "mean_reasoning_tokens": 3195.375,
+          "repeated_responses": 7
+        },
+        "per_problem": [
+          {
+            "question_id": "3705",
+            "platform": "leetcode",
+            "difficulty": "easy",
+            "test_type": "functional",
+            "cases_available": 34,
+            "finish_reason": "length",
+            "clean_completion": false,
+            "valid_first_program": false,
+            "complete_python_blocks": 0,
+            "generated_tokens": 4096,
+            "reasoning_tokens": 4096,
+            "passed": false,
+            "grader_error_code": -4,
+            "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+            "repeated_12_word_span": true
+          },
+          {
+            "question_id": "3778",
+            "platform": "leetcode",
+            "difficulty": "easy",
+            "test_type": "functional",
+            "cases_available": 33,
+            "finish_reason": "length",
+            "clean_completion": false,
+            "valid_first_program": false,
+            "complete_python_blocks": 0,
+            "generated_tokens": 4096,
+            "reasoning_tokens": 4096,
+            "passed": false,
+            "grader_error_code": -4,
+            "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+            "repeated_12_word_span": true
+          },
+          {
+            "question_id": "3785",
+            "platform": "leetcode",
+            "difficulty": "medium",
+            "test_type": "functional",
+            "cases_available": 43,
+            "finish_reason": "length",
+            "clean_completion": false,
+            "valid_first_program": false,
+            "complete_python_blocks": 0,
+            "generated_tokens": 4096,
+            "reasoning_tokens": 4096,
+            "passed": false,
+            "grader_error_code": -4,
+            "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+            "repeated_12_word_span": true
+          },
+          {
+            "question_id": "3795",
+            "platform": "leetcode",
+            "difficulty": "medium",
+            "test_type": "functional",
+            "cases_available": 44,
+            "finish_reason": "length",
+            "clean_completion": false,
+            "valid_first_program": false,
+            "complete_python_blocks": 0,
+            "generated_tokens": 4096,
+            "reasoning_tokens": 4096,
+            "passed": false,
+            "grader_error_code": -4,
+            "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+            "repeated_12_word_span": true
+          },
+          {
+            "question_id": "abc395_a",
+            "platform": "atcoder",
+            "difficulty": "easy",
+            "test_type": "stdin",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 2,
+            "generated_tokens": 430,
+            "reasoning_tokens": 335,
+            "passed": true,
+            "grader_error_code": null,
+            "grader_error_message": null,
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "abc397_a",
+            "platform": "atcoder",
+            "difficulty": "easy",
+            "test_type": "stdin",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 4,
+            "generated_tokens": 743,
+            "reasoning_tokens": 652,
+            "passed": true,
+            "grader_error_code": null,
+            "grader_error_message": null,
+            "repeated_12_word_span": true
+          },
+          {
+            "question_id": "abc398_c",
+            "platform": "atcoder",
+            "difficulty": "medium",
+            "test_type": "stdin",
+            "cases_available": 42,
+            "finish_reason": "length",
+            "clean_completion": false,
+            "valid_first_program": false,
+            "complete_python_blocks": 0,
+            "generated_tokens": 4096,
+            "reasoning_tokens": 4096,
+            "passed": false,
+            "grader_error_code": -4,
+            "grader_error_message": "Error during testing: expected an indented block after function definition on line 38 (<string>, line 38)",
+            "repeated_12_word_span": true
+          },
+          {
+            "question_id": "arc194_a",
+            "platform": "atcoder",
+            "difficulty": "medium",
+            "test_type": "stdin",
+            "cases_available": 43,
+            "finish_reason": "length",
+            "clean_completion": false,
+            "valid_first_program": false,
+            "complete_python_blocks": 0,
+            "generated_tokens": 4096,
+            "reasoning_tokens": 4096,
+            "passed": false,
+            "grader_error_code": -4,
+            "grader_error_message": "Error during testing: expected an indented block after function definition on line 38 (<string>, line 38)",
+            "repeated_12_word_span": true
+          }
+        ],
+        "scholar_job_id": 500242
+      },
+      "generic-code": {
+        "prompt": "code",
+        "generations_sha256": "8649086e6d7b42e94c01f55fd23c7927575757e45446be724f06a96d9da5cc2f",
+        "benchmark": {
+          "grader_commit": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+          "dataset": "livecodebench/code_generation_lite",
+          "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+          "release": "release_v6",
+          "shard": "test6.jsonl",
+          "problems": {
+            "abc397_a": "ddaf0c5ac5cde629954a4c0fe9db70919ce04d196ab2fad45c0bd03080f70ac3",
+            "abc395_a": "6ec168848ce4db3ea165f531429781c1d9f49f5ff4156415b749a90ea94d4fb6",
+            "abc398_c": "77c8584572f6c9d8672ffd245d69414ff415f3b373a58a581ce1f09aaff62543",
+            "arc194_a": "0774ec673fdcd18ad13b22275b03af92c7258325e83700eee8dfc15eb16f5376",
+            "3705": "ede13caf91326682fa426b504dce15637bea9e52e56d9d6151de9d653f21b978",
+            "3778": "60ea2ccaf6c6306596f80cba0c59accda78e001755c752c03507b1808a61858c",
+            "3795": "ccf4b5bc82a06a5475cd90c1d91662a8ced4cf449c8dbb9aef5a1fb5e348b99c",
+            "3785": "b561df94f4c3c48e02bd7098ca890e80d4b76e0a9da805acbdc27957fc4d3d74"
+          },
+          "selection": {
+            "start_date": "2025-03-01",
+            "end_date": "2025-03-31",
+            "seed": 577,
+            "rule": "Two per platform and difficulty bucket ordered by SHA-256 of seed:question_id.",
+            "platforms": [
+              "atcoder",
+              "leetcode"
+            ],
+            "difficulties": [
+              "easy",
+              "medium"
+            ],
+            "excluded_smoke_ids": [
+              "3704",
+              "abc392_a",
+              "abc399_a"
+            ],
+            "training_overlap_status": "unverified_pending_exact_n500_manifest"
+          }
+        },
+        "summary": {
+          "n": 8,
+          "cap": 4096,
+          "timeout_seconds": 6,
+          "passed": 3,
+          "code_pass_at_1": 0.375,
+          "clean_completions": 6,
+          "clean_completion_rate": 0.75,
+          "length_stops": 2,
+          "cap_hit_rate": 0.25,
+          "mean_output_tokens": 1141.375,
+          "median_output_tokens": 143.0,
+          "mean_reasoning_tokens": 1052.25,
+          "repeated_responses": 2
+        },
+        "per_problem": [
+          {
+            "question_id": "3705",
+            "platform": "leetcode",
+            "difficulty": "easy",
+            "test_type": "functional",
+            "cases_available": 34,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 391,
+            "reasoning_tokens": 226,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong Answer",
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "3778",
+            "platform": "leetcode",
+            "difficulty": "easy",
+            "test_type": "functional",
+            "cases_available": 33,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 75,
+            "reasoning_tokens": 0,
+            "passed": true,
+            "grader_error_code": null,
+            "grader_error_message": null,
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "3785",
+            "platform": "leetcode",
+            "difficulty": "medium",
+            "test_type": "functional",
+            "cases_available": 43,
+            "finish_reason": "length",
+            "clean_completion": false,
+            "valid_first_program": false,
+            "complete_python_blocks": 0,
+            "generated_tokens": 4096,
+            "reasoning_tokens": 4096,
+            "passed": false,
+            "grader_error_code": -4,
+            "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+            "repeated_12_word_span": true
+          },
+          {
+            "question_id": "3795",
+            "platform": "leetcode",
+            "difficulty": "medium",
+            "test_type": "functional",
+            "cases_available": 44,
+            "finish_reason": "length",
+            "clean_completion": false,
+            "valid_first_program": false,
+            "complete_python_blocks": 0,
+            "generated_tokens": 4096,
+            "reasoning_tokens": 4096,
+            "passed": false,
+            "grader_error_code": -4,
+            "grader_error_message": "Error during testing: cannot unpack non-iterable NoneType object",
+            "repeated_12_word_span": true
+          },
+          {
+            "question_id": "abc395_a",
+            "platform": "atcoder",
+            "difficulty": "easy",
+            "test_type": "stdin",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 0,
+            "generated_tokens": 109,
+            "reasoning_tokens": 0,
+            "passed": true,
+            "grader_error_code": null,
+            "grader_error_message": null,
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "abc397_a",
+            "platform": "atcoder",
+            "difficulty": "easy",
+            "test_type": "stdin",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 0,
+            "generated_tokens": 78,
+            "reasoning_tokens": 0,
+            "passed": true,
+            "grader_error_code": null,
+            "grader_error_message": null,
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "abc398_c",
+            "platform": "atcoder",
+            "difficulty": "medium",
+            "test_type": "stdin",
+            "cases_available": 42,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 0,
+            "generated_tokens": 177,
+            "reasoning_tokens": 0,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong answer at output_line_idx=0: -1 != 9",
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "arc194_a",
+            "platform": "atcoder",
+            "difficulty": "medium",
+            "test_type": "stdin",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 0,
+            "generated_tokens": 109,
+            "reasoning_tokens": 0,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong answer at output_line_idx=0: -4 != 8",
+            "repeated_12_word_span": false
+          }
+        ],
+        "scholar_job_id": 500240
+      },
+      "short-full": {
+        "prompt": "short-ratio100",
+        "generations_sha256": "678bd939ffa25ecb58c316616baeedfda18abbb5db541bb48e1e273f993bf544",
+        "benchmark": {
+          "grader_commit": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+          "dataset": "livecodebench/code_generation_lite",
+          "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+          "release": "release_v6",
+          "shard": "test6.jsonl",
+          "problems": {
+            "abc397_a": "ddaf0c5ac5cde629954a4c0fe9db70919ce04d196ab2fad45c0bd03080f70ac3",
+            "abc395_a": "6ec168848ce4db3ea165f531429781c1d9f49f5ff4156415b749a90ea94d4fb6",
+            "abc398_c": "77c8584572f6c9d8672ffd245d69414ff415f3b373a58a581ce1f09aaff62543",
+            "arc194_a": "0774ec673fdcd18ad13b22275b03af92c7258325e83700eee8dfc15eb16f5376",
+            "3705": "ede13caf91326682fa426b504dce15637bea9e52e56d9d6151de9d653f21b978",
+            "3778": "60ea2ccaf6c6306596f80cba0c59accda78e001755c752c03507b1808a61858c",
+            "3795": "ccf4b5bc82a06a5475cd90c1d91662a8ced4cf449c8dbb9aef5a1fb5e348b99c",
+            "3785": "b561df94f4c3c48e02bd7098ca890e80d4b76e0a9da805acbdc27957fc4d3d74"
+          },
+          "selection": {
+            "start_date": "2025-03-01",
+            "end_date": "2025-03-31",
+            "seed": 577,
+            "rule": "Two per platform and difficulty bucket ordered by SHA-256 of seed:question_id.",
+            "platforms": [
+              "atcoder",
+              "leetcode"
+            ],
+            "difficulties": [
+              "easy",
+              "medium"
+            ],
+            "excluded_smoke_ids": [
+              "3704",
+              "abc392_a",
+              "abc399_a"
+            ],
+            "training_overlap_status": "unverified_pending_exact_n500_manifest"
+          }
+        },
+        "summary": {
+          "n": 8,
+          "cap": 4096,
+          "timeout_seconds": 6,
+          "passed": 3,
+          "code_pass_at_1": 0.375,
+          "clean_completions": 8,
+          "clean_completion_rate": 1.0,
+          "length_stops": 0,
+          "cap_hit_rate": 0.0,
+          "mean_output_tokens": 217.75,
+          "median_output_tokens": 229.0,
+          "mean_reasoning_tokens": 107.25,
+          "repeated_responses": 0
+        },
+        "per_problem": [
+          {
+            "question_id": "3705",
+            "platform": "leetcode",
+            "difficulty": "easy",
+            "test_type": "functional",
+            "cases_available": 34,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 226,
+            "reasoning_tokens": 96,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong Answer",
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "3778",
+            "platform": "leetcode",
+            "difficulty": "easy",
+            "test_type": "functional",
+            "cases_available": 33,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 149,
+            "reasoning_tokens": 67,
+            "passed": true,
+            "grader_error_code": null,
+            "grader_error_message": null,
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "3785",
+            "platform": "leetcode",
+            "difficulty": "medium",
+            "test_type": "functional",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 270,
+            "reasoning_tokens": 98,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong Answer",
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "3795",
+            "platform": "leetcode",
+            "difficulty": "medium",
+            "test_type": "functional",
+            "cases_available": 44,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 200,
+            "reasoning_tokens": 89,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong Answer",
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "abc395_a",
+            "platform": "atcoder",
+            "difficulty": "easy",
+            "test_type": "stdin",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 280,
+            "reasoning_tokens": 162,
+            "passed": true,
+            "grader_error_code": null,
+            "grader_error_message": null,
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "abc397_a",
+            "platform": "atcoder",
+            "difficulty": "easy",
+            "test_type": "stdin",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 145,
+            "reasoning_tokens": 77,
+            "passed": true,
+            "grader_error_code": null,
+            "grader_error_message": null,
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "abc398_c",
+            "platform": "atcoder",
+            "difficulty": "medium",
+            "test_type": "stdin",
+            "cases_available": 42,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 240,
+            "reasoning_tokens": 130,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong answer at output_line_idx=0: -1 != 9",
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "arc194_a",
+            "platform": "atcoder",
+            "difficulty": "medium",
+            "test_type": "stdin",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 232,
+            "reasoning_tokens": 139,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong answer at output_line_idx=0: -4 != 8",
+            "repeated_12_word_span": false
+          }
+        ],
+        "scholar_job_id": 500246
+      },
+      "short-generic": {
+        "prompt": "short-ratio60",
+        "generations_sha256": "7a3d40cbf3db2dedb1bb17ac8c54a83586a1a7fce9b45bfd11f0e142a81fb1ac",
+        "benchmark": {
+          "grader_commit": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+          "dataset": "livecodebench/code_generation_lite",
+          "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+          "release": "release_v6",
+          "shard": "test6.jsonl",
+          "problems": {
+            "abc397_a": "ddaf0c5ac5cde629954a4c0fe9db70919ce04d196ab2fad45c0bd03080f70ac3",
+            "abc395_a": "6ec168848ce4db3ea165f531429781c1d9f49f5ff4156415b749a90ea94d4fb6",
+            "abc398_c": "77c8584572f6c9d8672ffd245d69414ff415f3b373a58a581ce1f09aaff62543",
+            "arc194_a": "0774ec673fdcd18ad13b22275b03af92c7258325e83700eee8dfc15eb16f5376",
+            "3705": "ede13caf91326682fa426b504dce15637bea9e52e56d9d6151de9d653f21b978",
+            "3778": "60ea2ccaf6c6306596f80cba0c59accda78e001755c752c03507b1808a61858c",
+            "3795": "ccf4b5bc82a06a5475cd90c1d91662a8ced4cf449c8dbb9aef5a1fb5e348b99c",
+            "3785": "b561df94f4c3c48e02bd7098ca890e80d4b76e0a9da805acbdc27957fc4d3d74"
+          },
+          "selection": {
+            "start_date": "2025-03-01",
+            "end_date": "2025-03-31",
+            "seed": 577,
+            "rule": "Two per platform and difficulty bucket ordered by SHA-256 of seed:question_id.",
+            "platforms": [
+              "atcoder",
+              "leetcode"
+            ],
+            "difficulties": [
+              "easy",
+              "medium"
+            ],
+            "excluded_smoke_ids": [
+              "3704",
+              "abc392_a",
+              "abc399_a"
+            ],
+            "training_overlap_status": "unverified_pending_exact_n500_manifest"
+          }
+        },
+        "summary": {
+          "n": 8,
+          "cap": 4096,
+          "timeout_seconds": 6,
+          "passed": 3,
+          "code_pass_at_1": 0.375,
+          "clean_completions": 8,
+          "clean_completion_rate": 1.0,
+          "length_stops": 0,
+          "cap_hit_rate": 0.0,
+          "mean_output_tokens": 193.125,
+          "median_output_tokens": 182.5,
+          "mean_reasoning_tokens": 70.5,
+          "repeated_responses": 0
+        },
+        "per_problem": [
+          {
+            "question_id": "3705",
+            "platform": "leetcode",
+            "difficulty": "easy",
+            "test_type": "functional",
+            "cases_available": 34,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 162,
+            "reasoning_tokens": 53,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong Answer",
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "3778",
+            "platform": "leetcode",
+            "difficulty": "easy",
+            "test_type": "functional",
+            "cases_available": 33,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 157,
+            "reasoning_tokens": 81,
+            "passed": true,
+            "grader_error_code": null,
+            "grader_error_message": null,
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "3785",
+            "platform": "leetcode",
+            "difficulty": "medium",
+            "test_type": "functional",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 294,
+            "reasoning_tokens": 69,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong Answer",
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "3795",
+            "platform": "leetcode",
+            "difficulty": "medium",
+            "test_type": "functional",
+            "cases_available": 44,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 204,
+            "reasoning_tokens": 71,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong Answer",
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "abc395_a",
+            "platform": "atcoder",
+            "difficulty": "easy",
+            "test_type": "stdin",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 175,
+            "reasoning_tokens": 64,
+            "passed": true,
+            "grader_error_code": null,
+            "grader_error_message": null,
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "abc397_a",
+            "platform": "atcoder",
+            "difficulty": "easy",
+            "test_type": "stdin",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 196,
+            "reasoning_tokens": 84,
+            "passed": true,
+            "grader_error_code": null,
+            "grader_error_message": null,
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "abc398_c",
+            "platform": "atcoder",
+            "difficulty": "medium",
+            "test_type": "stdin",
+            "cases_available": 42,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 190,
+            "reasoning_tokens": 77,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong answer at output_line_idx=0: 8 != 9",
+            "repeated_12_word_span": false
+          },
+          {
+            "question_id": "arc194_a",
+            "platform": "atcoder",
+            "difficulty": "medium",
+            "test_type": "stdin",
+            "cases_available": 43,
+            "finish_reason": "stop",
+            "clean_completion": true,
+            "valid_first_program": true,
+            "complete_python_blocks": 1,
+            "generated_tokens": 167,
+            "reasoning_tokens": 65,
+            "passed": false,
+            "grader_error_code": -2,
+            "grader_error_message": "Wrong answer at output_line_idx=0: 2 != 8",
+            "repeated_12_word_span": false
+          }
+        ],
+        "scholar_job_id": 500247
+      }
+    }
+  }
+}

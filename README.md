@@ -4,9 +4,15 @@ CS 577 project by Caleb Li and Advait Bhowmik. We test whether adapting LLMLingu
 
 **Built with Qwen.**
 
-## Current n=500 handoff
+## Current handoff
 
-The current generator base is the pinned `Qwen/Qwen2.5-Coder-3B-Instruct` revision below, converted to 4-bit MLX. Four rank-16 LoRA adapters were trained on the same 500 Nemotron training problem IDs for 500 updates and an 8,192-token context. The [ordered 500-train/100-dev ID manifest](manifests/n500-problem-ids.json) lets collaborators recover the original problems from the pinned Nemotron revision without sharing their text or reasoning. It includes IDs, UUIDs, question hashes, and the SHA-256 values of the saved Scholar split files. The initial 100-problem dev split was not uniformly executable with the recovered stdin/stdout tests, so the source-test evaluation uses the first 50 disjoint held-out problems whose original solutions pass every supported case. The selection and scoring code is in `scripts/select_n500_verified_candidates.py`, `scripts/choose_verified_eval.py`, and `scripts/score_n500_dev.py`. These published source tests are distinct from the official LiveCodeBench grader below.
+The programming-adapted LLMLingua-2 checkpoint trained with Qwen3.5-9B labels is available through Git LFS. The 500/100 Nemotron split hashes match the original split. The checkpoint and validation results are complete, and the matched Qwen3.5-9B generator pilot is the next experiment. [Checkpoint](models/n500/adapted-compressor-qwen35/) · [Handoff and export instructions](docs/qwen35-compressor-handoff.md)
+
+The earlier short-trace generators were evaluated on 50 and 114 pinned LiveCodeBench problems. The prior adapted compressor reduced capped generations relative to frozen LLMLingua-2, while the accuracy difference was uncertain. [50-problem evaluation](reports/livecodebench-short-trace-50.md) · [114-problem holdout](reports/livecodebench-short-trace-remaining.md)
+
+## Earlier n=500 generator handoff
+
+The generator base for this run was the pinned `Qwen/Qwen2.5-Coder-3B-Instruct` revision below, converted to 4-bit MLX. Four rank-16 LoRA adapters were trained on the same 500 Nemotron training problem IDs for 500 updates and an 8,192-token context. The [ordered 500-train/100-dev ID manifest](manifests/n500-problem-ids.json) lets collaborators recover the original problems from the pinned Nemotron revision without sharing their text or reasoning. It includes IDs, UUIDs, question hashes, and the SHA-256 values of the saved Scholar split files. The initial 100-problem dev split was not uniformly executable with the recovered stdin/stdout tests, so the source-test evaluation uses the first 50 disjoint held-out problems whose original solutions pass every supported case. The selection and scoring code is in `scripts/select_n500_verified_candidates.py`, `scripts/choose_verified_eval.py`, and `scripts/score_n500_dev.py`. These published source tests are distinct from the official LiveCodeBench grader below.
 
 | Generator condition | Training target | Checkpoint in Git |
 | --- | --- | --- |
