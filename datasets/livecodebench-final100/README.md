@@ -2,6 +2,8 @@
 
 This directory fixes one 100-problem test set for every generator comparison. Use the same `question_id` order and the same prompt text for every model.
 
+The [balanced 20-problem subset](../livecodebench-balanced20/README.md) is now placed at the top of both 100-row files: 10 easy, 5 medium, 5 hard, with 10 LeetCode and 10 AtCoder problems. The other 80 retain their previous relative order. `scripts/reorder_livecodebench_balanced20.py` records the deterministic reordering rule.
+
 | File | Purpose |
 | --- | --- |
 | `prompts.jsonl` | 100 prompt-only rows (`question_id`, `question`) for inference. |
@@ -9,7 +11,7 @@ This directory fixes one 100-problem test set for every generator comparison. Us
 | `../../configs/livecodebench-final100.json` | Pinned row IDs, per-row SHA-256 hashes, source revision, grader commit, and selection details. |
 | `../../reports/livecodebench-final100-overlap.json` | Audit against the exact n=500 generator training split. |
 
-After cloning, run `git lfs pull --include="datasets/livecodebench-final100/test.jsonl"` and check that `test.jsonl` is about 67 MB, rather than an LFS pointer. Generate one response per line for each of the 100 IDs. The repository's `scripts/evaluate_livecodebench.py` accepts these files through `--manifest configs/livecodebench-final100.json --dataset datasets/livecodebench-final100/test.jsonl --generations YOUR_GENERATIONS.jsonl --output YOUR_SCORES.jsonl`. The grader requires the [LiveCodeBench implementation](https://github.com/LiveCodeBench/LiveCodeBench) at commit `28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24` on `PYTHONPATH`, plus its dependencies. Do not put test payloads in model prompts.
+After cloning, run `git lfs pull --include="datasets/livecodebench-final100/test.jsonl,datasets/livecodebench-balanced20/test.jsonl"` and check that `test.jsonl` is about 67 MB, rather than an LFS pointer. Generate one response per line for each of the 100 IDs. The repository's `scripts/evaluate_livecodebench.py` accepts these files through `--manifest configs/livecodebench-final100.json --dataset datasets/livecodebench-final100/test.jsonl --generations YOUR_GENERATIONS.jsonl --output YOUR_SCORES.jsonl`. The grader requires the [LiveCodeBench implementation](https://github.com/LiveCodeBench/LiveCodeBench) at commit `28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24` on `PYTHONPATH`, plus its dependencies. Do not put test payloads in model prompts.
 
 Selection uses [LiveCodeBench code_generation_lite](https://huggingface.co/datasets/livecodebench/code_generation_lite) `release_v6/test6.jsonl`, revision `0fe84c3912ea0c4d4a78037083943e8f0c4dd505`. A fixed hash seed (577) selected 50 AtCoder and 50 LeetCode problems, with 14 easy, 18 medium, and 18 hard per platform. The set excludes the previous smoke and integration IDs; all 100 official test payloads decode, totaling 4,023 cases. The exact n=500 training statements yielded no overlap flags under the project's statement/ID/source-URL checks.
 

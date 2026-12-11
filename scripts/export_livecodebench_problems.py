@@ -17,7 +17,8 @@ def main():
     problems = load_problems(args.dataset, manifest["problems"])
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with args.output.open("w", encoding="utf-8") as stream:
-        for key, row in sorted(problems.items()):
+        for key in manifest["problems"]:
+            row = problems[key]
             question = row["question_content"].rstrip()
             if row["starter_code"].strip():
                 question += "\n\nComplete the following Python starter code. Keep its class and method signature.\n\n"
