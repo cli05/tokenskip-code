@@ -4,6 +4,8 @@ CS 577 project by Caleb Li and Advait Bhowmik. We test whether adapting LLMLingu
 
 **Built with Qwen.**
 
+The completed five-condition Qwen3.5-9B, 50-problem source-test comparison is in [reports/qwen35-eval50/README.md](reports/qwen35-eval50/README.md). Its four trained adapters are in [`models/qwen35-n500/`](models/qwen35-n500/) through Git LFS; the public base model is downloaded separately. This experiment uses the same 500 training problem IDs and the Qwen3.5-labeled programming-adapted LLMLingua-2 compressor published in this repository.
+
 ## Current handoff
 
 The programming-adapted LLMLingua-2 checkpoint trained with Qwen3.5-9B labels is available through Git LFS. The 500/100 Nemotron split hashes match the original split. The checkpoint and validation results are complete, and the matched Qwen3.5-9B generator pilot is the next experiment. [Checkpoint](models/n500/adapted-compressor-qwen35/) · [Handoff and export instructions](docs/qwen35-compressor-handoff.md)

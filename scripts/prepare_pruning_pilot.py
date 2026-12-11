@@ -17,8 +17,6 @@ from build_nemotron_pilot import read_jsonl
 from pilot_inference_prompt import no_tags_training_messages
 from select_nemotron_pilot import chat_messages, load_chat_format, formatted_tokens, write_jsonl
 
-CHECKPOINT = "microsoft/llmlingua-2-bert-base-multilingual-cased-meetingbank"
-REVISION = "5f0c82792b7ea14c6484e015b6a072009496b7f2"
 RETENTIONS = (100, 80, 60, 40)
 PIECE = re.compile(r"\S+")
 
@@ -165,7 +163,7 @@ def main():
     write_jsonl(args.out / "valid.jsonl", valid)
     write_jsonl(args.out / "pruning-manifest.jsonl", stats)
     summary = {
-        "checkpoint": CHECKPOINT, "revision": REVISION, "device": scorer.device, "seed": args.seed,
+        "checkpoint": str(args.compressor), "device": scorer.device, "seed": args.seed,
         "prompt_style": "legacy_tagged" if args.legacy_tagged else "no_tags",
         "train": len(train), "dev": len(dev), "counts": dict(Counter(ratios)),
         "max_formatted_train_tokens": max(x["formatted_tokens"] for x in stats),
