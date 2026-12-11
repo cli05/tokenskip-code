@@ -28,7 +28,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model", type=Path, required=True)
     parser.add_argument("--adapter", type=Path)
-    parser.add_argument("--prompt", choices=("code", "ratio100"), default="ratio100")
+    parser.add_argument("--prompt", choices=("code", "ratio40", "ratio60", "ratio80", "ratio100"), default="ratio100")
     parser.add_argument("--dev", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--seed", type=int, default=577)
@@ -58,13 +58,16 @@ def main():
     existing = read(args.out) if args.out.exists() else []
     if [r["question_id"] for r in existing] != [r["question_id"] for r in rows[:len(existing)]]:
         raise ValueError("Resume file has a different problem order")
+    if any(r["prompt"] != args.prompt or r["cap"] != args.cap or r["seed"] != args.seed + i
+           for i, r in enumerate(existing)):
+        raise ValueError("Resume file has different prompt, cap, or seed settings")
     print(f"Resuming {len(existing)}/{len(rows)}", flush=True)
     eos = tokenizer.eos_token_id
     with args.out.open("a", encoding="utf-8") as stream:
         for index, row in enumerate(rows[len(existing):], start=len(existing)):
             rendered = tokenizer.apply_chat_template(
                 code_messages(row["question"]) if args.prompt == "code"
-                else no_tags_messages(row["question"], 100), tokenize=False,
+                else no_tags_messages(row["question"], int(args.prompt.removeprefix("ratio"))), tokenize=False,
                 add_generation_prompt=True, enable_thinking=False,
             )
             prompt = tokenizer(rendered, add_special_tokens=False)["input_ids"]
