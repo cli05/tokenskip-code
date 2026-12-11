@@ -1,0 +1,112 @@
+{
+  "n": 500,
+  "review_methods": {
+    "teacher_review": 493,
+    "direct_reference_code_review": 7
+  },
+  "all_targets": {
+    "original_pruned_tokens": {
+      "mean": 2023.724,
+      "median": 1503.0,
+      "min": 88,
+      "max": 7573
+    },
+    "code_grounded_tokens": {
+      "mean": 157.936,
+      "median": 153.0,
+      "min": 82,
+      "max": 255
+    },
+    "pruned_matched_tokens": {
+      "mean": 157.936,
+      "median": 153.0,
+      "min": 82,
+      "max": 255
+    }
+  },
+  "by_retention": {
+    "40": {
+      "original_pruned_tokens": {
+        "mean": 1204.632,
+        "median": 997,
+        "min": 88,
+        "max": 3120
+      },
+      "code_grounded_tokens": {
+        "mean": 156.296,
+        "median": 152,
+        "min": 82,
+        "max": 250
+      },
+      "pruned_matched_tokens": {
+        "mean": 156.296,
+        "median": 152,
+        "min": 82,
+        "max": 250
+      }
+    },
+    "60": {
+      "original_pruned_tokens": {
+        "mean": 1656.496,
+        "median": 1319,
+        "min": 156,
+        "max": 4717
+      },
+      "code_grounded_tokens": {
+        "mean": 159.048,
+        "median": 151,
+        "min": 93,
+        "max": 255
+      },
+      "pruned_matched_tokens": {
+        "mean": 159.048,
+        "median": 151,
+        "min": 93,
+        "max": 255
+      }
+    },
+    "80": {
+      "original_pruned_tokens": {
+        "mean": 2171.032,
+        "median": 1814,
+        "min": 183,
+        "max": 5969
+      },
+      "code_grounded_tokens": {
+        "mean": 154.648,
+        "median": 150,
+        "min": 82,
+        "max": 254
+      },
+      "pruned_matched_tokens": {
+        "mean": 154.648,
+        "median": 150,
+        "min": 82,
+        "max": 254
+      }
+    },
+    "100": {
+      "original_pruned_tokens": {
+        "mean": 3062.736,
+        "median": 2438,
+        "min": 356,
+        "max": 7573
+      },
+      "code_grounded_tokens": {
+        "mean": 161.752,
+        "median": 158,
+        "min": 95,
+        "max": 254
+      },
+      "pruned_matched_tokens": {
+        "mean": 161.752,
+        "median": 158,
+        "min": 95,
+        "max": 254
+      }
+    }
+  },
+  "exact_length_matches": 500,
+  "max_absolute_length_difference": 0,
+  "total_token_difference": 0
+}
