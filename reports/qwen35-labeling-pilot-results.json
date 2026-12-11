@@ -1,0 +1,1002 @@
+{
+  "metadata": {
+    "models": {
+      "qwen25": {
+        "model": "Qwen/Qwen2.5-Coder-3B-Instruct",
+        "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5"
+      },
+      "qwen35": {
+        "model": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "labels_sha256": {
+      "qwen25": "e5eb932b2b1805bc19b3f7266acb3794639a97286f7932428ab14f433956246c",
+      "qwen35": "cdcf38302e75e53b9b67dc8c0f1ee9ab83910a220f211f5706b156c58c7bcdbe"
+    },
+    "selection": {
+      "source": "Source-tested 61-problem Nemotron training pool, original reasoning",
+      "source_sha256": "3ef040ba97c3e730b04c7881042784acb676e66df6b79bb7769b17cfb07e8c46",
+      "traces_sha256": "2c327339c1934aa6dbe459936c293d41823717d5fea175475a2e857ba9b6c3ca",
+      "selection": "Seed 577, 10 per original reasoning word-count quartile",
+      "questions": [
+        {
+          "question_id": "44a60b67aeacce2842bc2bbbefbfeb61",
+          "difficulty": "0",
+          "length_quartile": 1,
+          "reasoning_words": 186
+        },
+        {
+          "question_id": "7a5fe29aed51e31553d2c0b296ed35fe",
+          "difficulty": "EASY",
+          "length_quartile": 1,
+          "reasoning_words": 567
+        },
+        {
+          "question_id": "f0af2ce0dbc5a716fb47f04eb617f836",
+          "difficulty": "1100",
+          "length_quartile": 1,
+          "reasoning_words": 437
+        },
+        {
+          "question_id": "f965d972e61ed966f3003da43495cb43",
+          "difficulty": "1",
+          "length_quartile": 1,
+          "reasoning_words": 482
+        },
+        {
+          "question_id": "01ab604e72be521a18c068a3526e0add",
+          "difficulty": "EASY",
+          "length_quartile": 1,
+          "reasoning_words": 593
+        },
+        {
+          "question_id": "e9a2480c9eb1e910bc39d65902cf21d8",
+          "difficulty": "0",
+          "length_quartile": 1,
+          "reasoning_words": 423
+        },
+        {
+          "question_id": "358be8ccec237b8cc5fffebfd1a3c1c1",
+          "difficulty": "EASY",
+          "length_quartile": 1,
+          "reasoning_words": 460
+        },
+        {
+          "question_id": "8d6ff57570e23d7bc3dccb8b2659b276",
+          "difficulty": "EASY",
+          "length_quartile": 1,
+          "reasoning_words": 556
+        },
+        {
+          "question_id": "4c2f8c2fa4035167506f0a136dc6bd32",
+          "difficulty": "0",
+          "length_quartile": 1,
+          "reasoning_words": 519
+        },
+        {
+          "question_id": "47dd1ef6dfe95e9993105dcc86282aea",
+          "difficulty": "0",
+          "length_quartile": 1,
+          "reasoning_words": 211
+        },
+        {
+          "question_id": "fd52e18df463da29e06dab4545f6477b",
+          "difficulty": "interview",
+          "length_quartile": 2,
+          "reasoning_words": 600
+        },
+        {
+          "question_id": "34d130df5beef099c9f29e8496561632",
+          "difficulty": "800",
+          "length_quartile": 2,
+          "reasoning_words": 1047
+        },
+        {
+          "question_id": "890f1baab2c82a2dbaa55eff3be702ea",
+          "difficulty": "900",
+          "length_quartile": 2,
+          "reasoning_words": 908
+        },
+        {
+          "question_id": "aaf74ecb1ca17b0d6364fa63bd950f0c",
+          "difficulty": "800",
+          "length_quartile": 2,
+          "reasoning_words": 698
+        },
+        {
+          "question_id": "edd961333ba659db75e728737f752d1b",
+          "difficulty": "1000",
+          "length_quartile": 2,
+          "reasoning_words": 1239
+        },
+        {
+          "question_id": "2b87de0578c3debf279673996735ce0d",
+          "difficulty": "3",
+          "length_quartile": 2,
+          "reasoning_words": 743
+        },
+        {
+          "question_id": "b29cc43407ae24970bcff797e0bb4032",
+          "difficulty": "EASY",
+          "length_quartile": 2,
+          "reasoning_words": 983
+        },
+        {
+          "question_id": "395d9e29937098ad9b4571f7edc75a38",
+          "difficulty": "interview",
+          "length_quartile": 2,
+          "reasoning_words": 1435
+        },
+        {
+          "question_id": "48b2ef9e986c5d8ae10a9aaad4ca8501",
+          "difficulty": "interview",
+          "length_quartile": 2,
+          "reasoning_words": 1067
+        },
+        {
+          "question_id": "77659120f28d67c6469e2f8f8baebdc1",
+          "difficulty": "VERY_HARD",
+          "length_quartile": 2,
+          "reasoning_words": 1241
+        },
+        {
+          "question_id": "157c796aeda11445c8e0a3a8c122e731",
+          "difficulty": "EASY",
+          "length_quartile": 3,
+          "reasoning_words": 1929
+        },
+        {
+          "question_id": "51436a21541bdc2a7522a7ad1b5dc304",
+          "difficulty": "1200",
+          "length_quartile": 3,
+          "reasoning_words": 2994
+        },
+        {
+          "question_id": "897656c04ce2285175cd2978f30e5b39",
+          "difficulty": "EASY",
+          "length_quartile": 3,
+          "reasoning_words": 2239
+        },
+        {
+          "question_id": "b66f185700bb3c9169f6d3841cb4e55a",
+          "difficulty": "interview",
+          "length_quartile": 3,
+          "reasoning_words": 2360
+        },
+        {
+          "question_id": "834ca8c8cc447c2b43a83002b89e20cb",
+          "difficulty": "UNKNOWN_DIFFICULTY",
+          "length_quartile": 3,
+          "reasoning_words": 1929
+        },
+        {
+          "question_id": "a6ddaa553dfc181b7c8bcca5fa045f41",
+          "difficulty": "0",
+          "length_quartile": 3,
+          "reasoning_words": 2057
+        },
+        {
+          "question_id": "babec5a1332ae9e16248c2a52b830442",
+          "difficulty": "2",
+          "length_quartile": 3,
+          "reasoning_words": 1662
+        },
+        {
+          "question_id": "2f21d800e4663c8c1cf0fa538f695944",
+          "difficulty": "EASY",
+          "length_quartile": 3,
+          "reasoning_words": 2559
+        },
+        {
+          "question_id": "1d99832b3220eb9d2ffbe7dcce6eb149",
+          "difficulty": "1100",
+          "length_quartile": 3,
+          "reasoning_words": 2614
+        },
+        {
+          "question_id": "bb96493d1175e9271b3bfa599805d2f6",
+          "difficulty": "1400",
+          "length_quartile": 3,
+          "reasoning_words": 1628
+        },
+        {
+          "question_id": "4a8c22a5c58d949f1561d9753b34f260",
+          "difficulty": "interview",
+          "length_quartile": 4,
+          "reasoning_words": 3293
+        },
+        {
+          "question_id": "35777fba8a538418a230849f052a2827",
+          "difficulty": "800",
+          "length_quartile": 4,
+          "reasoning_words": 5028
+        },
+        {
+          "question_id": "c5bbe5597ef60d4298cf56d291b0c7bf",
+          "difficulty": "EASY",
+          "length_quartile": 4,
+          "reasoning_words": 4197
+        },
+        {
+          "question_id": "3c22ce7c8aeec331b5404f83929a31c7",
+          "difficulty": "900",
+          "length_quartile": 4,
+          "reasoning_words": 3823
+        },
+        {
+          "question_id": "51e4c03a229fc9f7f8e7620087aec94a",
+          "difficulty": "interview",
+          "length_quartile": 4,
+          "reasoning_words": 3416
+        },
+        {
+          "question_id": "19d4a0fdc4b9c536b171050f4a407a0f",
+          "difficulty": "1000",
+          "length_quartile": 4,
+          "reasoning_words": 3740
+        },
+        {
+          "question_id": "ac21e69eb5221f96990d7b7fc2fff489",
+          "difficulty": "1300",
+          "length_quartile": 4,
+          "reasoning_words": 4063
+        },
+        {
+          "question_id": "8f4736247ef1003a8e3b2d126526eb53",
+          "difficulty": "0",
+          "length_quartile": 4,
+          "reasoning_words": 4406
+        },
+        {
+          "question_id": "ef5250012471d9d1e618acef45e47a59",
+          "difficulty": "0",
+          "length_quartile": 4,
+          "reasoning_words": 4845
+        },
+        {
+          "question_id": "3edb180d083148b784327bf05a40cd38",
+          "difficulty": "EASY",
+          "length_quartile": 4,
+          "reasoning_words": 4213
+        }
+      ]
+    },
+    "block_words": 20,
+    "blocks_per_group": 16,
+    "retention_rule": "max(1, round(0.60 * group size))",
+    "precision": "BF16 on Scholar A40",
+    "scholar_jobs": {
+      "stage": 503242,
+      "comparison": 503243
+    },
+    "decoding": "Greedy, thinking disabled, exact-budget constrained index lists for both models",
+    "indexing": "1-based in this report; original model outputs use 0-based group indices."
+  },
+  "label_agreement": {
+    "blocks": 3887,
+    "both_keep": 2325,
+    "both_drop": 1364,
+    "qwen25_only": 99,
+    "qwen35_only": 99,
+    "disagreements": 198,
+    "disagreement_rate": 0.05093902752765629,
+    "keep_jaccard": 0.9215219976218787,
+    "traces": 40,
+    "groups": 262,
+    "identical_groups": 186,
+    "kept_by_each": 2424,
+    "block_retention_each": 0.6236171854900951,
+    "words": {
+      "source": 77390,
+      "qwen25": 48451,
+      "qwen35": 48421
+    },
+    "groups_selecting_exactly_first_k": {
+      "qwen25": 238,
+      "qwen35": 203
+    },
+    "traces_with_disagreement": 32,
+    "by_trace_length_quartile": {
+      "1": {
+        "blocks": 226,
+        "both_keep": 133,
+        "both_drop": 81,
+        "qwen25_only": 6,
+        "qwen35_only": 6,
+        "disagreements": 12,
+        "disagreement_rate": 0.05309734513274336,
+        "keep_jaccard": 0.9172413793103448
+      },
+      "2": {
+        "blocks": 503,
+        "both_keep": 296,
+        "both_drop": 175,
+        "qwen25_only": 16,
+        "qwen35_only": 16,
+        "disagreements": 32,
+        "disagreement_rate": 0.0636182902584493,
+        "keep_jaccard": 0.9024390243902439
+      },
+      "3": {
+        "blocks": 1102,
+        "both_keep": 666,
+        "both_drop": 390,
+        "qwen25_only": 23,
+        "qwen35_only": 23,
+        "disagreements": 46,
+        "disagreement_rate": 0.041742286751361164,
+        "keep_jaccard": 0.9353932584269663
+      },
+      "4": {
+        "blocks": 2056,
+        "both_keep": 1230,
+        "both_drop": 718,
+        "qwen25_only": 54,
+        "qwen35_only": 54,
+        "disagreements": 108,
+        "disagreement_rate": 0.05252918287937743,
+        "keep_jaccard": 0.9192825112107623
+      }
+    }
+  },
+  "by_problem": [
+    {
+      "question_id": "aaf74ecb1ca17b0d6364fa63bd950f0c",
+      "length_quartile": 2,
+      "metrics": {
+        "blocks": 35,
+        "both_keep": 18,
+        "both_drop": 9,
+        "qwen25_only": 4,
+        "qwen35_only": 4,
+        "disagreements": 8,
+        "disagreement_rate": 0.22857142857142856,
+        "keep_jaccard": 0.6923076923076923
+      }
+    },
+    {
+      "question_id": "44a60b67aeacce2842bc2bbbefbfeb61",
+      "length_quartile": 1,
+      "metrics": {
+        "blocks": 10,
+        "both_keep": 5,
+        "both_drop": 3,
+        "qwen25_only": 1,
+        "qwen35_only": 1,
+        "disagreements": 2,
+        "disagreement_rate": 0.2,
+        "keep_jaccard": 0.7142857142857143
+      }
+    },
+    {
+      "question_id": "47dd1ef6dfe95e9993105dcc86282aea",
+      "length_quartile": 1,
+      "metrics": {
+        "blocks": 11,
+        "both_keep": 6,
+        "both_drop": 3,
+        "qwen25_only": 1,
+        "qwen35_only": 1,
+        "disagreements": 2,
+        "disagreement_rate": 0.18181818181818182,
+        "keep_jaccard": 0.75
+      }
+    },
+    {
+      "question_id": "34d130df5beef099c9f29e8496561632",
+      "length_quartile": 2,
+      "metrics": {
+        "blocks": 53,
+        "both_keep": 30,
+        "both_drop": 17,
+        "qwen25_only": 3,
+        "qwen35_only": 3,
+        "disagreements": 6,
+        "disagreement_rate": 0.11320754716981132,
+        "keep_jaccard": 0.8333333333333334
+      }
+    },
+    {
+      "question_id": "77659120f28d67c6469e2f8f8baebdc1",
+      "length_quartile": 2,
+      "metrics": {
+        "blocks": 63,
+        "both_keep": 36,
+        "both_drop": 21,
+        "qwen25_only": 3,
+        "qwen35_only": 3,
+        "disagreements": 6,
+        "disagreement_rate": 0.09523809523809523,
+        "keep_jaccard": 0.8571428571428571
+      }
+    },
+    {
+      "question_id": "f0af2ce0dbc5a716fb47f04eb617f836",
+      "length_quartile": 1,
+      "metrics": {
+        "blocks": 22,
+        "both_keep": 13,
+        "both_drop": 7,
+        "qwen25_only": 1,
+        "qwen35_only": 1,
+        "disagreements": 2,
+        "disagreement_rate": 0.09090909090909091,
+        "keep_jaccard": 0.8666666666666667
+      }
+    },
+    {
+      "question_id": "890f1baab2c82a2dbaa55eff3be702ea",
+      "length_quartile": 2,
+      "metrics": {
+        "blocks": 46,
+        "both_keep": 26,
+        "both_drop": 16,
+        "qwen25_only": 2,
+        "qwen35_only": 2,
+        "disagreements": 4,
+        "disagreement_rate": 0.08695652173913043,
+        "keep_jaccard": 0.8666666666666667
+      }
+    },
+    {
+      "question_id": "51e4c03a229fc9f7f8e7620087aec94a",
+      "length_quartile": 4,
+      "metrics": {
+        "blocks": 171,
+        "both_keep": 100,
+        "both_drop": 57,
+        "qwen25_only": 7,
+        "qwen35_only": 7,
+        "disagreements": 14,
+        "disagreement_rate": 0.08187134502923976,
+        "keep_jaccard": 0.8771929824561403
+      }
+    },
+    {
+      "question_id": "51436a21541bdc2a7522a7ad1b5dc304",
+      "length_quartile": 3,
+      "metrics": {
+        "blocks": 150,
+        "both_keep": 88,
+        "both_drop": 50,
+        "qwen25_only": 6,
+        "qwen35_only": 6,
+        "disagreements": 12,
+        "disagreement_rate": 0.08,
+        "keep_jaccard": 0.88
+      }
+    },
+    {
+      "question_id": "f965d972e61ed966f3003da43495cb43",
+      "length_quartile": 1,
+      "metrics": {
+        "blocks": 25,
+        "both_keep": 14,
+        "both_drop": 9,
+        "qwen25_only": 1,
+        "qwen35_only": 1,
+        "disagreements": 2,
+        "disagreement_rate": 0.08,
+        "keep_jaccard": 0.875
+      }
+    },
+    {
+      "question_id": "ac21e69eb5221f96990d7b7fc2fff489",
+      "length_quartile": 4,
+      "metrics": {
+        "blocks": 204,
+        "both_keep": 119,
+        "both_drop": 69,
+        "qwen25_only": 8,
+        "qwen35_only": 8,
+        "disagreements": 16,
+        "disagreement_rate": 0.0784313725490196,
+        "keep_jaccard": 0.8814814814814815
+      }
+    },
+    {
+      "question_id": "4c2f8c2fa4035167506f0a136dc6bd32",
+      "length_quartile": 1,
+      "metrics": {
+        "blocks": 26,
+        "both_keep": 15,
+        "both_drop": 9,
+        "qwen25_only": 1,
+        "qwen35_only": 1,
+        "disagreements": 2,
+        "disagreement_rate": 0.07692307692307693,
+        "keep_jaccard": 0.8823529411764706
+      }
+    },
+    {
+      "question_id": "c5bbe5597ef60d4298cf56d291b0c7bf",
+      "length_quartile": 4,
+      "metrics": {
+        "blocks": 210,
+        "both_keep": 123,
+        "both_drop": 71,
+        "qwen25_only": 8,
+        "qwen35_only": 8,
+        "disagreements": 16,
+        "disagreement_rate": 0.0761904761904762,
+        "keep_jaccard": 0.8848920863309353
+      }
+    },
+    {
+      "question_id": "48b2ef9e986c5d8ae10a9aaad4ca8501",
+      "length_quartile": 2,
+      "metrics": {
+        "blocks": 54,
+        "both_keep": 32,
+        "both_drop": 18,
+        "qwen25_only": 2,
+        "qwen35_only": 2,
+        "disagreements": 4,
+        "disagreement_rate": 0.07407407407407407,
+        "keep_jaccard": 0.8888888888888888
+      }
+    },
+    {
+      "question_id": "4a8c22a5c58d949f1561d9753b34f260",
+      "length_quartile": 4,
+      "metrics": {
+        "blocks": 165,
+        "both_keep": 97,
+        "both_drop": 56,
+        "qwen25_only": 6,
+        "qwen35_only": 6,
+        "disagreements": 12,
+        "disagreement_rate": 0.07272727272727272,
+        "keep_jaccard": 0.8899082568807339
+      }
+    },
+    {
+      "question_id": "7a5fe29aed51e31553d2c0b296ed35fe",
+      "length_quartile": 1,
+      "metrics": {
+        "blocks": 29,
+        "both_keep": 17,
+        "both_drop": 10,
+        "qwen25_only": 1,
+        "qwen35_only": 1,
+        "disagreements": 2,
+        "disagreement_rate": 0.06896551724137931,
+        "keep_jaccard": 0.8947368421052632
+      }
+    },
+    {
+      "question_id": "b66f185700bb3c9169f6d3841cb4e55a",
+      "length_quartile": 3,
+      "metrics": {
+        "blocks": 118,
+        "both_keep": 70,
+        "both_drop": 40,
+        "qwen25_only": 4,
+        "qwen35_only": 4,
+        "disagreements": 8,
+        "disagreement_rate": 0.06779661016949153,
+        "keep_jaccard": 0.8974358974358975
+      }
+    },
+    {
+      "question_id": "fd52e18df463da29e06dab4545f6477b",
+      "length_quartile": 2,
+      "metrics": {
+        "blocks": 30,
+        "both_keep": 17,
+        "both_drop": 11,
+        "qwen25_only": 1,
+        "qwen35_only": 1,
+        "disagreements": 2,
+        "disagreement_rate": 0.06666666666666667,
+        "keep_jaccard": 0.8947368421052632
+      }
+    },
+    {
+      "question_id": "3edb180d083148b784327bf05a40cd38",
+      "length_quartile": 4,
+      "metrics": {
+        "blocks": 211,
+        "both_keep": 126,
+        "both_drop": 73,
+        "qwen25_only": 6,
+        "qwen35_only": 6,
+        "disagreements": 12,
+        "disagreement_rate": 0.05687203791469194,
+        "keep_jaccard": 0.9130434782608695
+      }
+    },
+    {
+      "question_id": "897656c04ce2285175cd2978f30e5b39",
+      "length_quartile": 3,
+      "metrics": {
+        "blocks": 112,
+        "both_keep": 67,
+        "both_drop": 39,
+        "qwen25_only": 3,
+        "qwen35_only": 3,
+        "disagreements": 6,
+        "disagreement_rate": 0.05357142857142857,
+        "keep_jaccard": 0.9178082191780822
+      }
+    },
+    {
+      "question_id": "19d4a0fdc4b9c536b171050f4a407a0f",
+      "length_quartile": 4,
+      "metrics": {
+        "blocks": 187,
+        "both_keep": 112,
+        "both_drop": 65,
+        "qwen25_only": 5,
+        "qwen35_only": 5,
+        "disagreements": 10,
+        "disagreement_rate": 0.053475935828877004,
+        "keep_jaccard": 0.9180327868852459
+      }
+    },
+    {
+      "question_id": "1d99832b3220eb9d2ffbe7dcce6eb149",
+      "length_quartile": 3,
+      "metrics": {
+        "blocks": 131,
+        "both_keep": 79,
+        "both_drop": 46,
+        "qwen25_only": 3,
+        "qwen35_only": 3,
+        "disagreements": 6,
+        "disagreement_rate": 0.04580152671755725,
+        "keep_jaccard": 0.9294117647058824
+      }
+    },
+    {
+      "question_id": "8f4736247ef1003a8e3b2d126526eb53",
+      "length_quartile": 4,
+      "metrics": {
+        "blocks": 221,
+        "both_keep": 133,
+        "both_drop": 78,
+        "qwen25_only": 5,
+        "qwen35_only": 5,
+        "disagreements": 10,
+        "disagreement_rate": 0.04524886877828054,
+        "keep_jaccard": 0.9300699300699301
+      }
+    },
+    {
+      "question_id": "157c796aeda11445c8e0a3a8c122e731",
+      "length_quartile": 3,
+      "metrics": {
+        "blocks": 97,
+        "both_keep": 59,
+        "both_drop": 34,
+        "qwen25_only": 2,
+        "qwen35_only": 2,
+        "disagreements": 4,
+        "disagreement_rate": 0.041237113402061855,
+        "keep_jaccard": 0.9365079365079365
+      }
+    },
+    {
+      "question_id": "ef5250012471d9d1e618acef45e47a59",
+      "length_quartile": 4,
+      "metrics": {
+        "blocks": 243,
+        "both_keep": 147,
+        "both_drop": 86,
+        "qwen25_only": 5,
+        "qwen35_only": 5,
+        "disagreements": 10,
+        "disagreement_rate": 0.0411522633744856,
+        "keep_jaccard": 0.9363057324840764
+      }
+    },
+    {
+      "question_id": "a6ddaa553dfc181b7c8bcca5fa045f41",
+      "length_quartile": 3,
+      "metrics": {
+        "blocks": 103,
+        "both_keep": 62,
+        "both_drop": 37,
+        "qwen25_only": 2,
+        "qwen35_only": 2,
+        "disagreements": 4,
+        "disagreement_rate": 0.038834951456310676,
+        "keep_jaccard": 0.9393939393939394
+      }
+    },
+    {
+      "question_id": "395d9e29937098ad9b4571f7edc75a38",
+      "length_quartile": 2,
+      "metrics": {
+        "blocks": 72,
+        "both_keep": 44,
+        "both_drop": 26,
+        "qwen25_only": 1,
+        "qwen35_only": 1,
+        "disagreements": 2,
+        "disagreement_rate": 0.027777777777777776,
+        "keep_jaccard": 0.9565217391304348
+      }
+    },
+    {
+      "question_id": "bb96493d1175e9271b3bfa599805d2f6",
+      "length_quartile": 3,
+      "metrics": {
+        "blocks": 82,
+        "both_keep": 50,
+        "both_drop": 30,
+        "qwen25_only": 1,
+        "qwen35_only": 1,
+        "disagreements": 2,
+        "disagreement_rate": 0.024390243902439025,
+        "keep_jaccard": 0.9615384615384616
+      }
+    },
+    {
+      "question_id": "35777fba8a538418a230849f052a2827",
+      "length_quartile": 4,
+      "metrics": {
+        "blocks": 252,
+        "both_keep": 154,
+        "both_drop": 92,
+        "qwen25_only": 3,
+        "qwen35_only": 3,
+        "disagreements": 6,
+        "disagreement_rate": 0.023809523809523808,
+        "keep_jaccard": 0.9625
+      }
+    },
+    {
+      "question_id": "834ca8c8cc447c2b43a83002b89e20cb",
+      "length_quartile": 3,
+      "metrics": {
+        "blocks": 97,
+        "both_keep": 60,
+        "both_drop": 35,
+        "qwen25_only": 1,
+        "qwen35_only": 1,
+        "disagreements": 2,
+        "disagreement_rate": 0.020618556701030927,
+        "keep_jaccard": 0.967741935483871
+      }
+    },
+    {
+      "question_id": "2f21d800e4663c8c1cf0fa538f695944",
+      "length_quartile": 3,
+      "metrics": {
+        "blocks": 128,
+        "both_keep": 79,
+        "both_drop": 47,
+        "qwen25_only": 1,
+        "qwen35_only": 1,
+        "disagreements": 2,
+        "disagreement_rate": 0.015625,
+        "keep_jaccard": 0.9753086419753086
+      }
+    },
+    {
+      "question_id": "3c22ce7c8aeec331b5404f83929a31c7",
+      "length_quartile": 4,
+      "metrics": {
+        "blocks": 192,
+        "both_keep": 119,
+        "both_drop": 71,
+        "qwen25_only": 1,
+        "qwen35_only": 1,
+        "disagreements": 2,
+        "disagreement_rate": 0.010416666666666666,
+        "keep_jaccard": 0.9834710743801653
+      }
+    },
+    {
+      "question_id": "01ab604e72be521a18c068a3526e0add",
+      "length_quartile": 1,
+      "metrics": {
+        "blocks": 30,
+        "both_keep": 18,
+        "both_drop": 12,
+        "qwen25_only": 0,
+        "qwen35_only": 0,
+        "disagreements": 0,
+        "disagreement_rate": 0.0,
+        "keep_jaccard": 1.0
+      }
+    },
+    {
+      "question_id": "2b87de0578c3debf279673996735ce0d",
+      "length_quartile": 2,
+      "metrics": {
+        "blocks": 38,
+        "both_keep": 24,
+        "both_drop": 14,
+        "qwen25_only": 0,
+        "qwen35_only": 0,
+        "disagreements": 0,
+        "disagreement_rate": 0.0,
+        "keep_jaccard": 1.0
+      }
+    },
+    {
+      "question_id": "358be8ccec237b8cc5fffebfd1a3c1c1",
+      "length_quartile": 1,
+      "metrics": {
+        "blocks": 23,
+        "both_keep": 14,
+        "both_drop": 9,
+        "qwen25_only": 0,
+        "qwen35_only": 0,
+        "disagreements": 0,
+        "disagreement_rate": 0.0,
+        "keep_jaccard": 1.0
+      }
+    },
+    {
+      "question_id": "8d6ff57570e23d7bc3dccb8b2659b276",
+      "length_quartile": 1,
+      "metrics": {
+        "blocks": 28,
+        "both_keep": 17,
+        "both_drop": 11,
+        "qwen25_only": 0,
+        "qwen35_only": 0,
+        "disagreements": 0,
+        "disagreement_rate": 0.0,
+        "keep_jaccard": 1.0
+      }
+    },
+    {
+      "question_id": "b29cc43407ae24970bcff797e0bb4032",
+      "length_quartile": 2,
+      "metrics": {
+        "blocks": 50,
+        "both_keep": 31,
+        "both_drop": 19,
+        "qwen25_only": 0,
+        "qwen35_only": 0,
+        "disagreements": 0,
+        "disagreement_rate": 0.0,
+        "keep_jaccard": 1.0
+      }
+    },
+    {
+      "question_id": "babec5a1332ae9e16248c2a52b830442",
+      "length_quartile": 3,
+      "metrics": {
+        "blocks": 84,
+        "both_keep": 52,
+        "both_drop": 32,
+        "qwen25_only": 0,
+        "qwen35_only": 0,
+        "disagreements": 0,
+        "disagreement_rate": 0.0,
+        "keep_jaccard": 1.0
+      }
+    },
+    {
+      "question_id": "e9a2480c9eb1e910bc39d65902cf21d8",
+      "length_quartile": 1,
+      "metrics": {
+        "blocks": 22,
+        "both_keep": 14,
+        "both_drop": 8,
+        "qwen25_only": 0,
+        "qwen35_only": 0,
+        "disagreements": 0,
+        "disagreement_rate": 0.0,
+        "keep_jaccard": 1.0
+      }
+    },
+    {
+      "question_id": "edd961333ba659db75e728737f752d1b",
+      "length_quartile": 2,
+      "metrics": {
+        "blocks": 62,
+        "both_keep": 38,
+        "both_drop": 24,
+        "qwen25_only": 0,
+        "qwen35_only": 0,
+        "disagreements": 0,
+        "disagreement_rate": 0.0,
+        "keep_jaccard": 1.0
+      }
+    }
+  ],
+  "review": {
+    "rubric": "Unit: one anonymous 20-word disagreement block, scored with the problem and reference Python.\n2 = important. Correct, concrete algorithm, formula, invariant, implementation step, or boundary condition that materially explains the reference solution.\n1 = supporting. Helpful example, partial reasoning, complexity discussion without decisive implications, or routine implementation detail.\n0 = low value. Formatting or boilerplate, generic restatement, discarded exploration, or an incorrect claim.\nX = materially incorrect for the problem or contradicts the reference logic; scored 0. X is kept distinct to count incorrect blocks.\nJudge the semantic contribution of the visible block. A correct key fact can be important even if repeated elsewhere. This measures importance among exclusive selections, not newly covered ideas after deduplication.\nPrimary analysis: 174 model-hidden blocks, cluster comparisons by 25 traces. Previously exposed selections scored separately, then included only in a sensitivity tally.\n",
+    "blind_ratings_sha256": "01237f68962c369cd2980f409b1ec08df6836a081d7952694e954a90ccdb38ef",
+    "blind": {
+      "models": {
+        "qwen25": {
+          "blocks": 87,
+          "important": 20,
+          "supporting": 36,
+          "low_value": 31,
+          "incorrect": 0,
+          "points": 76
+        },
+        "qwen35": {
+          "blocks": 87,
+          "important": 43,
+          "supporting": 24,
+          "low_value": 19,
+          "incorrect": 1,
+          "points": 110
+        }
+      },
+      "traces": 25,
+      "important_delta_qwen35": 23,
+      "important_share_delta_qwen35": 0.26436781609195403,
+      "cluster_bootstrap_95_interval": [
+        0.14285714285714285,
+        0.38738738738738737
+      ],
+      "trace_sign_flip_p": 0.00250244140625,
+      "traces_qwen35_more": 13,
+      "traces_qwen25_more": 2,
+      "traces_tied": 10
+    },
+    "previously_exposed": {
+      "models": {
+        "qwen25": {
+          "blocks": 12,
+          "important": 6,
+          "supporting": 3,
+          "low_value": 3,
+          "incorrect": 0,
+          "points": 15
+        },
+        "qwen35": {
+          "blocks": 12,
+          "important": 6,
+          "supporting": 5,
+          "low_value": 1,
+          "incorrect": 0,
+          "points": 17
+        }
+      },
+      "traces": 7,
+      "important_delta_qwen35": 0,
+      "important_share_delta_qwen35": 0.0,
+      "cluster_bootstrap_95_interval": [
+        -0.3125,
+        0.42857142857142855
+      ],
+      "trace_sign_flip_p": 1.0,
+      "traces_qwen35_more": 2,
+      "traces_qwen25_more": 2,
+      "traces_tied": 3
+    },
+    "all_blocks": {
+      "models": {
+        "qwen25": {
+          "blocks": 99,
+          "important": 26,
+          "supporting": 39,
+          "low_value": 34,
+          "incorrect": 0,
+          "points": 91
+        },
+        "qwen35": {
+          "blocks": 99,
+          "important": 49,
+          "supporting": 29,
+          "low_value": 20,
+          "incorrect": 1,
+          "points": 127
+        }
+      },
+      "traces": 32,
+      "important_delta_qwen35": 23,
+      "important_share_delta_qwen35": 0.23232323232323232,
+      "cluster_bootstrap_95_interval": [
+        0.10666666666666667,
+        0.35
+      ],
+      "trace_sign_flip_p": 0.004314422607421875,
+      "traces_qwen35_more": 15,
+      "traces_qwen25_more": 4,
+      "traces_tied": 13
+    }
+  }
+}

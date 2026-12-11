@@ -13,7 +13,7 @@
 set -euo pipefail
 
 if [[ $# -lt 5 || $# -gt 10 ]]; then
-  echo "Usage: sbatch jobs/scholar_generate_qwen.sbatch DATA.jsonl MODEL_DIR ADAPTER_DIR|none code|ratio60|ratio100|codefirst OUTPUT.jsonl [CAP] [TEMPERATURE] [TOP_P] [TOP_K] [SEED]" >&2
+  echo "Usage: sbatch jobs/scholar_generate_qwen.sbatch DATA.jsonl MODEL_DIR ADAPTER_DIR|none PROMPT OUTPUT.jsonl [CAP] [TEMPERATURE] [TOP_P] [TOP_K] [SEED]" >&2
   exit 2
 fi
 data="$1"

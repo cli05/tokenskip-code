@@ -9,7 +9,7 @@ import json
 from pathlib import Path
 import time
 
-from pilot_inference_prompt import no_tags_messages
+from pilot_inference_prompt import explain_verified_code_messages, no_tags_messages, short_trace_messages
 
 
 def read_jsonl(path):
@@ -33,6 +33,20 @@ def code_first_messages(row):
             + row["question"]
         ),
     }]
+
+
+def prompt_messages(row, prompt):
+    if prompt == "code":
+        return code_messages(row)
+    if prompt == "codefirst":
+        return code_first_messages(row)
+    if prompt == "explain-verified-code":
+        return explain_verified_code_messages(row["question"], row["code"])
+    if prompt == "short-trace":
+        return short_trace_messages(row["question"])
+    if prompt.startswith("short-ratio"):
+        return short_trace_messages(row["question"], int(prompt.removeprefix("short-ratio")))
+    return no_tags_messages(row["question"], int(prompt.removeprefix("ratio")))
 
 
 def timed_generate_batch(model, tokenizer, prompts, limits, batch_size, temperature,
@@ -80,7 +94,10 @@ def main():
     parser.add_argument("--dev", type=Path, required=True)
     parser.add_argument("--model", type=Path, required=True)
     parser.add_argument("--adapter", type=Path)
-    parser.add_argument("--prompt", choices=("code", "ratio60", "ratio100", "codefirst"), required=True)
+    parser.add_argument("--prompt", required=True, choices=(
+        "code", "ratio60", "ratio100", "codefirst", "short-trace",
+        "short-ratio60", "short-ratio100", "explain-verified-code",
+    ))
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--cap", type=int, default=4096)
     parser.add_argument("--batch-size", type=int, default=8)
@@ -106,6 +123,10 @@ def main():
         raise ValueError("Expected nonempty data with unique question_id values")
     if any(not isinstance(row.get("question"), str) for row in rows):
         raise ValueError("Every row needs a question string")
+    if args.prompt == "explain-verified-code" and any(
+        not isinstance(row.get("code"), str) or not row["code"].strip() for row in rows
+    ):
+        raise ValueError("Explanation prompts require verified Python in the code field")
     model, tokenizer = load(str(args.model), adapter_path=str(args.adapter) if args.adapter else None)
     model.eval()
     args.out.parent.mkdir(parents=True, exist_ok=True)
@@ -126,12 +147,7 @@ def main():
     with args.out.open("a", encoding="utf-8") as stream:
         for start in range(len(existing), len(rows), args.batch_size):
             batch = rows[start : start + args.batch_size]
-            messages = [
-                code_messages(row) if args.prompt == "code"
-                else code_first_messages(row) if args.prompt == "codefirst"
-                else no_tags_messages(row["question"], int(args.prompt.removeprefix("ratio")))
-                for row in batch
-            ]
+            messages = [prompt_messages(row, args.prompt) for row in batch]
             prompts = [
                 tokenizer.apply_chat_template(
                     m, tokenize=True, add_generation_prompt=True,
