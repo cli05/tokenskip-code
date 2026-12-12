@@ -13,7 +13,7 @@ The frozen 60% condition had the highest pass@1 and the lowest mean token count 
 
 ## Evaluation setup
 
-- **Model.** The pinned Qwen3.5-9B base at revision `c202236235762e1c871ad0ccb60c8ee5ba337b9a`, loaded in 4-bit NF4 with bfloat16 compute, plus the published [generic and adapted-qwen35 adapters](../../../adapters/qwen35-n500/).
+- **Model.** The pinned Qwen3.5-9B base at revision `c202236235762e1c871ad0ccb60c8ee5ba337b9a`, loaded in 4-bit NF4 with bfloat16 compute, plus the published [generic and adapted-qwen35 adapters](../../../adapters/qwen3.5-9b/).
 - **Generation.** One response per problem using the shared reasoning-and-code prompt, thinking disabled, temperature 0.7, top-p 0.8, top-k 20, seeds 577–596 in the pinned order, and a 4,096-new-token cap. Mean total tokens include the input prompt and generated answer.
 - **Scoring.** The [project scorer](../../scripts/evaluate_livecodebench.py) uses the official LiveCodeBench implementation pinned at commit `28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24`, with the official test payloads and a six-second per-test timeout. It scores the first complete Python block or eligible bare Python. All 20 problems count toward pass@1.
 

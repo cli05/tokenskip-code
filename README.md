@@ -4,11 +4,11 @@ CS 577 project by Caleb Li and Advait Bhowmik. We test whether adapting LLMLingu
 
 **Built with Qwen.**
 
-The completed five-condition Qwen3.5-9B, 50-problem source-test comparison is in [testing/results/qwen35-eval50/README.md](testing/results/qwen35-eval50/README.md). Its four trained adapters are in [`adapters/qwen35-n500/`](adapters/qwen35-n500/) through Git LFS; the public base model is downloaded separately. This experiment uses the same 500 training problem IDs and the Qwen3.5-labeled programming-adapted LLMLingua-2 compressor published in this repository.
+The completed five-condition Qwen3.5-9B, 50-problem source-test comparison is in [testing/results/qwen35-eval50/README.md](testing/results/qwen35-eval50/README.md). Its four trained adapters are in [`adapters/qwen3.5-9b/`](adapters/qwen3.5-9b/) through Git LFS; the public base model is downloaded separately. This experiment uses the same 500 training problem IDs and the Qwen3.5-labeled programming-adapted LLMLingua-2 compressor published in this repository.
 
 The [matched-budget comparison](testing/results/qwen35-matched-budget/) trains Qwen3.5-9B on code-grounded explanations and on adapted LLMLingua-2 traces of exactly the same per-problem length. It records the 50-problem source-test scores, token usage, and both trained adapters.
 
-The balanced-20 pilot results have two separate evaluation setups: the [256-token plan comparison](testing/results/livecodebench-balanced20-256-plan/) covers adapted, full-reasoning, and released-LLMLingua generators; the [matched-budget comparison](testing/results/livecodebench-balanced20-matched-budget/) covers code-grounded and pruned-matched generators under the 60% prompt. The [compressor validation results](adapters/validation/) and [checkpoint training summary](adapters/n500/adapted-compressor-qwen35/training-summary.json) are published separately.
+The balanced-20 pilot results have two separate evaluation setups: the [256-token plan comparison](testing/results/livecodebench-balanced20-256-plan/) covers adapted, full-reasoning, and released-LLMLingua generators; the [matched-budget comparison](testing/results/livecodebench-balanced20-matched-budget/) covers code-grounded and pruned-matched generators under the 60% prompt. The [compressor validation results](adapters/validation/) and [checkpoint training summary](adapters/compressors/adapted-compressor-qwen35/training-summary.json) are published separately.
 
 ## Repository layout
 
@@ -20,7 +20,7 @@ Run commands from the repository root. `setup.sh` creates the CUDA Python enviro
 
 ## Current handoff
 
-The programming-adapted LLMLingua-2 checkpoint trained with Qwen3.5-9B labels is available through Git LFS. The 500/100 Nemotron split hashes match the original split. The checkpoint and validation results are complete, and the published Qwen3.5-9B experiments use this compressor. [Checkpoint](adapters/n500/adapted-compressor-qwen35/) · [Handoff and export instructions](docs/qwen35-compressor-handoff.md)
+The programming-adapted LLMLingua-2 checkpoint trained with Qwen3.5-9B labels is available through Git LFS. The 500/100 Nemotron split hashes match the original split. The checkpoint and validation results are complete, and the published Qwen3.5-9B experiments use this compressor. [Checkpoint](adapters/compressors/adapted-compressor-qwen35/) · [Handoff and export instructions](docs/qwen35-compressor-handoff.md)
 
 The earlier short-trace generators were evaluated on 50 and 114 pinned LiveCodeBench problems. The prior adapted compressor reduced capped generations relative to frozen LLMLingua-2, while the accuracy difference was uncertain. [50-problem evaluation](testing/results/livecodebench-short-trace-50.md) · [114-problem holdout](testing/results/livecodebench-short-trace-remaining.md)
 
@@ -31,12 +31,12 @@ The generator base for this run was the pinned `Qwen/Qwen2.5-Coder-3B-Instruct` 
 | Generator condition | Training target | Checkpoint in Git |
 | --- | --- | --- |
 | `base` | No fine-tuning | Download and convert pinned public Qwen weights |
-| `code` | Final Python code only | `adapters/n500/code/` |
-| `full` | Original Nemotron reasoning, then final code | `adapters/n500/full/` |
-| `generic` | Reasoning pruned by frozen LLMLingua-2, then final code | `adapters/n500/generic/` |
-| `adapted` | Reasoning pruned by the programming-adapted LLMLingua-2, then final code | `adapters/n500/adapted/` |
+| `code` | Final Python code only | `adapters/qwen2.5-coder-3b/code/` |
+| `full` | Original Nemotron reasoning, then final code | `adapters/qwen2.5-coder-3b/full/` |
+| `generic` | Reasoning pruned by frozen LLMLingua-2, then final code | `adapters/qwen2.5-coder-3b/generic/` |
+| `adapted` | Reasoning pruned by the programming-adapted LLMLingua-2, then final code | `adapters/qwen2.5-coder-3b/adapted/` |
 
-The `generic` and `adapted` training sets each assign 125 problems to each requested reasoning retention of 40%, 60%, 80%, and 100%; the final code is always retained. The adapted compressor was fine-tuned for two epochs using keep/drop labels from the same Qwen2.5-Coder-3B-Instruct model as a provisional teacher. Its checkpoint is `adapters/n500/adapted-compressor/` and its 677 MB weight file uses Git LFS (`git lfs pull` after cloning). The 4-bit Qwen base, raw Nemotron traces, training/development JSONL, source tests, and generation streams are not stored in Git. The training recipe is in `training/jobs/n500/` and `testing/jobs/n500/` and the original Scholar outputs are under `/scratch/scholar/bhowmik1/tokenskip-n500` for accounts with access.
+The `generic` and `adapted` training sets each assign 125 problems to each requested reasoning retention of 40%, 60%, 80%, and 100%; the final code is always retained. The adapted compressor was fine-tuned for two epochs using keep/drop labels from the same Qwen2.5-Coder-3B-Instruct model as a provisional teacher. Its checkpoint is `adapters/compressors/adapted-compressor/` and its 677 MB weight file uses Git LFS (`git lfs pull` after cloning). The 4-bit Qwen base, raw Nemotron traces, training/development JSONL, source tests, and generation streams are not stored in Git. The training recipe is in `training/jobs/n500/` and `testing/jobs/n500/` and the original Scholar outputs are under `/scratch/scholar/bhowmik1/tokenskip-n500` for accounts with access.
 
 To run any saved generator on a new JSONL dataset, start with [the Scholar generator guide](docs/n500-scholar-generator.md). It covers the input schema, model and adapter paths, runtime, prompts, decoding settings, and output fields. For source-test scoring, use `testing/scripts/score_n500_dev.py` with its `--dev`, `--tests`, `--verification`, `--generation`, `--image`, and `--out` arguments. The source-test harness accepts supported stdin/stdout suites; function-call and custom-checker problems require the LiveCodeBench workflow. The [pinned eight-problem LiveCodeBench integration slice](testing/configs/livecodebench-n500-pilot.json) can be exported with `testing/scripts/export_livecodebench_problems.py`; run `testing/scripts/audit_livecodebench_overlap.py` against the exact n=500 training JSONL before treating that slice as held out. Use `testing/scripts/score_livecodebench_docker.sh` for isolated official grading.
 

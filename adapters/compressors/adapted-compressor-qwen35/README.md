@@ -5,8 +5,8 @@ This binary token classifier starts from the released multilingual BERT LLMLingu
 From the repository root, fetch and verify the Git LFS weights:
 
 ```bash
-git lfs pull --include="adapters/n500/adapted-compressor-qwen35/model.safetensors" --exclude=""
-(cd adapters/n500/adapted-compressor-qwen35 && sha256sum -c SHA256SUMS)
+git lfs pull --include="adapters/compressors/adapted-compressor-qwen35/model.safetensors" --exclude=""
+(cd adapters/compressors/adapted-compressor-qwen35 && sha256sum -c SHA256SUMS)
 ```
 
 Load this directory with `AutoTokenizer` and `AutoModelForTokenClassification`, or pass it as `--compressor` to the project’s pruning scripts. The class-1 probability is the keep score. The checkpoint weights have SHA-256 `6a22f74f6096c7696b0b82edb7dc7bf82e052886cab17a7def4f83ef343e5c6c`.

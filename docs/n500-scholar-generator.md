@@ -1,6 +1,6 @@
 # Run a saved Qwen generator on another dataset (Scholar)
 
-The n=500 pilot trained four LoRA adapters (`code`, `full`, `generic`, `adapted`) against the same 4-bit Qwen2.5-Coder-3B-Instruct base. `base` uses the base checkpoint without an adapter. The **four final adapters are in `adapters/n500/` in Git**, approximately 6.3 MB each. The 1.7 GB 4-bit base checkpoint is not in Git. Obtain the pinned public Qwen checkpoint and convert it using the command in the repository README, or use an existing copy of the same 4-bit base on Scholar. The training and preparation source is under `training/` and `testing/`.
+The n=500 pilot trained four LoRA adapters (`code`, `full`, `generic`, `adapted`) against the same 4-bit Qwen2.5-Coder-3B-Instruct base. `base` uses the base checkpoint without an adapter. The **four final adapters are in `adapters/qwen2.5-coder-3b/` in Git**, approximately 6.3 MB each. The 1.7 GB 4-bit base checkpoint is not in Git. Obtain the pinned public Qwen checkpoint and convert it using the command in the repository README, or use an existing copy of the same 4-bit base on Scholar. The training and preparation source is under `training/` and `testing/`.
 
 Create one JSONL row per programming problem. Each row needs a unique `question_id` and a `question` string; additional fields are ignored. For example:
 
@@ -14,12 +14,12 @@ On Scholar, clone this repository and submit from its root:
 sbatch training/jobs/scholar_generate_qwen.sbatch \
   /scratch/scholar/$USER/my-eval/problems.jsonl \
   /scratch/scholar/$USER/models/qwen-mlx-4bit \
-  "$PWD/adapters/n500/code" \
+  "$PWD/adapters/qwen2.5-coder-3b/code" \
   code \
   /scratch/scholar/$USER/my-eval/code-generations.jsonl
 ```
 
-For the base model, use `none` in the adapter position. For reasoning adapters, use `"$PWD/adapters/n500/full"`, `"$PWD/adapters/n500/generic"`, or `"$PWD/adapters/n500/adapted"`. The prompt position accepts `code` (shared code-only prompt), `ratio60`, `ratio100`, or `codefirst`. The last mode asks for code before any explanation and stops at the closing code fence; it is an output-recovery experiment, not a reasoning-retention condition.
+For the base model, use `none` in the adapter position. For reasoning adapters, use `"$PWD/adapters/qwen2.5-coder-3b/full"`, `"$PWD/adapters/qwen2.5-coder-3b/generic"`, or `"$PWD/adapters/qwen2.5-coder-3b/adapted"`. The prompt position accepts `code` (shared code-only prompt), `ratio60`, `ratio100`, or `codefirst`. The last mode asks for code before any explanation and stops at the closing code fence; it is an output-recovery experiment, not a reasoning-retention condition.
 
 After the output path, optional arguments are `[CAP] [TEMPERATURE] [TOP_P] [TOP_K] [SEED]`. Defaults are `4096 0 0 0 577`, which gives greedy decoding. A seeded sampling example is:
 
@@ -27,7 +27,7 @@ After the output path, optional arguments are `[CAP] [TEMPERATURE] [TOP_P] [TOP_
 sbatch training/jobs/scholar_generate_qwen.sbatch \
   /scratch/scholar/$USER/my-eval/problems.jsonl \
   /scratch/scholar/$USER/models/qwen-mlx-4bit \
-  "$PWD/adapters/n500/generic" ratio100 \
+  "$PWD/adapters/qwen2.5-coder-3b/generic" ratio100 \
   /scratch/scholar/$USER/my-eval/generic-ratio100-sampled.jsonl \
   4096 0.7 0.8 20 577
 ```
