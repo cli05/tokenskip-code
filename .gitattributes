@@ -1,5 +1,5 @@
-models/n500/adapted-compressor/model.safetensors filter=lfs diff=lfs merge=lfs -text
-models/n500/adapted-compressor-qwen35/model.safetensors filter=lfs diff=lfs merge=lfs -text
-models/qwen35-n500/*/adapter_model.safetensors filter=lfs diff=lfs merge=lfs -text
-datasets/livecodebench-final100/test.jsonl filter=lfs diff=lfs merge=lfs -text
-datasets/livecodebench-balanced20/test.jsonl filter=lfs diff=lfs merge=lfs -text
+adapters/n500/adapted-compressor/model.safetensors filter=lfs diff=lfs merge=lfs -text
+adapters/n500/adapted-compressor-qwen35/model.safetensors filter=lfs diff=lfs merge=lfs -text
+adapters/qwen35-n500/*/adapter_model.safetensors filter=lfs diff=lfs merge=lfs -text
+testing/datasets/livecodebench-final100/test.jsonl filter=lfs diff=lfs merge=lfs -text
+testing/datasets/livecodebench-balanced20/test.jsonl filter=lfs diff=lfs merge=lfs -text

@@ -8,11 +8,11 @@ Caleb Li and Advait Bhowmik · December 5, 2026 · Built with Qwen
 
 | Milestone | Result |
 | --- | --- |
-| Nemotron audit | 200 Python records, 152 scored with supported source tests, and 93 passed the sampled cases. Only three passed and fit within 8,192 tokens before chat formatting. [Audit](reports/nemotron-200.md) |
-| Verified short-trace dataset | 75 distinct problems with passing source solutions. The split has 61 train and 14 dev problems. Short-trace selection favors easier problems, and the dev split has no hard or 1600+ rated problems. [Dataset report](reports/nemotron-pilot.md) · [Split manifest](reports/nemotron-pilot-split.json) |
-| Matched Qwen pilots | Trained rank-16 LoRA adapters from the same 4-bit Qwen2.5-Coder-3B-Instruct base on full and frozen-LLMLingua-2-pruned reasoning. Both used the same 61 problems, final solutions, and optimizer settings. At the matched 60% reasoning prompt and 2,048-token cap, both passed 0/14, and the base passed 2/14. [Matched pilot](reports/full-reasoning-qwen-pilot.md) |
-| Longer-budget diagnostic | Reran the two saved adapters at 60% and 100% on Scholar. At 4,096 tokens, all four conditions still passed 0/14 under the original capped-response rule. Of 51 capped responses, 46 repeated a 12-word span at least four times after token 2,048. [Cap comparison](reports/qwen-cap-4096.md) |
-| Code-only training and prompt controls | Trained a third adapter on the same 61 final Python solutions without reasoning targets. Evaluated all four conditions with a code-only prompt, and then tested a concise-reasoning prompt with base and both reasoning adapters. [Prompt comparison](reports/qwen-prompt-pilot.md) |
+| Nemotron audit | 200 Python records, 152 scored with supported source tests, and 93 passed the sampled cases. Only three passed and fit within 8,192 tokens before chat formatting. [Audit](testing/results/nemotron-200.md) |
+| Verified short-trace dataset | 75 distinct problems with passing source solutions. The split has 61 train and 14 dev problems. Short-trace selection favors easier problems, and the dev split has no hard or 1600+ rated problems. [Dataset report](testing/results/nemotron-pilot.md) · [Split manifest](testing/results/nemotron-pilot-split.json) |
+| Matched Qwen pilots | Trained rank-16 LoRA adapters from the same 4-bit Qwen2.5-Coder-3B-Instruct base on full and frozen-LLMLingua-2-pruned reasoning. Both used the same 61 problems, final solutions, and optimizer settings. At the matched 60% reasoning prompt and 2,048-token cap, both passed 0/14, and the base passed 2/14. [Matched pilot](testing/results/full-reasoning-qwen-pilot.md) |
+| Longer-budget diagnostic | Reran the two saved adapters at 60% and 100% on Scholar. At 4,096 tokens, all four conditions still passed 0/14 under the original capped-response rule. Of 51 capped responses, 46 repeated a 12-word span at least four times after token 2,048. [Cap comparison](testing/results/qwen-cap-4096.md) |
+| Code-only training and prompt controls | Trained a third adapter on the same 61 final Python solutions without reasoning targets. Evaluated all four conditions with a code-only prompt, and then tested a concise-reasoning prompt with base and both reasoning adapters. [Prompt comparison](testing/results/qwen-prompt-pilot.md) |
 
 The latest Scholar comparison uses code pass@1 for the first complete program and clean completion for an uncapped stop with syntax-valid final Python. The earlier cap experiment counted capped outputs as failures. These metrics answer different questions, so use the prompt comparison when comparing the latest runs.
 
@@ -29,7 +29,7 @@ The latest Scholar comparison uses code pass@1 for the first complete program an
 
 ### Prepare data and weights on a workstation
 
-1. Rebuild the verified split using the [README data instructions](README.md#reproduce-the-8192-token-pilot) and seed 577. The [split manifest](reports/nemotron-pilot-split.json) records IDs, pinned test references, and SHA-256 values for `train.jsonl` and `dev.jsonl`. Keep the resulting `.audit` test cache to score the same suites. Use Docker with the pinned image from the README for testcase execution.
+1. Rebuild the verified split using the [README data instructions](README.md#reproduce-the-8192-token-pilot) and seed 577. The [split manifest](testing/results/nemotron-pilot-split.json) records IDs, pinned test references, and SHA-256 values for `train.jsonl` and `dev.jsonl`. Keep the resulting `.audit` test cache to score the same suites. Use Docker with the pinned image from the README for testcase execution.
 2. Download and quantize Qwen using the [pinned checkpoint and conversion commands](README.md#run-the-frozen-llmlingua-2-training-pilot-on-apple-silicon). The recorded `model.safetensors` SHA-256 is `b3ed65ffabe70cedc7bf0fe73633f485a00efb4439bde4bf1795d67b8e1621f4`. Use MLX 0.32.5, MLX-LM 0.31.3, 4-bit affine quantization, and group size 64. Prefer a copy of the verified checkpoint for a byte-identical rerun. Record the hash if you rebuild it because a conversion can serialize weights differently across environments.
 3. Download the [pilot adapter bundle](https://github.com/cli05/tokenskip-code/releases/tag/cs577-pilot-adapters-v1) from the private repo. Extract it and run `sha256sum -c SHA256SUMS` from its root. macOS can use `shasum -a 256 -c SHA256SUMS`. The bundle has the final weights and configuration for each of the three LoRA adapters. The original training runs for the two reasoning adapters are reproducible with the [README](README.md#run-the-matched-full-reasoning-control).
 
@@ -45,15 +45,15 @@ mkdir -p "$cap/logs" "$code/logs" "$code/adapters"
 cp -R .audit/models/qwen-mlx-4bit "$cap/model"
 cp -R "$bundle/adapters" "$cap/"
 cp -R "$bundle/adapters/code-only" "$code/adapters/"
-cp scripts/generate_pilot_dev.py scripts/pilot_decode.py "$cap/"
-cp scripts/generate_pilot_dev.py scripts/pilot_decode.py "$code/"
-cp scripts/scholar_cap4096.sbatch "$cap/"
-cp scripts/scholar_requirements.txt "$cap/requirements.txt"
-cp scripts/scholar_code_only_pilot.sbatch "$code/"
-cp configs/code-only-qwen-pilot.yaml "$code/code-only.yaml"
-python scripts/export_pilot_prompts.py --legacy-tagged --out "$cap/dev-prompts.json"
-python scripts/prepare_code_only_pilot.py --out "$code/sft"
-python scripts/export_pilot_prompts.py --concise --out "$code/concise-prompts.json"
+cp testing/scripts/generate_pilot_dev.py testing/scripts/pilot_decode.py "$cap/"
+cp testing/scripts/generate_pilot_dev.py testing/scripts/pilot_decode.py "$code/"
+cp training/scripts/scholar_cap4096.sbatch "$cap/"
+cp training/scripts/scholar_requirements.txt "$cap/requirements.txt"
+cp training/scripts/scholar_code_only_pilot.sbatch "$code/"
+cp training/configs/code-only-qwen-pilot.yaml "$code/code-only.yaml"
+python testing/scripts/export_pilot_prompts.py --legacy-tagged --out "$cap/dev-prompts.json"
+python training/scripts/prepare_code_only_pilot.py --out "$code/sft"
+python testing/scripts/export_pilot_prompts.py --concise --out "$code/concise-prompts.json"
 ```
 
 ### Submit jobs on Scholar
@@ -84,11 +84,11 @@ sbatch --array=0-2%2 --gres=gpu:nvidia_a30:1 scholar_code_only_pilot.sbatch conc
 Copy `results/` and `results-concise/` from the second Scholar folder into a workstation directory, for example `runs/scholar-pulled/`. Score all conditions using the original dev split and source tests:
 
 ```bash
-python scripts/score_code_only_pilot.py --generations runs/scholar-pulled/results \
+python testing/scripts/score_code_only_pilot.py --generations runs/scholar-pulled/results \
   --out runs/code-only-qwen-pilot/eval
-python scripts/score_code_only_pilot.py --generations runs/scholar-pulled/results-concise \
+python testing/scripts/score_code_only_pilot.py --generations runs/scholar-pulled/results-concise \
   --conditions base full-reasoning llmlingua2 --out runs/concise-qwen-pilot/eval
-python scripts/compare_pilot_prompts.py --code-only runs/code-only-qwen-pilot/eval \
+python testing/scripts/compare_pilot_prompts.py --code-only runs/code-only-qwen-pilot/eval \
   --concise runs/concise-qwen-pilot/eval --out runs/concise-qwen-pilot/comparison.json
 ```
 
@@ -98,19 +98,19 @@ For the older cap diagnostic, copy the first Scholar folder's `results/<job-id>/
 for adapter in full-reasoning-qwen-pilot llmlingua2-qwen-pilot; do
   raw="runs/scholar-pulled/cap4096/$adapter"
   prefix="runs/scholar-pulled/prefix-tokens/$adapter"
-  python scripts/evaluate_pruning_pilot.py --generations "$raw" \
+  python testing/scripts/evaluate_pruning_pilot.py --generations "$raw" \
     --adapter "runs/$adapter/adapters" --retentions 100 60 --max-new-tokens 4096 \
     --out "runs/qwen-cap-4096/$adapter"
-  python scripts/prefix_pilot_generations.py --from-generations "$raw" --cap 2048 --out "$prefix"
-  python scripts/evaluate_pruning_pilot.py --generations "$prefix" \
+  python testing/scripts/prefix_pilot_generations.py --from-generations "$raw" --cap 2048 --out "$prefix"
+  python testing/scripts/evaluate_pruning_pilot.py --generations "$prefix" \
     --adapter "runs/$adapter/adapters" --retentions 100 60 --max-new-tokens 2048 \
     --out "runs/scholar-pulled/prefix-evals/$adapter"
 done
-python scripts/compare_pilot_caps.py --prefix-evals runs/scholar-pulled/prefix-evals \
+python testing/scripts/compare_pilot_caps.py --prefix-evals runs/scholar-pulled/prefix-evals \
   --output runs/scholar-pulled/cap-comparison.json
 ```
 
-Historical Scholar jobs were `499668` for the long-cap diagnostic, `499807` for code-only training, `499808` and `499809` for code-only evaluation, and `499818` for concise evaluation. Raw token streams and logs stay in the respective Scholar run folders. The results in `reports/` carry the per-problem scores and settings needed to interpret them.
+Historical Scholar jobs were `499668` for the long-cap diagnostic, `499807` for code-only training, `499808` and `499809` for code-only evaluation, and `499818` for concise evaluation. Raw token streams and logs stay in the respective Scholar run folders. The results in `testing/results/` carry the per-problem scores and settings needed to interpret them.
 
 ## Remaining plan
 

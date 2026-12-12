@@ -4,37 +4,45 @@ CS 577 project by Caleb Li and Advait Bhowmik. We test whether adapting LLMLingu
 
 **Built with Qwen.**
 
-The completed five-condition Qwen3.5-9B, 50-problem source-test comparison is in [reports/qwen35-eval50/README.md](reports/qwen35-eval50/README.md). Its four trained adapters are in [`models/qwen35-n500/`](models/qwen35-n500/) through Git LFS; the public base model is downloaded separately. This experiment uses the same 500 training problem IDs and the Qwen3.5-labeled programming-adapted LLMLingua-2 compressor published in this repository.
+The completed five-condition Qwen3.5-9B, 50-problem source-test comparison is in [testing/results/qwen35-eval50/README.md](testing/results/qwen35-eval50/README.md). Its four trained adapters are in [`adapters/qwen35-n500/`](adapters/qwen35-n500/) through Git LFS; the public base model is downloaded separately. This experiment uses the same 500 training problem IDs and the Qwen3.5-labeled programming-adapted LLMLingua-2 compressor published in this repository.
 
-The [matched-budget comparison](reports/qwen35-matched-budget/) trains Qwen3.5-9B on code-grounded explanations and on adapted LLMLingua-2 traces of exactly the same per-problem length. It records the 50-problem source-test scores, token usage, and both trained adapters.
+The [matched-budget comparison](testing/results/qwen35-matched-budget/) trains Qwen3.5-9B on code-grounded explanations and on adapted LLMLingua-2 traces of exactly the same per-problem length. It records the 50-problem source-test scores, token usage, and both trained adapters.
+
+## Repository layout
+
+- `training/` holds Nemotron loading, preprocessing, compressor and generator training scripts, training jobs, configs, and split manifests.
+- `adapters/` holds the trained model adapters, compressor checkpoints, and their validation artifacts.
+- `testing/` holds LiveCodeBench datasets, evaluation scripts and jobs, pinned benchmark configs, and published results.
+
+Run commands from the repository root. `setup.sh` creates the CUDA Python environment with `uv`; the older MLX pilot requires its separate Apple Silicon dependencies.
 
 ## Current handoff
 
-The programming-adapted LLMLingua-2 checkpoint trained with Qwen3.5-9B labels is available through Git LFS. The 500/100 Nemotron split hashes match the original split. The checkpoint and validation results are complete, and the published Qwen3.5-9B experiments use this compressor. [Checkpoint](models/n500/adapted-compressor-qwen35/) · [Handoff and export instructions](docs/qwen35-compressor-handoff.md)
+The programming-adapted LLMLingua-2 checkpoint trained with Qwen3.5-9B labels is available through Git LFS. The 500/100 Nemotron split hashes match the original split. The checkpoint and validation results are complete, and the published Qwen3.5-9B experiments use this compressor. [Checkpoint](adapters/n500/adapted-compressor-qwen35/) · [Handoff and export instructions](docs/qwen35-compressor-handoff.md)
 
-The earlier short-trace generators were evaluated on 50 and 114 pinned LiveCodeBench problems. The prior adapted compressor reduced capped generations relative to frozen LLMLingua-2, while the accuracy difference was uncertain. [50-problem evaluation](reports/livecodebench-short-trace-50.md) · [114-problem holdout](reports/livecodebench-short-trace-remaining.md)
+The earlier short-trace generators were evaluated on 50 and 114 pinned LiveCodeBench problems. The prior adapted compressor reduced capped generations relative to frozen LLMLingua-2, while the accuracy difference was uncertain. [50-problem evaluation](testing/results/livecodebench-short-trace-50.md) · [114-problem holdout](testing/results/livecodebench-short-trace-remaining.md)
 
 ## Earlier n=500 generator handoff
 
-The generator base for this run was the pinned `Qwen/Qwen2.5-Coder-3B-Instruct` revision below, converted to 4-bit MLX. Four rank-16 LoRA adapters were trained on the same 500 Nemotron training problem IDs for 500 updates and an 8,192-token context. The [ordered 500-train/100-dev ID manifest](manifests/n500-problem-ids.json) lets collaborators recover the original problems from the pinned Nemotron revision without sharing their text or reasoning. It includes IDs, UUIDs, question hashes, and the SHA-256 values of the saved Scholar split files. The initial 100-problem dev split was not uniformly executable with the recovered stdin/stdout tests, so the source-test evaluation uses the first 50 disjoint held-out problems whose original solutions pass every supported case. The selection and scoring code is in `scripts/select_n500_verified_candidates.py`, `scripts/choose_verified_eval.py`, and `scripts/score_n500_dev.py`. These published source tests are distinct from the official LiveCodeBench grader below.
+The generator base for this run was the pinned `Qwen/Qwen2.5-Coder-3B-Instruct` revision below, converted to 4-bit MLX. Four rank-16 LoRA adapters were trained on the same 500 Nemotron training problem IDs for 500 updates and an 8,192-token context. The [ordered 500-train/100-dev ID manifest](training/manifests/n500-problem-ids.json) lets collaborators recover the original problems from the pinned Nemotron revision without sharing their text or reasoning. It includes IDs, UUIDs, question hashes, and the SHA-256 values of the saved Scholar split files. The initial 100-problem dev split was not uniformly executable with the recovered stdin/stdout tests, so the source-test evaluation uses the first 50 disjoint held-out problems whose original solutions pass every supported case. The selection and scoring code is in `testing/scripts/select_n500_verified_candidates.py`, `testing/scripts/choose_verified_eval.py`, and `testing/scripts/score_n500_dev.py`. These published source tests are distinct from the official LiveCodeBench grader below.
 
 | Generator condition | Training target | Checkpoint in Git |
 | --- | --- | --- |
 | `base` | No fine-tuning | Download and convert pinned public Qwen weights |
-| `code` | Final Python code only | `models/n500/code/` |
-| `full` | Original Nemotron reasoning, then final code | `models/n500/full/` |
-| `generic` | Reasoning pruned by frozen LLMLingua-2, then final code | `models/n500/generic/` |
-| `adapted` | Reasoning pruned by the programming-adapted LLMLingua-2, then final code | `models/n500/adapted/` |
+| `code` | Final Python code only | `adapters/n500/code/` |
+| `full` | Original Nemotron reasoning, then final code | `adapters/n500/full/` |
+| `generic` | Reasoning pruned by frozen LLMLingua-2, then final code | `adapters/n500/generic/` |
+| `adapted` | Reasoning pruned by the programming-adapted LLMLingua-2, then final code | `adapters/n500/adapted/` |
 
-The `generic` and `adapted` training sets each assign 125 problems to each requested reasoning retention of 40%, 60%, 80%, and 100%; the final code is always retained. The adapted compressor was fine-tuned for two epochs using keep/drop labels from the same Qwen2.5-Coder-3B-Instruct model as a provisional teacher. Its checkpoint is `models/n500/adapted-compressor/` and its 677 MB weight file uses Git LFS (`git lfs pull` after cloning). The 4-bit Qwen base, raw Nemotron traces, training/development JSONL, source tests, and generation streams are not stored in Git. The training recipe is in `jobs/n500/` and the original Scholar outputs are under `/scratch/scholar/bhowmik1/tokenskip-n500` for accounts with access.
+The `generic` and `adapted` training sets each assign 125 problems to each requested reasoning retention of 40%, 60%, 80%, and 100%; the final code is always retained. The adapted compressor was fine-tuned for two epochs using keep/drop labels from the same Qwen2.5-Coder-3B-Instruct model as a provisional teacher. Its checkpoint is `adapters/n500/adapted-compressor/` and its 677 MB weight file uses Git LFS (`git lfs pull` after cloning). The 4-bit Qwen base, raw Nemotron traces, training/development JSONL, source tests, and generation streams are not stored in Git. The training recipe is in `training/jobs/n500/` and `testing/jobs/n500/` and the original Scholar outputs are under `/scratch/scholar/bhowmik1/tokenskip-n500` for accounts with access.
 
-To run any saved generator on a new JSONL dataset, start with [the Scholar generator guide](docs/n500-scholar-generator.md). It covers the input schema, model and adapter paths, runtime, prompts, decoding settings, and output fields. For source-test scoring, use `scripts/score_n500_dev.py` with its `--dev`, `--tests`, `--verification`, `--generation`, `--image`, and `--out` arguments. The source-test harness accepts supported stdin/stdout suites; function-call and custom-checker problems require the LiveCodeBench workflow. The [pinned eight-problem LiveCodeBench integration slice](configs/livecodebench-n500-pilot.json) can be exported with `scripts/export_livecodebench_problems.py`; run `scripts/audit_livecodebench_overlap.py` against the exact n=500 training JSONL before treating that slice as held out. Use `scripts/score_livecodebench_docker.sh` for isolated official grading.
+To run any saved generator on a new JSONL dataset, start with [the Scholar generator guide](docs/n500-scholar-generator.md). It covers the input schema, model and adapter paths, runtime, prompts, decoding settings, and output fields. For source-test scoring, use `testing/scripts/score_n500_dev.py` with its `--dev`, `--tests`, `--verification`, `--generation`, `--image`, and `--out` arguments. The source-test harness accepts supported stdin/stdout suites; function-call and custom-checker problems require the LiveCodeBench workflow. The [pinned eight-problem LiveCodeBench integration slice](testing/configs/livecodebench-n500-pilot.json) can be exported with `testing/scripts/export_livecodebench_problems.py`; run `testing/scripts/audit_livecodebench_overlap.py` against the exact n=500 training JSONL before treating that slice as held out. Use `testing/scripts/score_livecodebench_docker.sh` for isolated official grading.
 
-**Next work:** resolve repeated reasoning and cap hits before interpreting compressor comparisons; check complete-code rate alongside pass@1, generated tokens, and latency; freeze an overlap-audited benchmark; then run the planned trace-source comparison. The `codefirst` generation mode is an output-recovery experiment and does not measure the requested reasoning retention. [The earlier 61-train/14-dev pilot handoff](HANDOFF.md) and [the 200-record audit](reports/nemotron-200.md) are historical context.
+**Next work:** resolve repeated reasoning and cap hits before interpreting compressor comparisons; check complete-code rate alongside pass@1, generated tokens, and latency; freeze an overlap-audited benchmark; then run the planned trace-source comparison. The `codefirst` generation mode is an output-recovery experiment and does not measure the requested reasoning retention. [The earlier 61-train/14-dev pilot handoff](HANDOFF.md) and [the 200-record audit](testing/results/nemotron-200.md) are historical context.
 
 ## LiveCodeBench evaluator
 
-The evaluator scores one saved Python response per question with the official LiveCodeBench code-generation grader. [The smoke manifest](configs/livecodebench-smoke.json) pins three problems from the release-v6 increment, including stdin and function-call tasks. All three assertions passed on Scholar in CPU job `500111`. The final benchmark slice and training-overlap check are separate from this smoke test. [Scholar results](reports/livecodebench-scholar-smoke-results.json) · [Local results](reports/livecodebench-smoke-results.json)
+The evaluator scores one saved Python response per question with the official LiveCodeBench code-generation grader. [The smoke manifest](testing/configs/livecodebench-smoke.json) pins three problems from the release-v6 increment, including stdin and function-call tasks. All three assertions passed on Scholar in CPU job `500111`. The final benchmark slice and training-overlap check are separate from this smoke test. [Scholar results](testing/results/livecodebench-scholar-smoke-results.json) · [Local results](testing/results/livecodebench-smoke-results.json)
 
 ### Stage the pinned smoke inputs
 
@@ -43,9 +51,10 @@ Run the following from the repository root. It stages the official grader and th
 ```bash
 stage="$PWD/runs/livecodebench-smoke"
 mkdir -p "$stage/scripts" "$stage/configs" "$stage/upstream" "$stage/logs"
-cp scripts/{evaluate_livecodebench,smoke_livecodebench,pilot_completion,nemotron_records}.py "$stage/scripts/"
-cp scripts/scholar_livecodebench_smoke.sbatch requirements-livecodebench.txt "$stage/"
-cp configs/livecodebench-smoke.json "$stage/configs/"
+cp testing/scripts/{evaluate_livecodebench,smoke_livecodebench,pilot_completion}.py "$stage/scripts/"
+cp training/scripts/nemotron_records.py "$stage/scripts/"
+cp testing/scripts/scholar_livecodebench_smoke.sbatch requirements-livecodebench.txt "$stage/"
+cp testing/configs/livecodebench-smoke.json "$stage/configs/"
 cp .audit/models/qwen-mlx-4bit/tokenizer.json "$stage/"
 python3 - "$stage" <<'PY'
 import json
@@ -76,8 +85,8 @@ Transfer the staged directory to Scholar. From that directory, run `sbatch schol
 In a Python 3.12 environment, install `requirements-livecodebench.txt` and point `PYTHONPATH` at the pinned upstream checkout. Supply either token IDs and `--tokenizer`, or raw `text` and `generated_tokens`, along with `question_id`, `finish_reason` (`stop` or `length`), and `cap` for each JSONL row. The input must contain exactly one response for every pinned ID. A response without valid code remains in the pass@1 denominator. Use the official starter signatures for function-call tasks when prompting the generator.
 
 ```bash
-PYTHONPATH=/path/to/pinned/LiveCodeBench python scripts/evaluate_livecodebench.py \
-  --manifest configs/livecodebench-smoke.json --dataset /path/to/test6.jsonl \
+PYTHONPATH=/path/to/pinned/LiveCodeBench python testing/scripts/evaluate_livecodebench.py \
+  --manifest testing/configs/livecodebench-smoke.json --dataset /path/to/test6.jsonl \
   --generations /path/to/generations.jsonl --tokenizer /path/to/tokenizer.json \
   --output runs/livecodebench-summary.json
 ```
@@ -92,9 +101,9 @@ Requires Python 3.10+ and Docker for the execution stage. Run from the repositor
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements-audit.txt
-python scripts/sample_nemotron.py --seed 577 --out .audit/nemotron-200.jsonl
+python training/scripts/sample_nemotron.py --seed 577 --out .audit/nemotron-200.jsonl
 docker pull python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
-python scripts/audit_nemotron.py --input .audit/nemotron-200.jsonl --out reports --execute
+python training/scripts/audit_nemotron.py --input .audit/nemotron-200.jsonl --out testing/results --execute
 ```
 
 Omit `--execute` for a structural audit and test lookup only. Add `--include-apps` to stream APPS source splits as well. This optional lookup can exceed 1 GB. The default run uses TACO when it can match the same problem. Public source data is read as JSONL or projected Parquet columns with revision pins. A cache next to the input makes reruns faster. Delete the ignored `.audit/` cache to repeat source downloads.
@@ -113,13 +122,13 @@ The raw traces, tokenizer, recovered source tests, and checkpoints are ignored b
 
 ## Reproduce the 8,192-token pilot
 
-[Read the pilot results and difficulty breakdown](reports/nemotron-pilot.md).
+[Read the pilot results and difficulty breakdown](testing/results/nemotron-pilot.md).
 
 Set up the environment and obtain `.audit/nemotron-200.jsonl` and the Docker image using the commands above. Then run:
 
 ```sh
-TOKENIZERS_PARALLELISM=false python scripts/select_nemotron_pilot.py --seed 577
-python scripts/build_nemotron_pilot.py --seed 577 --include-apps
+TOKENIZERS_PARALLELISM=false python training/scripts/select_nemotron_pilot.py --seed 577
+python training/scripts/build_nemotron_pilot.py --seed 577 --include-apps
 ```
 
 The selector scans distributed windows and two windows at the Python shard boundary. The boundary windows deliberately increase short-trace yield. The selector renders the pinned Qwen chat template with the full problem, 100% retention instruction, reasoning tags, code fence, and final code. Only examples at or below 8,192 tokens advance.
@@ -128,7 +137,7 @@ The build requires training-only provenance references. It selects a statement-m
 
 ## Run the frozen LLMLingua-2 training pilot on Apple Silicon
 
-[Read the dev results for the completed pilot](reports/llmlingua2-qwen-pilot.md).
+[Read the dev results for the completed pilot](testing/results/llmlingua2-qwen-pilot.md).
 
 Use Python 3.12 and install `requirements-training-pilot.txt` in a separate environment. Prepare the pilot data and source-test cache as above. Download the official checkpoints to these local paths:
 
@@ -145,12 +154,12 @@ hf download microsoft/llmlingua-2-bert-base-multilingual-cased-meetingbank \
   --local-dir .audit/models/llmlingua2
 python -m mlx_lm convert --hf-path .audit/models/qwen-original \
   --mlx-path .audit/models/qwen-mlx-4bit --quantize --q-bits 4 --q-group-size 64
-python scripts/prepare_pruning_pilot.py --legacy-tagged --compressor .audit/models/llmlingua2 \
+python training/scripts/prepare_pruning_pilot.py --legacy-tagged --compressor .audit/models/llmlingua2 \
   --out runs/llmlingua2-qwen-pilot/sft
-python -m mlx_lm lora --config configs/llmlingua2-qwen-pilot.yaml
-python scripts/evaluate_pruning_pilot.py --legacy-tagged-prompt --retentions 60 \
+python -m mlx_lm lora --config training/configs/llmlingua2-qwen-pilot.yaml
+python testing/scripts/evaluate_pruning_pilot.py --legacy-tagged-prompt --retentions 60 \
   --out runs/llmlingua2-qwen-pilot/base
-python scripts/evaluate_pruning_pilot.py --legacy-tagged-prompt --retentions 60 100 \
+python testing/scripts/evaluate_pruning_pilot.py --legacy-tagged-prompt --retentions 60 100 \
   --adapter runs/llmlingua2-qwen-pilot/adapters --out runs/llmlingua2-qwen-pilot/tuned
 ```
 
@@ -158,14 +167,14 @@ The pruning script ranks whitespace-delimited spans using class-1 scores from th
 
 ## Run the matched full-reasoning control
 
-[Read the matched dev comparison](reports/full-reasoning-qwen-pilot.md).
+[Read the matched dev comparison](testing/results/full-reasoning-qwen-pilot.md).
 
 Use the same pilot dataset, 4-bit Qwen base, and Apple Silicon environment as above.
 
 ```sh
-python scripts/prepare_full_reasoning_pilot.py --legacy-tagged
-python -m mlx_lm lora --config configs/full-reasoning-qwen-pilot.yaml
-python scripts/evaluate_pruning_pilot.py --legacy-tagged-prompt --retentions 100 60 \
+python training/scripts/prepare_full_reasoning_pilot.py --legacy-tagged
+python -m mlx_lm lora --config training/configs/full-reasoning-qwen-pilot.yaml
+python testing/scripts/evaluate_pruning_pilot.py --legacy-tagged-prompt --retentions 100 60 \
   --adapter runs/full-reasoning-qwen-pilot/adapters --out runs/full-reasoning-qwen-pilot/eval
 ```
 
@@ -173,6 +182,6 @@ The full-reasoning condition uses each original 100%-retention training chat onc
 
 ## Current pilot inference prompt
 
-[Read the completion diagnostic](reports/repetition-diagnostic.md). New dev evaluations and Scholar prompt exports default to the same prompt: `Solve this programming problem in Python. Reasoning retention: N%. Briefly explain the algorithm, then give one final Python code block and stop.` The prompt omits `<reasoning>` tags. `N` can be 40, 60, 80, or 100; it is still explicit in the input. New full-reasoning and pruned-reasoning SFT exports use this same input prompt and an untagged reasoning-then-code target by default. Previously trained adapters remain unchanged; the code-only target remains code-only. Use `--legacy-tagged` with the two reasoning SFT preparation scripts to reproduce their older targets. Use `--legacy-tagged-prompt` with `evaluate_pruning_pilot.py` or `--legacy-tagged` with `export_pilot_prompts.py` to reproduce the earlier tagged runs. Save new evaluations to a fresh output directory rather than resuming an older prompt style.
+[Read the completion diagnostic](testing/results/repetition-diagnostic.md). New dev evaluations and Scholar prompt exports default to the same prompt: `Solve this programming problem in Python. Reasoning retention: N%. Briefly explain the algorithm, then give one final Python code block and stop.` The prompt omits `<reasoning>` tags. `N` can be 40, 60, 80, or 100; it is still explicit in the input. New full-reasoning and pruned-reasoning SFT exports use this same input prompt and an untagged reasoning-then-code target by default. Previously trained adapters remain unchanged; the code-only target remains code-only. Use `--legacy-tagged` with the two reasoning SFT preparation scripts to reproduce their older targets. Use `--legacy-tagged-prompt` with `evaluate_pruning_pilot.py` or `--legacy-tagged` with `export_pilot_prompts.py` to reproduce the earlier tagged runs. Save new evaluations to a fresh output directory rather than resuming an older prompt style.
 
-For the historical 61/14 pilot, run `python scripts/export_pilot_prompts.py --retentions 60 100 --out dev-prompts.json`, then pass that file to `generate_pilot_dev.py`. Its standard generation cap is 4,096; older 2,048-token comparisons require an explicit cap argument. The 14-problem completion diagnostic used the then-new tagless inference prompt with older tagged-trained adapters. The later n=500 adapters use tagless training targets and are described at the top of this README. Keep cap hits and complete-code rate in every comparison because reasoning targets can consume the output budget before final code appears.
+For the historical 61/14 pilot, run `python testing/scripts/export_pilot_prompts.py --retentions 60 100 --out dev-prompts.json`, then pass that file to `generate_pilot_dev.py`. Its standard generation cap is 4,096; older 2,048-token comparisons require an explicit cap argument. The 14-problem completion diagnostic used the then-new tagless inference prompt with older tagged-trained adapters. The later n=500 adapters use tagless training targets and are described at the top of this README. Keep cap hits and complete-code rate in every comparison because reasoning targets can consume the output budget before final code appears.

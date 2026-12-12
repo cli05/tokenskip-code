@@ -1,8 +1,8 @@
 # Overnight Nemotron n=500 handoff
 
-Historical snapshot from December 6, 2026. For completed Qwen3.5-9B results, see [the five-condition evaluation](reports/qwen35-eval50/README.md).
+Historical snapshot from December 6, 2026. For completed Qwen3.5-9B results, see [the five-condition evaluation](testing/results/qwen35-eval50/README.md).
 
-As of December 6, 2026, about 3:17 a.m. Eastern, the independent Slurm jobs below were submitted on Purdue Scholar as user `bhowmik1`. They run on Scholar after the laptop disconnects. The common scratch root is `/scratch/scholar/bhowmik1/tokenskip-n500`; job logs are in `logs/` there. The source snapshot used by the jobs is in `source/` there. The local source and Slurm scripts are in `scripts/` and `jobs/n500/` in this checkout. These new local files were not committed or pushed at handoff time.
+As of December 6, 2026, about 3:17 a.m. Eastern, the independent Slurm jobs below were submitted on Purdue Scholar as user `bhowmik1`. They run on Scholar after the laptop disconnects. The common scratch root is `/scratch/scholar/bhowmik1/tokenskip-n500`; job logs are in `logs/` there. The source snapshot used by the jobs is in `source/` there. The local source and Slurm scripts are under `training/` and `testing/` in this checkout. These new local files were not committed or pushed at handoff time.
 
 ## Shared data and conditions
 
@@ -41,6 +41,6 @@ cat "$root"/data/selection-summary.json
 cat "$root"/teacher/teacher-summary.json "$root"/compressor/model/training-summary.json 2>/dev/null
 ```
 
-Inspect a failed stage with `tail -100 "$root/logs/<job-name>-<job-id>.log"`. The Slurm scripts in `jobs/n500/` show the exact commands and paths. Training logs report loss and trained tokens; successful Qwen jobs save `adapters.safetensors`. **No LiveCodeBench run, source-test pass@1, or dev generation was queued yet.** Those evaluations, achieved output lengths, loop/cap-hit rates, and latency should be assessed after the adapters finish. Do not interpret training loss as code correctness.
+Inspect a failed stage with `tail -100 "$root/logs/<job-name>-<job-id>.log"`. The Slurm scripts under `training/jobs/n500/` and `testing/jobs/n500/` show the exact commands and paths. Training logs report loss and trained tokens; successful Qwen jobs save `adapters.safetensors`. **No LiveCodeBench run, source-test pass@1, or dev generation was queued yet.** Those evaluations, achieved output lengths, loop/cap-hit rates, and latency should be assessed after the adapters finish. Do not interpret training loss as code correctness.
 
 The Scholar login session is only needed to inspect or change jobs. Slurm owns the submitted jobs, their logs, and outputs, so Wi-Fi or laptop shutdown does not stop them.
