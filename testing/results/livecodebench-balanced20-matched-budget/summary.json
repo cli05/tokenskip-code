@@ -1,0 +1,73 @@
+{
+  "experiment": "livecodebench-balanced20-matched-budget",
+  "benchmark": "livecodebench-balanced20",
+  "conditions": {
+    "pruned-matched": {
+      "metrics": {
+        "n": 20,
+        "cap": 4096,
+        "timeout_seconds": 6,
+        "passed": 11,
+        "code_pass_at_1": 0.55,
+        "clean_completions": 15,
+        "clean_completion_rate": 0.75,
+        "length_stops": 5,
+        "cap_hit_rate": 0.25,
+        "mean_output_tokens": 1811,
+        "median_output_tokens": 1270.5,
+        "mean_reasoning_tokens": 1586.25,
+        "mean_prompt_tokens": 488.9,
+        "mean_generated_tokens": 1811,
+        "mean_total_tokens": 2299.9,
+        "mean_latency_seconds": 118.75
+      },
+      "generation": "generations/pruned-matched.jsonl",
+      "score": "scores/pruned-matched.json"
+    },
+    "code-grounded": {
+      "metrics": {
+        "n": 20,
+        "cap": 4096,
+        "timeout_seconds": 6,
+        "passed": 9,
+        "code_pass_at_1": 0.45,
+        "clean_completions": 20,
+        "clean_completion_rate": 1.0,
+        "length_stops": 0,
+        "cap_hit_rate": 0.0,
+        "mean_output_tokens": 421.2,
+        "median_output_tokens": 330.0,
+        "mean_reasoning_tokens": 169.25,
+        "mean_prompt_tokens": 488.9,
+        "mean_generated_tokens": 421.2,
+        "mean_total_tokens": 910.1,
+        "mean_latency_seconds": 28.63
+      },
+      "generation": "generations/code-grounded.jsonl",
+      "score": "scores/code-grounded.json"
+    }
+  },
+  "question_ids": [
+    "3708",
+    "3709",
+    "3723",
+    "3731",
+    "3736",
+    "abc387_b",
+    "abc388_b",
+    "abc389_a",
+    "abc389_b",
+    "abc390_a",
+    "3677",
+    "3714",
+    "3720",
+    "abc388_c",
+    "abc388_d",
+    "3687",
+    "3692",
+    "abc389_e",
+    "abc391_f",
+    "abc394_e"
+  ],
+  "grader_commit": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+}

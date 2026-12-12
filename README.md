@@ -8,6 +8,8 @@ The completed five-condition Qwen3.5-9B, 50-problem source-test comparison is in
 
 The [matched-budget comparison](testing/results/qwen35-matched-budget/) trains Qwen3.5-9B on code-grounded explanations and on adapted LLMLingua-2 traces of exactly the same per-problem length. It records the 50-problem source-test scores, token usage, and both trained adapters.
 
+The balanced-20 pilot results have two separate evaluation setups: the [256-token plan comparison](testing/results/livecodebench-balanced20-256-plan/) covers adapted, full-reasoning, and released-LLMLingua generators; the [matched-budget comparison](testing/results/livecodebench-balanced20-matched-budget/) covers code-grounded and pruned-matched generators under the 60% prompt. The [compressor validation results](adapters/validation/) and [checkpoint training summary](adapters/n500/adapted-compressor-qwen35/training-summary.json) are published separately.
+
 ## Repository layout
 
 - `training/` holds Nemotron loading, preprocessing, compressor and generator training scripts, training jobs, configs, and split manifests.

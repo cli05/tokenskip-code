@@ -1,0 +1,98 @@
+{
+  "experiment": "livecodebench-balanced20-256-plan",
+  "benchmark": "livecodebench-balanced20",
+  "conditions": {
+    "adapted-qwen35": {
+      "metrics": {
+        "n": 20,
+        "cap": 4096,
+        "timeout_seconds": 6,
+        "passed": 11,
+        "code_pass_at_1": 0.55,
+        "clean_completions": 13,
+        "clean_completion_rate": 0.65,
+        "length_stops": 5,
+        "cap_hit_rate": 0.25,
+        "mean_output_tokens": 1506.6,
+        "median_output_tokens": 502.0,
+        "mean_reasoning_tokens": 0,
+        "mean_prompt_tokens": 1269.75,
+        "mean_generated_tokens": 1506.6,
+        "mean_total_tokens": 2776.35,
+        "mean_latency_seconds": 99.65,
+        "mean_plan_generated_tokens": 256
+      },
+      "generation": "generations/adapted-qwen35.jsonl",
+      "score": "scores/adapted-qwen35.json"
+    },
+    "full": {
+      "metrics": {
+        "n": 20,
+        "cap": 4096,
+        "timeout_seconds": 6,
+        "passed": 10,
+        "code_pass_at_1": 0.5,
+        "clean_completions": 14,
+        "clean_completion_rate": 0.7,
+        "length_stops": 5,
+        "cap_hit_rate": 0.25,
+        "mean_output_tokens": 1691.85,
+        "median_output_tokens": 496.5,
+        "mean_reasoning_tokens": 0,
+        "mean_prompt_tokens": 1269.75,
+        "mean_generated_tokens": 1691.85,
+        "mean_total_tokens": 2961.6,
+        "mean_latency_seconds": 109.08,
+        "mean_plan_generated_tokens": 256
+      },
+      "generation": "generations/full.jsonl",
+      "score": "scores/full.json"
+    },
+    "generic": {
+      "metrics": {
+        "n": 20,
+        "cap": 4096,
+        "timeout_seconds": 6,
+        "passed": 9,
+        "code_pass_at_1": 0.45,
+        "clean_completions": 15,
+        "clean_completion_rate": 0.75,
+        "length_stops": 5,
+        "cap_hit_rate": 0.25,
+        "mean_output_tokens": 1546.1,
+        "median_output_tokens": 456.0,
+        "mean_reasoning_tokens": 0,
+        "mean_prompt_tokens": 1266.8,
+        "mean_generated_tokens": 1546.1,
+        "mean_total_tokens": 2812.9,
+        "mean_latency_seconds": 104.03,
+        "mean_plan_generated_tokens": 253.1
+      },
+      "generation": "generations/generic.jsonl",
+      "score": "scores/generic.json"
+    }
+  },
+  "question_ids": [
+    "3708",
+    "3709",
+    "3723",
+    "3731",
+    "3736",
+    "abc387_b",
+    "abc388_b",
+    "abc389_a",
+    "abc389_b",
+    "abc390_a",
+    "3677",
+    "3714",
+    "3720",
+    "abc388_c",
+    "abc388_d",
+    "3687",
+    "3692",
+    "abc389_e",
+    "abc391_f",
+    "abc394_e"
+  ],
+  "grader_commit": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24"
+}
