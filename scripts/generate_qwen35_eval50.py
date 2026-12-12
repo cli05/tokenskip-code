@@ -33,13 +33,16 @@ def main():
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--seed", type=int, default=577)
     parser.add_argument("--cap", type=int, default=4096)
-    parser.add_argument("--max-problems", type=int, default=50)
+    parser.add_argument("--expected-problems", type=int, default=50)
+    parser.add_argument("--max-problems", type=int)
     args = parser.parse_args()
     rows = read(args.dev)
-    if len(rows) != 50 or len({r["question_id"] for r in rows}) != 50:
-        raise ValueError("Expected the fixed 50 unique test problems")
-    if not 1 <= args.max_problems <= 50:
-        raise ValueError("Expected 1 to 50 problems")
+    if len(rows) != args.expected_problems or len({r["question_id"] for r in rows}) != args.expected_problems:
+        raise ValueError(f"Expected {args.expected_problems} unique test problems")
+    if args.max_problems is None:
+        args.max_problems = args.expected_problems
+    if not 1 <= args.max_problems <= args.expected_problems:
+        raise ValueError(f"Expected 1 to {args.expected_problems} problems")
     rows = rows[:args.max_problems]
     tokenizer = AutoTokenizer.from_pretrained(args.model, local_files_only=True)
     model = Qwen3_5ForConditionalGeneration.from_pretrained(

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-#SBATCH --job-name=tokenskip-q35-adapt-r80
+#SBATCH --job-name=tokenskip-q35-r80
 #SBATCH --partition=gpu
 #SBATCH --constraint=a40
 #SBATCH --account=scholar
@@ -12,11 +12,13 @@
 #SBATCH --time=04:00:00
 #SBATCH --output=/scratch/scholar/bhowmik1/tokenskip-n500-qwen35/logs/%x-%j.log
 set -euo pipefail
+condition="${1:-adapted-qwen35}"
+case "$condition" in adapted-qwen35|generic) ;; *) echo "Expected adapted-qwen35 or generic" >&2; exit 2 ;; esac
 experiment=/scratch/scholar/bhowmik1/tokenskip-n500-qwen35
 root=/scratch/scholar/bhowmik1/tokenskip-n500
 base=/scratch/scholar/bhowmik1/tokenskip-debug
-adapter="$experiment/adapters/torch-adapted-qwen35/final"
-out="$experiment/eval50/generations/adapted-qwen35/ratio80.jsonl"
+adapter="$experiment/adapters/torch-$condition/final"
+out="$experiment/eval50/generations/$condition/ratio80.jsonl"
 test "$(wc -l < "$root/eval50/eval.jsonl")" -eq 50
 test -s "$adapter/adapter_model.safetensors"
 mkdir -p "$(dirname "$out")"
