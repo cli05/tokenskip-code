@@ -18,6 +18,12 @@ The balanced-20 pilot results have two separate evaluation setups: the [256-toke
 
 Run commands from the repository root. `setup.sh` creates the CUDA Python environment with `uv`; the older MLX pilot requires its separate Apple Silicon dependencies.
 
+## Datasets
+
+The **Nemotron training records are not stored in this repository**. The [n=500 split manifest](training/manifests/n500-problem-ids.json) records IDs and hashes, but not the problem text or reasoning traces. Recover the selected records from the [pinned NVIDIA Nemotron Python shards](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Competitive-Programming-v2/tree/778afc98a9e027e10b3cd78020c120e93e142ef2/data) using the [training scripts](training/scripts/) and the [manifest notes](training/manifests/README.md). `setup.sh` installs dependencies; it does not download the training records.
+
+The selected LiveCodeBench [100-problem](testing/datasets/livecodebench-final100/README.md) and [balanced 20-problem](testing/datasets/livecodebench-balanced20/README.md) evaluation sets **are stored here**. Their prompt rows are ordinary Git files; their official test rows use Git LFS. Both were selected from the [pinned upstream `test6.jsonl`](https://huggingface.co/datasets/livecodebench/code_generation_lite/blob/0fe84c3912ea0c4d4a78037083943e8f0c4dd505/test6.jsonl). Run `git lfs pull` after cloning, and confirm the test files contain JSONL rows before making a submission ZIP.
+
 ## Current handoff
 
 The programming-adapted LLMLingua-2 checkpoint trained with Qwen3.5-9B labels is available through Git LFS. The 500/100 Nemotron split hashes match the original split. The checkpoint and validation results are complete, and the published Qwen3.5-9B experiments use this compressor. [Checkpoint](adapters/compressors/adapted-compressor-qwen35/) · [Handoff and export instructions](docs/qwen35-compressor-handoff.md)
